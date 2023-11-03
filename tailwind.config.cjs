@@ -15,7 +15,11 @@ const config = {
 		}
 	},
 
-	plugins: [forms, typography, daisyui]
+	plugins: [forms, typography, daisyui],
+
+	daisyui: {
+		themes: ['light']
+	}
 };
 
 module.exports = config;
