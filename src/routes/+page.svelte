@@ -5,23 +5,16 @@
 
 <Navbar />
 
-<div tabindex="0" class="collapse border border-base-300 bg-base-200">
-	<div class="collapse-title text-xl font-medium">Focus me to see content</div>
-	<div class="collapse-content">
-		<p>tabindex="0" attribute is necessary to make the div focusable</p>
-	</div>
-</div>
-
 <div class="flex flex-col gap-y-10 px-6 lg:px-0 pb-10">
 	<ModuleCard title="Intake and Risky Use">
-		<div class="bg-red-400 w-full p-14" slot="cover">
+		<div class="bg-red-400 p-14" slot="cover">
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
 				fill="none"
 				viewBox="0 0 24 24"
 				stroke-width="1.5"
 				stroke="currentColor"
-				class="w-16 h-16 stroke-red-700"
+				class="w-16 h-16 stroke-red-700 mx-auto"
 			>
 				<path
 					stroke-linecap="round"
@@ -39,7 +32,7 @@
 				viewBox="0 0 24 24"
 				stroke-width="1.5"
 				stroke="currentColor"
-				class="w-16 h-16 stroke-yellow-700"
+				class="w-16 h-16 stroke-yellow-700 mx-auto"
 			>
 				<path
 					stroke-linecap="round"
@@ -57,7 +50,7 @@
 				viewBox="0 0 24 24"
 				stroke-width="1.5"
 				stroke="currentColor"
-				class="w-16 h-16 stroke-lime-700"
+				class="w-16 h-16 stroke-lime-700 mx-auto"
 			>
 				<path
 					stroke-linecap="round"

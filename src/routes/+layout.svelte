@@ -2,6 +2,6 @@
 	import '../app.postcss';
 </script>
 
-<div class="container mx-auto">
+<div class="mx-auto max-w-md">
 	<slot />
 </div>
