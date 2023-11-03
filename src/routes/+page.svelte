@@ -5,7 +5,7 @@
 
 <Navbar />
 
-<div class="flex flex-col gap-y-10 px-6 lg:px-0 pb-10">
+<div class="flex flex-col sm:gap-y-10 gap-y-6 px-3 lg:px-0 pb-10">
 	<ModuleCard title="Intake and Risky Use">
 		<div class="bg-red-400 p-14" slot="cover">
 			<svg
@@ -60,6 +60,5 @@
 			</svg>
 		</div>
 	</ModuleCard>
+	<div class="pb-10">TeleCoach.</div>
 </div>
-
-<div class="pb-10">TeleCoach.</div>
