@@ -3,6 +3,7 @@
 	import type { TLFBSession } from '$lib/assessments/tlfb/types';
 	import { t } from '$lib/i18n/translations';
 	import { format, parseISO } from 'date-fns';
+	import { addResult } from '$lib/assessments/tlfb/tlfb';
 
 	export let tlfbSession: TLFBSession;
 
@@ -11,6 +12,11 @@
 
 	// Function to increment the day index
 	function nextDay() {
+		if (currentDayIndex == 6) {
+			addResult(tlfbSession).then((id) => {
+				goto('/risky-use/register-intake/result/' + id);
+			});
+		}
 		currentDayIndex = currentDayIndex < 6 ? currentDayIndex + 1 : currentDayIndex;
 	}
 
@@ -208,7 +214,7 @@
 				>
 			</div>
 			<div class="card-actions justify-end">
-				<button class="btn btn-primary" on:click={() => nextDay()} disabled={currentDayIndex == 6}
+				<button class="btn btn-primary" on:click={() => nextDay()}
 					>{$t('common.button.next')}</button
 				>
 			</div>

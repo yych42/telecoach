@@ -14,7 +14,7 @@
 		"instruction": "Indicate how many standard glasses you drank. An example of a standard glass is 1 glass of wine (15 cl), 33 cl of strong beer, 50 cl of beer or 4 cl of spirits. A standard glass contains 12 grams of alcohol."
 	},
 	"result": {
-		"title": "Ditt resultat: {{count}} standardglas",
+		"title": { "your_result": "Ditt resultat", "standard_glass": "standardglas" },
 		"description": {
 			"male": "Baserat på vetenskapliga studier bör män dricka som mest 14 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser.",
 			"female": "Baserat på vetenskapliga studier bör kvinnor dricka som mest 9 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."

@@ -1,4 +1,5 @@
 import type { TLFBSession, TLFBDays } from './types';
+import { db, type TLFBSevenDayDrinks } from '$lib/local-db';
 
 // A helper function to get the date string 'YYYY-MM-DD' format for a given number of days back
 function getDateNDaysAgo(n: number): string {
@@ -31,4 +32,46 @@ export function createTLFBSession(): TLFBSession {
 		timestamp: new Date().toISOString(),
 		days: createBeveragesObject()
 	};
+}
+
+// Calculate the total number of drinks across all days by adding up the number of drinks for each day
+export function calculateTotalDrinks(days: TLFBDays): number {
+	return days.reduce((total, day) => {
+		return (
+			total +
+			day.beverages.wine +
+			day.beverages.strong_beer +
+			day.beverages.weak_beer +
+			day.beverages.spirit
+		);
+	}, 0);
+}
+
+export async function addResult(session: TLFBSession): Promise<number> {
+	try {
+		// Add the new friend!
+		const id = await db.sevenDayDrinks.add({
+			startDate: session.days[0].date,
+			endDate: session.days[session.days.length - 1].date,
+			drinks: calculateTotalDrinks(session.days),
+			rawData: session
+		});
+
+		console.log(`Successfully added. Got id ${id}`);
+		return id;
+	} catch (error) {
+		console.log(`Failed to add for ${session.timestamp}: ${error}`);
+		return -1;
+	}
+}
+
+export async function getResults(id: number): Promise<TLFBSevenDayDrinks[]> {
+	try {
+		const results = await db.sevenDayDrinks.where('id').equals(id).toArray();
+		console.log(`Successfully retrieved ${results.length} results`);
+		return results;
+	} catch (error) {
+		console.log(`Failed to retrieve result ${id}: ${error}`);
+		return [];
+	}
 }
