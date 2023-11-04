@@ -1,7 +1,45 @@
 {
 	"intro": {
-		"title": "Registrera ditt intag de senaste sju dagarna",
-		"description": "Genom att registrera kan du få veta om ditt intag innebär ett riskbruk. \nPå följande sidor kan du registrera en dag i taget med start för sju dagar sedan.",
-		"start_button": "Registera"
+		"title": "Register your intake for the past 7 days",
+		"description": "By registering, you can find out if your intake is risky. \nOn the following pages you can register one day at a time, starting from seven days ago.",
+		"start_button": "Register"
+	},
+	"tlfb": {
+		"beverages": {
+			"wine": "Glass of wine (15cl)",
+			"strong_beer": "Strong beer (33cl)",
+			"weak_beer": "Low-alcohol beer (50cl)",
+			"spirit": "Spirit (4cl)"
+		},
+		"instruction": "Indicate how many standard glasses you drank. An example of a standard glass is 1 glass of wine (15 cl), 33 cl of strong beer, 50 cl of beer or 4 cl of spirits. A standard glass contains 12 grams of alcohol."
+	},
+	"result": {
+		"title": "Ditt resultat: {{count}} standardglas",
+		"description": {
+			"male": "Baserat på vetenskapliga studier bör män dricka som mest 14 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser.",
+			"female": "Baserat på vetenskapliga studier bör kvinnor dricka som mest 9 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
+		},
+		"risk_levels": {
+			"male": {
+				"0-14": {
+					"title": "Lägre hälsorisker!",
+					"desc": "Ju mindre du dricker, desto lägre är dina hälsorisker.\n\nSamtidigt anses hälsoriskerna hos män som dricker mindre än 14 standardglas vara lägre än de som dricker 14 eller fler standardglas."
+				},
+				"15-99": {
+					"title": "Över veckorekommendation",
+					"desc": "Baserat på vetenskapliga studier bör män dricka som mest 14 standardglas under en vecka.\n\nHögre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
+				}
+			},
+			"female": {
+				"0-9": {
+					"title": "Lägre hälsorisker!",
+					"desc": "Ju mindre du dricker, desto lägre är dina hälsorisker.\n\nSamtidigt anses hälsoriskerna hos kvinnor som dricker mindre än 9 standardglas vara lägre än de som dricker 9 eller fler standardglas.\n\nTänk på att kvinnor generellt tål mindre alkohol än män."
+				},
+				"10-99": {
+					"title": "Över veckorekommendation",
+					"desc": "Baserat på vetenskapliga studier bör kvinnor dricka som mest 9 standardglas under en vecka.\n\nHögre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
+				}
+			}
+		}
 	}
 }
