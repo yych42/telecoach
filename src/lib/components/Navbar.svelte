@@ -3,7 +3,7 @@
 		<a class="btn btn-ghost normal-case text-xl">TeleCoach</a>
 	</div>
 	<div class="flex-none">
-		<button class="menu menu-horizontal px-1">
+		<button class="btn btn-square btn-ghost">
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
 				fill="none"
@@ -15,7 +15,7 @@
 				<path
 					stroke-linecap="round"
 					stroke-linejoin="round"
-					d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z"
+					d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 01-3.827-5.802"
 				/>
 			</svg>
 		</button>
