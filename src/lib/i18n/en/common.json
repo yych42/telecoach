@@ -1,6 +1,7 @@
 {
 	"button": {
 		"next": "Next",
-		"back": "Back"
+		"back": "Back",
+		"restart": "Restart"
 	}
 }

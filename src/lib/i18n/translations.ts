@@ -10,6 +10,16 @@ const config = {
 	loaders: [
 		{
 			locale: 'en',
+			key: 'common',
+			loader: async () => (await import('./en/common.json')).default
+		},
+		{
+			locale: 'se',
+			key: 'common',
+			loader: async () => (await import('./se/common.json')).default
+		},
+		{
+			locale: 'en',
 			key: 'home',
 			loader: async () => (await import('./en/home.json')).default
 		},

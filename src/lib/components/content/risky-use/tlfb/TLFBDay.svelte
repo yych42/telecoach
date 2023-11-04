@@ -204,12 +204,12 @@
 		<div class="flex justify-between mt-4">
 			<div class="card-actions justify-end">
 				<button class="btn" on:click={() => previousDay()}
-					>{currentDayIndex == 0 ? 'Restart' : 'Previous'}</button
+					>{currentDayIndex == 0 ? $t('common.button.restart') : $t('common.button.back')}</button
 				>
 			</div>
 			<div class="card-actions justify-end">
 				<button class="btn btn-primary" on:click={() => nextDay()} disabled={currentDayIndex == 6}
-					>Next</button
+					>{$t('common.button.next')}</button
 				>
 			</div>
 		</div>
