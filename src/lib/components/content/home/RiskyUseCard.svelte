@@ -23,9 +23,11 @@
 	</div>
 	<!-- Submodules -->
 	<div class="flex flex-col space-y-2" slot="content">
-		<div
+		<a
+			href="/risky-use/register-intake/start"
 			role="button"
-			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50 rounded-md transition-colors"
+			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50
+			rounded-md transition-colors"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -42,7 +44,7 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.risky_use.modules.1.title')}</p>
-		</div>
+		</a>
 		<div
 			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50 rounded-md transition-colors"
 		>

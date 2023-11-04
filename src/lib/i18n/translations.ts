@@ -17,6 +17,16 @@ const config = {
 			locale: 'se',
 			key: 'home',
 			loader: async () => (await import('./se/home.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'register_intake',
+			loader: async () => (await import('./en/risky_use/register_intake.json')).default
+		},
+		{
+			locale: 'se',
+			key: 'register_intake',
+			loader: async () => (await import('./se/risky_use/register_intake.json')).default
 		}
 	]
 };
