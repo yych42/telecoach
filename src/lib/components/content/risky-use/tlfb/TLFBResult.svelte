@@ -14,7 +14,7 @@
 		{$t('register_intake.result.title.standard_glass')}
 	</h1>
 
-	<div class="bg-green-100 p-4 mt-2 rounded-md">
+	<div class="{record.drinks > 10 ? 'bg-red-100' : 'bg-green-100'} p-4 mt-2 rounded-md">
 		<p class="font-semibold">
 			{record.drinks > 10
 				? $t('register_intake.result.risk_levels.new_se_guideline.high.title')
