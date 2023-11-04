@@ -1,0 +1,56 @@
+{
+	"intro": {
+		"title": "Register your intake for the past 7 days",
+		"description": "By registering, you can find out if your intake is risky. \nOn the following pages you can register one day at a time, starting from seven days ago.",
+		"start_button": "Register"
+	},
+	"tlfb": {
+		"beverages": {
+			"wine": "Glass of wine (15cl)",
+			"strong_beer": "Strong beer (33cl)",
+			"weak_beer": "Low-alcohol beer (50cl)",
+			"spirit": "Spirit (4cl)"
+		},
+		"instruction": "Indicate how many standard glasses you drank. An example of a standard glass is 1 glass of wine (15 cl), 33 cl of strong beer, 50 cl of beer or 4 cl of spirits. A standard glass contains 12 grams of alcohol."
+	},
+	"result": {
+		"title": { "your_result": "Your result", "standard_glass": "Standard glass(es)" },
+		"description": {
+			"new_se_guideline": "The latest guidelines from the Swedish National Board of Health and Welfare recommends drinking no more than 10 standard drinks per week.",
+			"male": "Based on scientific studies, men should drink a maximum of 14 standard drinks over the course of a week. Higher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences.",
+			"female": "Based on scientific studies, women should drink a maximum of 9 standard drinks over the course of a week. Higher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
+		},
+		"risk_levels": {
+			"new_se_guideline": {
+				"low": {
+					"title": "Lower health risks!",
+					"desc": "The less you drink, the lower your health risks.\n\nAt the same time, the health risks for drinking fewer than 10 standard drinks are lower than those who drink 10 or more standard drinks."
+				},
+				"high": {
+					"title": "Above weekly recommendation",
+					"desc": "Basd on the latest recommendation, drinking more than 10 standard drinks over the course of a week is considered risky alchol use.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
+				}
+			},
+			"male": {
+				"0-14": {
+					"title": "Lower health risks!",
+					"desc": "The less you drink, the lower your health risks.\n\nAt the same time, the health risks for men who drink fewer than 14 standard drinks are lower than those who drink 14 or more standard drinks."
+				},
+				"15-99": {
+					"title": "Above weekly recommendation",
+					"desc": "Based on scientific studies, men should drink a maximum of 14 standard drinks over the course of a week.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
+				}
+			},
+			"female": {
+				"0-9": {
+					"title": "Lower health risks!",
+					"desc": "The less you drink, the lower your health risks.\n\nAt the same time, the health risks for women who drink fewer than 9 standard drinks are lower than those who drink 9 or more standard drinks.\n\nKeep in mind that women generally have a lower tolerance for alcohol than men."
+				},
+				"10-99": {
+					"title": "Above weekly recommendation",
+					"desc": "Based on scientific studies, women should drink a maximum of 9 standard drinks over the course of a week.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
+				}
+			}
+		}
+	}
+}
