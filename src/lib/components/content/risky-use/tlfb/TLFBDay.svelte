@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import type { TLFBSession } from '$lib/assessments/tlfb/types';
 	import { t } from '$lib/i18n/translations';
 	import { format, parseISO } from 'date-fns';
@@ -15,17 +16,18 @@
 
 	// Function to decrement the day index
 	function previousDay() {
+		if (currentDayIndex == 0) {
+			goto('/risky-use/register-intake/start');
+		}
 		currentDayIndex = currentDayIndex > 0 ? currentDayIndex - 1 : currentDayIndex;
 	}
-
-	const progressText = `${currentDayIndex + 1}/7`;
 </script>
 
 <div class="card w-full bg-slate-50 sm:shadow-lg sm:rounded-2xl rounded-t-2xl rounded-b-none">
 	<div class="card-body">
 		<h2 class="card-title justify-between">
 			{format(parseISO(tlfbSession.days[currentDayIndex].date), 'EEEE, MMMM d')}
-			<span class="self-center diagonal-fractions pr-1">{progressText}</span>
+			<span class="self-center diagonal-fractions pr-1">{currentDayIndex + 1}/7</span>
 		</h2>
 		<div class="overflow-x-auto">
 			<table class="table">
@@ -201,10 +203,14 @@
 
 		<div class="flex justify-between mt-4">
 			<div class="card-actions justify-end">
-				<button class="btn" on:click={() => previousDay()}>Back</button>
+				<button class="btn" on:click={() => previousDay()}
+					>{currentDayIndex == 0 ? 'Restart' : 'Previous'}</button
+				>
 			</div>
 			<div class="card-actions justify-end">
-				<button class="btn btn-primary" on:click={() => nextDay()}>Next</button>
+				<button class="btn btn-primary" on:click={() => nextDay()} disabled={currentDayIndex == 6}
+					>Next</button
+				>
 			</div>
 		</div>
 	</div>
