@@ -55,11 +55,11 @@
 	}
 </script>
 
-<div class="card w-full bg-slate-50 shadow-lg">
+<div class="card w-full bg-slate-50 sm:shadow-lg sm:rounded-2xl rounded-t-2xl rounded-b-none">
 	<div class="card-body">
-		<h2 class="card-title">
-			<span class="self-center diagonal-fractions">{$progressText}</span>
+		<h2 class="card-title justify-between">
 			{$formattedCurrentDayKey}
+			<span class="self-center diagonal-fractions pr-1">{$progressText}</span>
 		</h2>
 		<div class="overflow-x-auto">
 			<table class="table">
