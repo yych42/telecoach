@@ -4,7 +4,7 @@
 	import FeelBetterCard from '$lib/components/content/home/FeelBetterCard.svelte';
 </script>
 
-<div class="flex flex-col sm:gap-y-10 gap-y-6 pb-10">
+<div class="flex flex-col sm:gap-y-10 gap-y-6 pb-10 px-6 lg:px-0">
 	<RiskyUseCard />
 	<SayNoCard />
 	<FeelBetterCard />
