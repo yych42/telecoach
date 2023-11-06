@@ -29,7 +29,7 @@
 	}
 </script>
 
-<div class="card w-full bg-slate-50 sm:shadow-lg sm:rounded-2xl mb-6 sm:mb-0">
+<div class="card w-full border bg-slate-50 sm:shadow-lg sm:rounded-2xl mb-6 sm:mb-0">
 	<div class="card-body">
 		<h2 class="card-title justify-between">
 			{format(parseISO(tlfbSession.days[currentDayIndex].date), 'EEEE, MMMM d')}
