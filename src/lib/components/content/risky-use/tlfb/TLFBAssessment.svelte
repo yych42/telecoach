@@ -62,6 +62,7 @@
 							</button>
 							<button
 								class="btn btn-circle btn-sm touch-manipulation"
+								disabled={tlfbSession.days[currentDayIndex].beverages.wine == 0}
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.wine -= 1;
 								}}
@@ -103,6 +104,7 @@
 							</button>
 							<button
 								class="btn btn-circle btn-sm touch-manipulation"
+								disabled={tlfbSession.days[currentDayIndex].beverages.strong_beer == 0}
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.strong_beer -= 1;
 								}}
@@ -144,6 +146,7 @@
 							</button>
 							<button
 								class="btn btn-circle btn-sm touch-manipulation"
+								disabled={tlfbSession.days[currentDayIndex].beverages.weak_beer == 0}
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.weak_beer -= 1;
 								}}
@@ -185,6 +188,7 @@
 							</button>
 							<button
 								class="btn btn-circle btn-sm touch-manipulation"
+								disabled={tlfbSession.days[currentDayIndex].beverages.spirit == 0}
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.spirit -= 1;
 								}}
