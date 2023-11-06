@@ -3,12 +3,21 @@
 
 # This setting contains a list of rules that Sweep will check for. If any of these rules are broken in a new commit, Sweep will create an pull request to fix the broken rule.
 rules:
-  - "All docstrings and comments should be up to date."
-  - "Remove commented out code and unused imports."
-  - "Consistently use double quotes for HTML attributes."
-  - "Use consistent indentation and spacing."
-  - "Remove unused CSS classes and styles."
-  - "Use semantic class names and avoid using inline styles."
+  - name: "All docstrings and comments should be up to date."
+    description: "Ensure all docstrings and comments are relevant and up-to-date."
+  - name: "Remove commented out code and unused imports."
+    description: "Remove any line of code that is commented out and any import statements that are not used in the code."
+    conditions:
+      - "If a line starts with the comment symbol '#', remove the line."
+      - "If an import statement is not followed by any usage of the imported module or function, remove the import statement."
+  - name: "Consistently use double quotes for HTML attributes."
+    description: "Ensure all HTML attributes are enclosed in double quotes."
+  - name: "Use consistent indentation and spacing."
+    description: "Ensure the code follows a consistent indentation and spacing style."
+  - name: "Remove unused CSS classes and styles."
+    description: "Remove any CSS classes and styles that are not used in the project."
+  - name: "Use semantic class names and avoid using inline styles."
+    description: "Use meaningful class names and avoid using inline styles in the code."
 
 # This is the branch that Sweep will develop from and make pull requests to. Most people use 'main' or 'master' but some users also use 'dev' or 'staging'.
 branch: 'main'
