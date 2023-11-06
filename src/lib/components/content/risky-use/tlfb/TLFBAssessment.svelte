@@ -44,7 +44,7 @@
 						<td class="font-mono">{tlfbSession.days[currentDayIndex].beverages.wine}</td>
 						<td class="pr-0 flex justify-end space-x-3">
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.wine += 1;
 								}}
@@ -61,7 +61,7 @@
 								</svg>
 							</button>
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.wine -= 1;
 								}}
@@ -85,7 +85,7 @@
 						<td class="font-mono">{tlfbSession.days[currentDayIndex].beverages.strong_beer}</td>
 						<td class="pr-0 flex justify-end space-x-3">
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.strong_beer += 1;
 								}}
@@ -102,7 +102,7 @@
 								</svg>
 							</button>
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.strong_beer -= 1;
 								}}
@@ -126,7 +126,7 @@
 						<td class="font-mono">{tlfbSession.days[currentDayIndex].beverages.weak_beer}</td>
 						<td class="pr-0 flex justify-end space-x-3">
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.weak_beer += 1;
 								}}
@@ -143,7 +143,7 @@
 								</svg>
 							</button>
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.weak_beer -= 1;
 								}}
@@ -167,7 +167,7 @@
 						<td class="font-mono">{tlfbSession.days[currentDayIndex].beverages.spirit}</td>
 						<td class="pr-0 flex justify-end space-x-3">
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.spirit += 1;
 								}}
@@ -184,7 +184,7 @@
 								</svg>
 							</button>
 							<button
-								class="btn btn-circle btn-sm"
+								class="btn btn-circle btn-sm touch-manipulation"
 								on:click={() => {
 									tlfbSession.days[currentDayIndex].beverages.spirit -= 1;
 								}}
