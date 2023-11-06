@@ -2,16 +2,16 @@
 	"intro": {
 		"title": "Registrera ditt intag de senaste sju dagarna",
 		"description": "Genom att registrera kan du få veta om ditt intag innebär ett riskbruk.\nPå följande sidor kan du registrera en dag i taget med start för sju dagar sedan.",
-		"start_button": "Register"
+		"start_button": "Registrera"
 	},
 	"tlfb": {
 		"beverages": {
-			"wine": "Glass of wine (15cl)",
-			"strong_beer": "Strong beer (33cl)",
-			"weak_beer": "Low-alcohol beer (50cl)",
-			"spirit": "Spirit (4cl)"
+			"wine": "Glas vin (15cl)",
+			"strong_beer": "Starköl (33cl)",
+			"weak_beer": "Folköl (50cl)",
+			"spirit": "Starksprit (4cl)"
 		},
-		"instruction": "Indicate how many standard glasses you drank. An example of a standard glass is 1 glass of wine (15 cl), 33 cl of strong beer, 50 cl of beer or 4 cl of spirits. A standard glass contains 12 grams of alcohol."
+		"instruction": "Ange hur många standardglas du druckit. Exempel på ett standardglas är 1 glas vin (15 cl), 33 cl starköl, 50 cl folköl eller 4 cl starksprit. Ett standardglas innehåller 12 gram alkohol."
 	},
 	"result": {
 		"title": { "your_result": "Ditt resultat", "standard_glass": "standardglas" },
