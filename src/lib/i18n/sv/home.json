@@ -1,18 +1,4 @@
 {
-	"research_participation": {
-		"title": "Contribute to research",
-		"description": "Researchers at Uppsala University is actively improving this web app. By contributing your assessment and usage data annonymously, you can help us in making TeleCoach more effective for more people. Select the types of data you wish to contribute. You can opt-out anytime.",
-		"types": {
-			"usage_data": {
-				"title": "Usage data",
-				"description": "Share the pages you will visit in this app along with a timestamp and a random identification."
-			},
-			"assessment_data": {
-				"title": "Assessment results",
-				"description": "Share your assessment results along with a timestamp and a random identification."
-			}
-		}
-	},
 	"A": {
 		"risky_use": {
 			"title": "Intag och riskbruk",

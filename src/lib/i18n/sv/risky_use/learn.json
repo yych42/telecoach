@@ -1,0 +1,39 @@
+{
+	"lower_risk": {
+		"title": "Lägre risk",
+		"1": "Att dricka ½ standardglas, motsvarande en lättöl, ett par gånger i veckan är så lite att det troligen inte är skadligt. Någon som dricker upp till 10 standardglas anses ha en låg risk. Risken ökar med ökad konsumtion."
+	},
+	"misuse": {
+		"title": "Riskbruk av alkohol",
+		"1": "Någon som dricker mer än 10 standardglas per vecka anses ha \"alkoholmissbruk\". Med denna konsumtionsnivå finns det risker för hälsoproblem såsom trötthet, depression, magproblem, sömnstörningar, högt blodtryck, irritabilitet, oregelbunden hjärtrytm och ångest.",
+		"2": "Det kan även leda till ett allvarligt alkoholbruk med kännbara negativa konsekvenser (det som oftast menas med ”alkoholberoende”). Här ser man även en ökning av sociala problem."
+	},
+	"harmful_use": {
+		"title": "Kraftigt ökad risk",
+		"1": "En kvinna som dricker mer än 14 standardglas per vecka bedöms ha ett ”skadligt bruk” av alkohol. Här finns en hög risk att hamna i ett allvarligt alkoholbruk med kännbara negativa konsekvenser. Risken ökar också för att dra på sig allvarliga skador, varav vissa är svåra att reparera.",
+		"2": "Det kan röra sig om högt blodtryck, ryggbesvär och andra muskelbesvär, infektioner, psykiska besvär, leverskador, minskad sexlust, infertilitet eller sociala problem. Här förekommer även kognitiva (tankemässiga) störningar.",
+		"3": "Risken stor att hamna i ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
+	},
+	"binge_drinking": {
+		"title": "Gränser för berusningsdrickande",
+		"1": "Gränserna är könsindelade baserade på den forskning som gjorts. För kvinnor är berusningsdrickande lika med 4 standardglas eller mer vid ett och samma tillfälle eller 1 eller flera gånger i månaden. Under graviditet rekommenderas ingen alkohol!"
+	},
+	"risk_value_expectancy_survey": {
+		"1": {
+			"title": "Hur stor är din kunskap om vilka risker som finns?",
+			"labels": ["Liten", "NA", "NA", "NA", "Stor"]
+		},
+		"2": {
+			"title": "I vilken utsträckning tror du att ditt alkoholintag är för stort?",
+			"labels": ["Lite", "NA", "NA", "NA", "Mycket"]
+		},
+		"3": {
+			"title": "Hur viktigt är det för dig att minska ditt alkoholbruk?",
+			"labels": ["Oviktigt", "NA", "NA", "NA", "Viktigt"]
+		},
+		"4": {
+			"title": "Hur säker är du på att du kan minska ditt alkoholbruk om du bestämmer dig?",
+			"labels": ["Osäker", "NA", "NA", "NA", "Säker"]
+		}
+	}
+}

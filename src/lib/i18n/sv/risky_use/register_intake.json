@@ -1,7 +1,7 @@
 {
 	"intro": {
-		"title": "Register your intake for the past 7 days",
-		"description": "By registering, you can find out if your intake is risky. \nOn the following pages you can register one day at a time, starting from seven days ago.",
+		"title": "Registrera ditt intag de senaste sju dagarna",
+		"description": "Genom att registrera kan du få veta om ditt intag innebär ett riskbruk.\nPå följande sidor kan du registrera en dag i taget med start för sju dagar sedan.",
 		"start_button": "Register"
 	},
 	"tlfb": {
@@ -16,10 +16,21 @@
 	"result": {
 		"title": { "your_result": "Ditt resultat", "standard_glass": "standardglas" },
 		"description": {
+			"new_se_guideline": "De senaste riktlinjerna från Socialstyrelsen rekommenderar att man inte dricker mer än 10 standardglas per vecka.",
 			"male": "Baserat på vetenskapliga studier bör män dricka som mest 14 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser.",
 			"female": "Baserat på vetenskapliga studier bör kvinnor dricka som mest 9 standardglas under en vecka. Högre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
 		},
 		"risk_levels": {
+			"new_se_guideline": {
+				"low": {
+					"title": "Lägre hälsorisker!",
+					"desc": "Ju mindre du dricker, desto lägre är dina hälsorisker.\n\nSamtidigt är hälsoriskerna för att dricka färre än 10 standardglas lägre än för de som dricker 10 eller fler standardglas."
+				},
+				"high": {
+					"title": "Över veckorekommendation",
+					"desc": "Baserat på de senaste rekommendationerna anses det vara riskabelt alkoholbruk att dricka mer än 10 standardglas under loppet av en vecka.\n\nHögre konsumtion medför ökade risker för skador på dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med betydande negativa konsekvenser."
+				}
+			},
 			"male": {
 				"0-14": {
 					"title": "Lägre hälsorisker!",

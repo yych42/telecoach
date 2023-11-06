@@ -14,9 +14,9 @@ const config = {
 			loader: async () => (await import('./en/common.json')).default
 		},
 		{
-			locale: 'se',
+			locale: 'sv',
 			key: 'common',
-			loader: async () => (await import('./se/common.json')).default
+			loader: async () => (await import('./sv/common.json')).default
 		},
 		{
 			locale: 'en',
@@ -24,9 +24,9 @@ const config = {
 			loader: async () => (await import('./en/home.json')).default
 		},
 		{
-			locale: 'se',
+			locale: 'sv',
 			key: 'home',
-			loader: async () => (await import('./se/home.json')).default
+			loader: async () => (await import('./sv/home.json')).default
 		},
 		{
 			locale: 'en',
@@ -34,14 +34,19 @@ const config = {
 			loader: async () => (await import('./en/risky_use/register_intake.json')).default
 		},
 		{
-			locale: 'se',
+			locale: 'sv',
 			key: 'register_intake',
-			loader: async () => (await import('./se/risky_use/register_intake.json')).default
+			loader: async () => (await import('./sv/risky_use/register_intake.json')).default
 		},
 		{
 			locale: 'en',
 			key: 'learn',
 			loader: async () => (await import('./en/risky_use/learn.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'learn',
+			loader: async () => (await import('./sv/risky_use/learn.json')).default
 		}
 	],
 	preprocess: 'preserveArrays'
