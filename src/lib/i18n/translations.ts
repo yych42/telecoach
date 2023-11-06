@@ -5,7 +5,7 @@ import lang from './lang.json';
 const config = {
 	translations: {
 		en: { lang },
-		se: { lang }
+		sv: { lang }
 	},
 	loaders: [
 		{

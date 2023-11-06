@@ -27,6 +27,7 @@
 			<ul class="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52">
 				<li>
 					<button
+						tabindex="0"
 						on:click={() => {
 							loadTranslations('en');
 						}}>English</button
@@ -34,13 +35,14 @@
 				</li>
 				<li>
 					<button
+						tabindex="0"
 						on:click={() => {
 							loadTranslations('sv');
 						}}>Svenska</button
 					>
 				</li>
-				<li><button>العربية</button></li>
-				<li><button>简体中文</button></li>
+				<li><button class="opacity-50" disabled>العربية</button></li>
+				<li><button class="opacity-50">简体中文</button></li>
 			</ul>
 		</div>
 	</div>
