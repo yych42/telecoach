@@ -24,7 +24,8 @@
 	<!-- Submodules -->
 	<!-- 1 -->
 	<div class="flex flex-col space-y-2" slot="content">
-		<div
+		<a
+			href="/say-no/risk-situations"
 			role="button"
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"
 		>
@@ -43,7 +44,7 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.say_no.modules.1.title')}</p>
-		</div>
+		</a>
 		<!-- 2 -->
 		<div
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"

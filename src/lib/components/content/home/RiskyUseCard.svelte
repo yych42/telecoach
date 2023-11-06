@@ -45,7 +45,9 @@
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.risky_use.modules.1.title')}</p>
 		</a>
-		<div
+		<a
+			href="/risky-use/learn"
+			role="button"
 			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50 rounded-md transition-colors"
 		>
 			<svg
@@ -64,6 +66,6 @@
 			</svg>
 
 			<p class="pl-3 text-base">{$t('home.A.risky_use.modules.2.title')}</p>
-		</div>
+		</a>
 	</div>
 </ModuleCard>

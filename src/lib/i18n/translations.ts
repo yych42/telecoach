@@ -37,8 +37,14 @@ const config = {
 			locale: 'se',
 			key: 'register_intake',
 			loader: async () => (await import('./se/risky_use/register_intake.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'learn',
+			loader: async () => (await import('./en/risky_use/learn.json')).default
 		}
-	]
+	],
+	preprocess: 'preserveArrays'
 };
 
 export const { t, locale, locales, loading, loadTranslations } = new i18n(config);
