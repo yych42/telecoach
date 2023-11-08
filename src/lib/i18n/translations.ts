@@ -47,6 +47,16 @@ const config = {
 			locale: 'sv',
 			key: 'learn',
 			loader: async () => (await import('./sv/risky_use/learn.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'research',
+			loader: async () => (await import('./en/research.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'research',
+			loader: async () => (await import('./sv/research.json')).default
 		}
 	],
 	preprocess: 'preserveArrays'
