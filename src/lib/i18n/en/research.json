@@ -1,7 +1,7 @@
 {
 	"homescreen_prompt": "Would you like to contribute to scientific research?",
 	"research_preference": {
-		"title": "Contribute Data for Reserach",
+		"title": "Contribute Data for Research",
 		"description": "Choose which data you would like to contribute anonymously for scientific research.",
 		"options": {
 			"usage": {
