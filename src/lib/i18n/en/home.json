@@ -1,13 +1,13 @@
 {
 	"A": {
 		"risky_use": {
-			"title": "Intake and Risky Use",
+			"title": "Intake and hazardous drinking",
 			"modules": {
 				"1": {
 					"title": "Register intake"
 				},
 				"2": {
-					"title": "Risky alcohol use"
+					"title": "Hazardous drinking"
 				}
 			}
 		},
@@ -35,7 +35,7 @@
 					"title": "Positive thoughts"
 				},
 				"3": {
-					"title": "Handle cravings for alcohol"
+					"title": "Coping with the urge to drink"
 				}
 			}
 		}
@@ -48,7 +48,7 @@
 			"title": "Do I have an alcohol use problem?",
 			"modules": {
 				"1": {
-					"title": "Early signs of risky use"
+					"title": "Early signs of hazardous drinking"
 				},
 				"2": {
 					"title": "Signs of serious use"

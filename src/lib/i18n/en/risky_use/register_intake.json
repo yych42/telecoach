@@ -1,7 +1,7 @@
 {
 	"intro": {
 		"title": "Register your intake for the past 7 days",
-		"description": "By registering, you can find out if your intake is risky. \nOn the following pages you can register one day at a time, starting from seven days ago.",
+		"description": "By registering, you can find out if your intake is harzardous. \nOn the following pages you can register one day at a time, starting from seven days ago.",
 		"start_button": "Register"
 	},
 	"tlfb": {
@@ -28,7 +28,7 @@
 				},
 				"high": {
 					"title": "Above weekly recommendation",
-					"desc": "Based on the latest recommendation, drinking more than 10 standard drinks over the course of a week is considered risky alchol use.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
+					"desc": "Based on the latest recommendation, drinking more than 10 standard drinks over the course of a week is considered hazardous drinking.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
 				}
 			},
 			"male": {
