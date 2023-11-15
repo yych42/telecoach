@@ -1,46 +1,59 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/translations';
 	import LikertScale from '$lib/components/LikertScale.svelte';
+	import { fly } from 'svelte/transition';
 
-	let aase_items: Record<number, number> = {
-		1: -1,
-		2: -1,
-		3: -1,
-		4: -1,
-		5: -1,
-		6: -1,
-		7: -1,
-		8: -1,
-		9: -1,
-		10: -1,
-		11: -1,
-		12: -1
-	};
+	let aase_items = [
+		{ id: 1, value: -1 },
+		{ id: 2, value: -1 },
+		{ id: 3, value: -1 },
+		{ id: 4, value: -1 },
+		{ id: 5, value: -1 },
+		{ id: 6, value: -1 },
+		{ id: 7, value: -1 },
+		{ id: 8, value: -1 },
+		{ id: 9, value: -1 },
+		{ id: 10, value: -1 },
+		{ id: 11, value: -1 },
+		{ id: 12, value: -1 }
+	];
 
 	function canDisplayItem(index: number) {
 		// Check if all previous items are filled out
-		for (let i = 1; i < index; i++) {
-			if (aase_items[i] === -1) {
+		for (let i = 0; i < index - 1; i++) {
+			if (aase_items[i].value === -1) {
 				return false;
 			}
 		}
 		return true;
 	}
 
+	function scrollTo(element: HTMLDivElement) {
+		element.scrollIntoView({ behavior: 'smooth' });
+	}
+
 	// Print the updated value of the LikertScale to the console
 	$: console.log(aase_items);
 </script>
 
-<div class="px-6 flex flex-col space-y-4 pb-6">
-	<p>{$t('risk_situations.assessment.AASE_risk_survey.header')}</p>
+<div class="px-6 pb-6">
+	<p class="text-lg font-semibold">{$t('risk_situations.title')}</p>
+	<p class="pt-2 pb-8">{$t('risk_situations.assessment.AASE_risk_survey.description')}</p>
 
-	{#each Object.keys(aase_items) as key (key)}
-		{#if canDisplayItem(Number(key))}
-			<LikertScale
-				question={$t(`risk_situations.assessment.AASE_risk_survey.${key}.title`)}
-				topLabels={$t(`risk_situations.assessment.AASE_risk_survey.${key}.labels`)}
-				bind:selectedValue={aase_items[key]}
-			/>
-		{/if}
-	{/each}
+	<p class="pb-4">{$t('risk_situations.assessment.AASE_risk_survey.header')}</p>
+	<div class="flex flex-col space-y-4">
+		{#each aase_items as item (item.id)}
+			{#if canDisplayItem(item.id)}
+				<div use:scrollTo>
+					<div in:fly={{ y: 10, duration: 200 }}>
+						<LikertScale
+							question={$t(`risk_situations.assessment.AASE_risk_survey.${item.id}.title`)}
+							topLabels={$t(`risk_situations.assessment.AASE_risk_survey.${item.id}.labels`)}
+							bind:selectedValue={item.value}
+						/>
+					</div>
+				</div>
+			{/if}
+		{/each}
+	</div>
 </div>

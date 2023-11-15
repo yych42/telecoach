@@ -1,8 +1,9 @@
 {
+	"title": "Understand your volunerable situations",
 	"assessment": {
-		"description": "This lists 1 out of 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
 		"AASE_risk_survey": {
-			"header": "How confident are you that you will not drink in the following situation...",
+			"header": "How confident are you that you will not drink in the following situation?",
+			"description": "This 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
 			"1": {
 				"title": "When I feel depressed.",
 				"labels": [

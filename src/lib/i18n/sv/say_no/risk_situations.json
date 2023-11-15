@@ -1,6 +1,6 @@
 {
 	"assessment": {
-		"description": "This lists 1 out of 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
+		"description": "This lists 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
 		"AASE_risk_survey": {
 			"header": "How sure are you that you do not drink in the following situation...",
 			"1": {
