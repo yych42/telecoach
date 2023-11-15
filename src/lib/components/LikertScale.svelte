@@ -8,10 +8,15 @@
 	<legend class="block text-lg font-medium leading-6 text-gray-900 text-center">{question}</legend>
 	<div class="mt-6 mb-3 flex flex-row justify-between uppercase font-mono text-slate-500">
 		<span class="text-sm">{topLabels[0]}</span>
-		<span class="text-sm {topLabels[1] === 'NA' ? 'opacity-0' : ''}">{topLabels[1]}</span>
-		<span class="text-sm {topLabels[2] === 'NA' ? 'opacity-0' : ''}">{topLabels[2]}</span>
-		<span class="text-sm {topLabels[3] === 'NA' ? 'opacity-0' : ''}">{topLabels[3]}</span>
-		<span class="text-sm {topLabels[4] === 'NA' ? 'opacity-0' : ''}">{topLabels[4]}</span>
+		<span class="text-sm text-left {topLabels[1] === 'NA' ? 'opacity-0' : ''}">{topLabels[1]}</span>
+		<span class="text-sm text-center {topLabels[2] === 'NA' ? 'opacity-0' : ''}"
+			>{topLabels[2]}</span
+		>
+		<span class="text-sm text-center {topLabels[3] === 'NA' ? 'opacity-0' : ''}"
+			>{topLabels[3]}</span
+		>
+		<span class="text-sm text-right {topLabels[4] === 'NA' ? 'opacity-0' : ''}">{topLabels[4]}</span
+		>
 	</div>
 	<fieldset>
 		<div class="flex items-center space-x-3 justify-between">
