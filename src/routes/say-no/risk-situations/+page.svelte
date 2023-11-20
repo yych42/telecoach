@@ -2,6 +2,8 @@
 	import { t } from '$lib/i18n/translations';
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { fly } from 'svelte/transition';
+	import { createAASE12Session, runAASEAnalysis, addResult } from '$lib/assessments/aase12/aase';
+	import { goto } from '$app/navigation';
 
 	let aase_items = [
 		{ id: 1, value: -1 },
@@ -32,8 +34,15 @@
 		element.scrollIntoView({ behavior: 'smooth' });
 	}
 
-	// Print the updated value of the LikertScale to the console
-	$: console.log(aase_items);
+	$: if (aase_items.every((item) => item.value !== -1)) {
+		const session = createAASE12Session(aase_items);
+		const feedback = runAASEAnalysis(session);
+		addResult(session, feedback).then((id) => {
+			if (id != -1) {
+				goto('/say-no/risk-situations/result/' + id);
+			}
+		});
+	}
 </script>
 
 <div class="px-6 pb-6">

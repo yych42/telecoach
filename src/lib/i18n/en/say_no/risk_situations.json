@@ -133,21 +133,21 @@
 					"unsure": "You are about equally unsure about not drinking in all situations."
 				},
 				"AASE_top_safe": {
-					"title": "You are most sure about not drinking alcohol",
+					"title": "You are most sure about not drinking alcohol when…",
 					"alts": {
-						"negative_emotion": "when you experience difficult emotions",
-						"positive_social": "when you are happy or with others",
-						"physical_discomfort": "when you have physical discomfort or other issues",
-						"craving": "when you feel a craving or want to challenge the craving for alcohol"
+						"negative_affect": "You experience difficult emotions",
+						"social_positive": "You are happy or with others",
+						"physical_and_other_concerns": "You have physical discomfort or other issues",
+						"craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
 					}
 				},
 				"AASE_top_risk": {
-					"title": "You are less sure about not drinking alcohol",
+					"title": "You are less sure about not drinking alcohol when…",
 					"alts": {
-						"negative_emotion": "when you experience difficult emotions",
-						"positive_social": "when you are happy or with others",
-						"physical_discomfort": "when you have physical discomfort or other issues",
-						"craving": "when you feel a craving or want to challenge the craving for alcohol"
+						"negative_affect": "You experience difficult emotions",
+						"social_positive": "You are happy or with others",
+						"physical_and_other_concerns": "You have physical discomfort or other issues",
+						"craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
 					}
 				}
 			},
@@ -156,21 +156,21 @@
 				"plural": "Try the following exercises that can help you manage the situations where you feel least sure about abstaining from alcohol."
 			},
 			"links": {
-				"negative_emotion": {
+				"negative_affect": {
 					"title": "Positive thoughts",
 					"path": "positive-thoughts"
 				},
-				"positive_social": {
+				"social_positive": {
 					"title": "Say no to alcohol",
 					"path": "five-principles"
 				},
-				"physical_discomfort": {
+				"physical_and_other_concerns": {
 					"title": "Relaxation exercises",
 					"path": "relaxation"
 				},
-				"craving": {
+				"craving_and_urges": {
 					"title": "Cope with the urge to drink",
-					"path": "manage-cravings"
+					"path": "manage-craving"
 				}
 			}
 		}
