@@ -42,7 +42,7 @@
 </script>
 
 <div
-	class="flex items-center rounded-2xl shadow-lg p-6 border-t border-x last:border-b bg-slate-50"
+	class="flex items-center rounded-2xl shadow-lg sm:p-6 p-4 border-t border-x last:border-b bg-slate-50"
 >
 	<audio bind:this={audio} src={audioSrc} />
 	<div class="rounded-full mr-4">

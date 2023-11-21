@@ -1,23 +1,42 @@
 {
-	"Five Principles": "Five Principles",
-	"Follow five key principles to effectively say no to alcohol": "Follow five key principles to effectively say no to alcohol",
-	"Mark how well you think this principle can work for you.": "Mark how well you think this principle can work for you.",
-	"Principle 1": "Principle 1",
-	"Say \"No, thank you\" right away. Say it firmly and clearly. If you hesitate, others may think you don't mean what you say.": "Say \"No, thank you\" right away. Say it firmly and clearly. If you hesitate, others may think you don't mean what you say.",
-	"Principle 2": "Principle 2",
-	"Suggest an alternative. When you say \"No, thank you\", suggest doing something else, such as drinking juice or coffee or doing something completely different, such as going for a walk.": "Suggest an alternative. When you say \"No, thank you\", suggest doing something else, such as drinking juice or coffee or doing something completely different, such as going for a walk.",
-	"Principle 3": "Principle 3",
-	"Tell the other person to stop pressuring you. Respond so that you regain control. If they continue to press, for example: \"You're so boring\", respond with something like \"What I find boring is that you're trying to make me do something I don't want to do.\"": "Tell the other person to stop pressuring you. Respond so that you regain control. If they continue to press, for example: \"You're so boring\", respond with something like \"What I find boring is that you're trying to make me do something I don't want to do.\"",
-	"Principle 4": "Principle 4",
-	"Change the subject. After saying \"No, thank you\" you can start talking about something else, for example \"No, thank you, I don't drink. How have you been since we last spoke?\"": "Change the subject. After saying \"No, thank you\" you can start talking about something else, for example \"No, thank you, I don't drink. How have you been since we last spoke?\"",
-	"Principle 5": "Principle 5",
-	"Avoid excuses or vague answers. If you say \"No thanks, not right now...\" others may interpret it as an undecided answer. It is better to simply say \"No thanks, I don't drink anymore.\"": "Avoid excuses or vague answers. If you say \"No thanks, not right now...\" others may interpret it as an undecided answer. It is better to simply say \"No thanks, I don't drink anymore.\"",
-	"Practice using the five principles so that you are prepared for future situations where you might want to say no to achieve your goal.": "Practice using the five principles so that you are prepared for future situations where you might want to say no to achieve your goal.",
-	"How much do you know about saying no when someone offers you alcohol?": "How much do you know about saying no when someone offers you alcohol?",
-	"A lot": "A lot",
-	"Little": "Little",
-	"How confident are you that you can say no when someone offers you alcohol?": "How confident are you that you can say no when someone offers you alcohol?",
-	"Confident": "Confident",
-	"Unsure": "Unsure",
-	"If you are less confident (≤3), what do you need to do to feel more confident?": "If you are less confident (≤3), what do you need to do to feel more confident?"
+	"title": "Fem principer",
+	"description": "Följ fem nyckelprinciper för att effektivt säga nej till alkohol.",
+	"instruction": "Markera hur väl du tycker principen kan fungera för dig.",
+	"strategy": {
+		"1": {
+			"caption": "Princip 1",
+			"content": "Säg ”Nej, tack” på en gång. Säg det bestämt och tydligt. Om du tvekar kanske andra tror att du inte menar det du säger."
+		},
+		"2": {
+			"caption": "Princip 2",
+			"content": "Föreslå ett alternativ. När du sagt ”Nej, tack”, föreslå att ni gör någonting annat, till exempel att ni dricker juice eller kaffe eller gör något helt annat, som att ni går en promenad."
+		},
+		"3": {
+			"caption": "Princip 3",
+			"content": "Be den andre sluta pressa dig. Svara så att du återtar kontrollen. Om den fortsätter pressa, till exempel: ”Vad tråkig du är”, svara till exempel ”Det jag tycker är tråkigt är att du försöker få mig att göra någonting jag inte vill.”"
+		},
+		"4": {
+			"caption": "Princip 4",
+			"content": "Byt samtalsämne. När du sagt ”Nej, tack” kan du börja tala om någonting annat, till exempel ”Nej, tack, jag dricker inte. Hur har du haft det sen vi hördes senast?”"
+		},
+		"5": {
+			"caption": "Princip 5",
+			"content": "Undvik ursäkter eller vaga svar. Säger du ”Nej tack, inte just nu...” kan andra tolka det som att du inte bestämt dig. Bättre är att enkelt säga ”Nej tack, jag dricker inte längre.”"
+		},
+		"response_labels": [
+			"Definitivt kommer inte att fungera",
+			"NA",
+			"NA",
+			"NA",
+			"Definitivt kommer att fungera"
+		],
+		"practice_tip": "Öva på att använda de fem principerna så att du är förberedd för framtida situationer där du skulle vilja tacka nej för att uppnå ditt mål."
+	},
+	"strategies_evaluation": {
+		"knowledge_question": "Hur mycket vet du om att tacka nej när någon erbjuder dig alkohol?",
+		"knowledge_labels": ["Litet", "NA", "NA", "NA", "Mycket"],
+		"confidence_question": "Hur säker är du på att du kan tacka nej när någon erbjuder dig alkohol?",
+		"confidence_labels": ["Osäker", "NA", "NA", "NA", "Säker"],
+		"confidence_selfhelp": "Vad behöver du göra för att känna dig säkrare?"
+	}
 }

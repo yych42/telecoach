@@ -97,7 +97,7 @@
 	{#each refusalStrategiesItems as item (item.id)}
 		<TipRating
 			bind:selectedValue={item.rating}
-			content={item.content}
+			content={$t(`five_strategies.strategy.${item.id}.content`)}
 			caption={$t(`five_strategies.strategy.${item.id}.caption`)}
 		/>
 	{/each}
@@ -105,17 +105,15 @@
 
 <p class="px-6">{$t(`five_strategies.strategy.practice_tip`)}</p>
 
-<div class="border-t border-gray-200" />
-
 <div class="py-2">
 	<LikertScale
 		bind:selectedValue={refusalStrategiesEvaluationItems[0].rating}
-		question={refusalStrategiesEvaluationItems[0].content}
+		question={$t(`five_strategies.strategies_evaluation.knowledge_question`)}
 		topLabels={$t(`five_strategies.strategies_evaluation.knowledge_labels`)}
 	/>
 	<LikertScale
 		bind:selectedValue={refusalStrategiesEvaluationItems[1].rating}
-		question={refusalStrategiesEvaluationItems[1].content}
+		question={$t(`five_strategies.strategies_evaluation.confidence_question`)}
 		topLabels={$t(`five_strategies.strategies_evaluation.confidence_labels`)}
 	/>
 	{#if refusalStrategiesEvaluationItems[1].rating <= 3 && refusalStrategiesEvaluationItems[1].rating > 0}
@@ -134,6 +132,10 @@
 			</div>
 		</div>
 	{/if}
+</div>
 
-	<button on:click={saveResponses} class="btn btn-primary w-full mt-4">Save and go home </button>
+<div class="p-6">
+	<button on:click={saveResponses} class="btn btn-primary w-full"
+		>{$t(`common.button.save_and_go_home`)}</button
+	>
 </div>

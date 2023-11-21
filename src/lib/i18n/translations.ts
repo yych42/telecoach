@@ -94,7 +94,7 @@ const config = {
 			loader: async () => (await import('./en/feel_better/relaxation.json')).default
 		},
 		{
-			locale: 'ev',
+			locale: 'sv',
 			key: 'relaxation',
 			loader: async () => (await import('./sv/feel_better/relaxation.json')).default
 		}
