@@ -67,8 +67,9 @@
 			<p class="pl-3 text-base">{$t('home.A.say_no.modules.2.title')}</p>
 		</a>
 		<!-- 3 -->
-		<div
+		<a
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"
+			href="/say-no/body-language"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -85,6 +86,6 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.say_no.modules.3.title')}</p>
-		</div>
+		</a>
 	</div>
 </ModuleCard>

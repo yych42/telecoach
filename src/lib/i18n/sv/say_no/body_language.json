@@ -1,0 +1,19 @@
+{
+	"title": "Säkert kroppsspråk",
+	"content": {
+		"1": "Fundera på vad som ger ett osäkert intryck. Tänk på en person som du tycker ser osäker ut. Hur ser den personens kroppsspråk ut? När man känner sig osäker brukar man ofta krypa ihop lite och undvika att se folk i ögonen. Då signalerar man osäkerhet.",
+		"2": "Hur kan du ge ett säkert intryck? Öva på att sträcka på ryggen, titta dig själv i ögonen i en spegel och säg till exempel “Nej, tack. Jag dricker inte alkohol.”",
+		"3": "Testa i verkligheten. När du till exempel talar med en person i en affär eller med en vän, öva på att sträcka på dig och titta i ögonen när du talar med personen. Lägg sedan märke till hur det känns! Signalerar du säkerhet kan du öka ditt självförtroende!"
+	},
+	"assessment": {
+		"1": {
+			"question": "Hur mycket vet du om hur ditt kroppsspråk påverkar din förmåga att säga nej till alkohol?",
+			"labels": ["Litet", "NA", "NA", "NA", "Mycket"]
+		},
+		"2": {
+			"question": "Hur säker är du på att du kan tacka nej när någon erbjuder dig alkohol?",
+			"labels": ["Osäker", "NA", "NA", "NA", "Säker"]
+		},
+		"3": "Om du är mindre säker (≤3), vad behöver du göra för att känna dig säkrare?"
+	}
+}

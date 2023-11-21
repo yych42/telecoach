@@ -3,6 +3,7 @@ import Dexie, { type Table } from 'dexie';
 import type { TLFBSession } from './assessments/tlfb/types';
 import type { AASE12Session, AASE12Feedback } from './assessments/aase12/types';
 import type { FiveStrategiesSession } from './assessments/refusal-strategies/types';
+import type { BodyLanguageSession } from './assessments/body-language/types';
 
 export interface TLFBSevenDayDrinks {
 	id?: number;
@@ -25,6 +26,12 @@ export interface RefusalStrategiesAssessment {
 	rawData: FiveStrategiesSession;
 }
 
+export interface BodyLanguageAssessment {
+	id?: number;
+	timestamp: string;
+	rawData: BodyLanguageSession;
+}
+
 export interface ModuleVisit {
 	id?: number;
 	timestamp: string;
@@ -45,14 +52,16 @@ export class TeleCoachDexie extends Dexie {
 	sevenDayDrinks!: Table<TLFBSevenDayDrinks>;
 	aaseAssessments!: Table<AASE12Assessment>;
 	fiveStrategiesAssessments!: Table<RefusalStrategiesAssessment>;
+	bodyLanguageAssessments!: Table<BodyLanguageAssessment>;
 
 	constructor() {
 		super('TeleCoach User Data');
-		this.version(3).stores({
+		this.version(4).stores({
 			// Primary key and indexed props
 			sevenDayDrinks: '++id, startDate, drinks',
 			aaseAssessments: '++id, timestamp',
 			fiveStrategiesAssessments: '++id, timestamp',
+			bodyLanguageAssessments: '++id, timestamp',
 			moduleVisits: '++id, timestamp'
 		});
 	}
