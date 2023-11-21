@@ -31,6 +31,7 @@
 <h1 class="px-6 text-lg font-semibold">
 	{$t('risk_situations.title')}
 </h1>
+
 {#if queriedResult != null}
 	{#if queriedResult.feedback.high.length == 4}
 		<p class="px-6">{$t(`risk_situations.assessment.result.scenario.AASE_tied.confident`)}</p>
@@ -38,7 +39,7 @@
 		<p class="px-6">{$t(`risk_situations.assessment.result.scenario.AASE_tied.unsure`)}</p>
 	{:else}
 		<!-- A list of most confident areas -->
-		<div class="rounded-2xl px-2 bg-green-200 border border-green-300">
+		<div class="mx-2 rounded-2xl px-2 bg-green-200 border border-green-300">
 			<p class="py-2 px-1 text-xs font-mono font-medium uppercase text-green-700">
 				{$t(`risk_situations.assessment.result.scenario.AASE_top_safe.title`)}
 			</p>
@@ -54,7 +55,7 @@
 		</div>
 
 		<!-- A list of least confident areas -->
-		<div class="rounded-2xl px-2 bg-yellow-100 border border-yellow-200">
+		<div class="mx-2 rounded-2xl px-2 bg-yellow-100 border border-yellow-200">
 			<p class="py-2 px-1 text-xs font-mono font-medium uppercase text-yellow-700">
 				{$t(`risk_situations.assessment.result.scenario.AASE_top_risk.title`)}
 			</p>
@@ -77,7 +78,7 @@
 			}`
 		)}
 	</p>
-	<div class="flex flex-col space-y-2">
+	<div class="px-2 pb-6 flex flex-col space-y-2">
 		{#each queriedResult.feedback.low as item}
 			{#if item == 'Craving and Urges'}
 				<a
@@ -172,7 +173,7 @@
 			{:else if item == 'Social Positive'}
 				<a
 					class="p-4 rounded-lg transition-colors bg-yellow-100 border-2 border-yellow-100 hover:border-yellow-300 flex"
-					href="/say-no/five-principles"
+					href="/say-no/five-strategies"
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"

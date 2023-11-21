@@ -95,8 +95,10 @@
 			</div>
 		</div>
 	{/if}
+</div>
 
-	<button on:click={saveResponses} class="btn btn-primary w-full mt-4"
+<div class="p-6">
+	<button on:click={saveResponses} class="btn btn-primary w-full"
 		>{$t(`common.button.save_and_go_home`)}</button
 	>
 </div>
