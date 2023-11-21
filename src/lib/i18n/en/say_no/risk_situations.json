@@ -142,7 +142,7 @@
 					}
 				},
 				"AASE_top_risk": {
-					"title": "You are less sure about not drinking alcohol when…",
+					"title": "You are least sure about not drinking alcohol when…",
 					"alts": {
 						"negative_affect": "You experience difficult emotions",
 						"social_positive": "You are happy or with others",
