@@ -87,6 +87,16 @@ const config = {
 			locale: 'sv',
 			key: 'body_language',
 			loader: async () => (await import('./sv/say_no/body_language.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'relaxation',
+			loader: async () => (await import('./en/feel_better/relaxation.json')).default
+		},
+		{
+			locale: 'ev',
+			key: 'relaxation',
+			loader: async () => (await import('./sv/feel_better/relaxation.json')).default
 		}
 	],
 	preprocess: 'preserveArrays'

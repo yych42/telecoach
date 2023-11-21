@@ -24,9 +24,10 @@
 	<!-- Submodules -->
 	<!-- 1 -->
 	<div class="flex flex-col space-y-2" slot="content">
-		<div
+		<a
 			role="button"
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
+			href="/feel-better/relaxation-excercise"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -43,10 +44,11 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.feel_better.modules.1.title')}</p>
-		</div>
+		</a>
 		<!-- 2 -->
-		<div
+		<a
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
+			href="/feel-better/positive-thoughts"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -63,10 +65,11 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.feel_better.modules.2.title')}</p>
-		</div>
+		</a>
 		<!-- 3 -->
-		<div
+		<a
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
+			href="/feel-better/cope"
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -83,6 +86,6 @@
 				/>
 			</svg>
 			<p class="pl-3 text-base">{$t('home.A.feel_better.modules.3.title')}</p>
-		</div>
+		</a>
 	</div>
 </ModuleCard>
