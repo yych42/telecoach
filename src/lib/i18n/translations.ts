@@ -77,6 +77,16 @@ const config = {
 			locale: 'sv',
 			key: 'five_strategies',
 			loader: async () => (await import('./sv/say_no/five_strategies.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'body_language',
+			loader: async () => (await import('./en/say_no/body_language.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'body_language',
+			loader: async () => (await import('./sv/say_no/body_language.json')).default
 		}
 	],
 	preprocess: 'preserveArrays'
