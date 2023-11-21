@@ -28,9 +28,9 @@
 	}
 </script>
 
-<div class="px-6">
-	<p class="text-lg font-semibold">{$t('risk_situations.title')}</p>
-</div>
+<h1 class="px-6 text-lg font-semibold">
+	{$t('risk_situations.title')}
+</h1>
 {#if queriedResult != null}
 	{#if queriedResult.feedback.high.length == 4}
 		<p class="px-6">{$t(`risk_situations.assessment.result.scenario.AASE_tied.confident`)}</p>

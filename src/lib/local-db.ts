@@ -2,6 +2,7 @@
 import Dexie, { type Table } from 'dexie';
 import type { TLFBSession } from './assessments/tlfb/types';
 import type { AASE12Session, AASE12Feedback } from './assessments/aase12/types';
+import type { FiveStrategiesSession } from './assessments/refusal-strategies/types';
 
 export interface TLFBSevenDayDrinks {
 	id?: number;
@@ -16,6 +17,12 @@ export interface AASE12Assessment {
 	timestamp: string;
 	rawData: AASE12Session;
 	feedback: AASE12Feedback;
+}
+
+export interface RefusalStrategiesAssessment {
+	id?: number;
+	timestamp: string;
+	rawData: FiveStrategiesSession;
 }
 
 export interface ModuleVisit {
@@ -37,13 +44,15 @@ export class TeleCoachDexie extends Dexie {
 	// We just tell the typing system this is the case
 	sevenDayDrinks!: Table<TLFBSevenDayDrinks>;
 	aaseAssessments!: Table<AASE12Assessment>;
+	fiveStrategiesAssessments!: Table<RefusalStrategiesAssessment>;
 
 	constructor() {
 		super('TeleCoach User Data');
-		this.version(2).stores({
+		this.version(3).stores({
 			// Primary key and indexed props
 			sevenDayDrinks: '++id, startDate, drinks',
 			aaseAssessments: '++id, timestamp',
+			fiveStrategiesAssessments: '++id, timestamp',
 			moduleVisits: '++id, timestamp'
 		});
 	}
