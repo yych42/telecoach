@@ -157,20 +157,16 @@
 			},
 			"links": {
 				"negative_affect": {
-					"title": "Positive thoughts",
-					"path": "positive-thoughts"
+					"title": "Positive thoughts"
 				},
 				"social_positive": {
-					"title": "Say no to alcohol",
-					"path": "five-principles"
+					"title": "Say no to alcohol"
 				},
 				"physical_and_other_concerns": {
-					"title": "Relaxation exercises",
-					"path": "relaxation"
+					"title": "Relaxation exercise"
 				},
 				"craving_and_urges": {
-					"title": "Cope with the urge to drink",
-					"path": "manage-craving"
+					"title": "Coping with the urge to drink"
 				}
 			}
 		}

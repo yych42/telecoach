@@ -2,6 +2,8 @@
 	"button": {
 		"next": "Next",
 		"back": "Back",
-		"restart": "Restart"
+		"restart": "Restart",
+		"save_and_go_home": "Save and go home",
+		"go_home": "Go home"
 	}
 }

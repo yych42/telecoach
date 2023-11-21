@@ -1,175 +1,100 @@
 {
+	"title": "Risksituationer",
 	"assessment": {
-		"description": "This lists 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
 		"AASE_risk_survey": {
-			"header": "How sure are you that you do not drink in the following situation...",
+			"header": "Hur pass säker är du på att du inte dricker i följande situation?",
+			"description": "Här listas 12 situationer som är kopplade till en risk att dricka alkohol. Skatta situationerna på en skala mellan 1 och 5. Välj 5 om du är helt säker på att du inte dricker och 1 om du är osäker.",
 			"1": {
-				"title": "When I feel depressed.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag känner mig deprimerad.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"2": {
-				"title": "When I see others drinking at a bar or a party.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag ser andra dricka vid fester eller på krogen.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"3": {
-				"title": "When I am worried.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag är nervös eller orolig.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"4": {
-				"title": "When I have the urge to try just one drink to see what happens.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag får en lust att testa en enstaka drink för att se vad som händer.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"5": {
-				"title": "When I am excited or celebrating with others.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag är glad eller när jag firar med andra.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"6": {
-				"title": "When I am feeling a physical need or craving for alcohol.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag känner ett fysiskt sug efter alkohol.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"7": {
-				"title": "When I feel physically tired.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag känner mig fysiskt utmattad.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"8": {
-				"title": "When I concerned about someone else.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag oroar mig för någon annan.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"9": {
-				"title": "When I experience some physical pain or injury.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag har ont eller är skadad.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"10": {
-				"title": "When I feel like blowing up because of frustration.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag känner mig så frustrerad att det känns som om jag skulle explodera.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"11": {
-				"title": "When I want to test my will power over drinking.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När jag vill testa min kontroll över drickandet.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			},
 			"12": {
-				"title": "When people I used to drink with encourage me to drink.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
+				"title": "När personer jag tidigare drack tillsammans med uppmuntrar mig att dricka.",
+				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
 			}
 		},
 		"result": {
-			"title": "Result",
+			"title": "Resultat",
 			"scenario": {
 				"AASE_tied": {
-					"confident": "You are very sure or Extremely confident that you do not drink in all situations.",
-					"unsure": "You are about equally unsure about not drinking in all situations."
+					"confident": "Du är mycket säker eller helt säker på att du inte dricker i alla situationer.",
+					"unsure": "Du är ungefär lika osäker på att inte dricka i alla situationer."
 				},
 				"AASE_top_safe": {
-					"title": "You are most sure about not drinking alcohol",
+					"title": "Du är säkrast på att inte dricka alkohol när…",
 					"alts": {
-						"negative_emotion": "when you experience difficult emotions",
-						"positive_social": "when you are happy or with others",
-						"physical_discomfort": "when you have physical discomfort or other issues",
-						"craving": "when you feel a craving or want to challenge the craving for alcohol"
+						"negative_affect": "du känner jobbiga känslor",
+						"social_positive": "du är glad eller tillsammans med andra",
+						"physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
+						"craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
 					}
 				},
 				"AASE_top_risk": {
-					"title": "You are less sure about not drinking alcohol",
+					"title": "Du är minst säker på att inte dricka alkohol när…",
 					"alts": {
-						"negative_emotion": "when you experience difficult emotions",
-						"positive_social": "when you are happy or with others",
-						"physical_discomfort": "when you have physical discomfort or other issues",
-						"craving": "when you feel a craving or want to challenge the craving for alcohol"
+						"negative_affect": "du känner jobbiga känslor",
+						"social_positive": "du är glad eller tillsammans med andra",
+						"physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
+						"craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
 					}
 				}
 			},
 			"linksTitle": {
-				"singular": "Try the following exercise that can help you manage the situation where you feel unsure about abstaining from alcohol.",
-				"plural": "Try the following exercises that can help you manage the situations where you feel least sure about abstaining from alcohol."
+				"singular": "Prova följande övning som kan hjälpa dig hantera den situation där du känner dig osäker på att du kan avstå från att dricka alkohol.",
+				"plural": "Prova följande övningar som kan hjälpa dig hantera de situationer där du känner dig minst säker på att du kan avstå från att dricka alkohol."
 			},
 			"links": {
-				"negative_emotion": {
-					"title": "Positive thoughts",
-					"path": "positive-thoughts"
+				"negative_affect": {
+					"title": "Positiva tankar"
 				},
-				"positive_social": {
-					"title": "Say no to alcohol",
-					"path": "five-principles"
+				"social_positive": {
+					"title": "Tacka nej till alkohol"
 				},
-				"physical_discomfort": {
-					"title": "Relaxation exercises",
-					"path": "relaxation"
+				"physical_and_other_concerns": {
+					"title": "Avslappningsövningar"
 				},
-				"craving": {
-					"title": "Cope with the urge to drink",
-					"path": "manage-cravings"
+				"craving_and_urges": {
+					"title": "Hantera alkoholsuget"
 				}
 			}
 		}
