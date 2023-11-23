@@ -5,6 +5,7 @@ import type { AASE12Session, AASE12Feedback } from './assessments/aase12/types';
 import type { FiveStrategiesSession } from './assessments/refusal-strategies/types';
 import type { BodyLanguageSession } from './assessments/body-language/types';
 import type { PositiveThoughtsSession } from './assessments/positive-thoughts/types';
+import type { CopeSession } from './assessments/cope/types';
 
 export interface TLFBSevenDayDrinks {
 	id?: number;
@@ -39,6 +40,12 @@ export interface PositiveThoughtsAssessment {
 	rawData: PositiveThoughtsSession;
 }
 
+export interface CopeAssessment {
+	id?: number;
+	timestamp: string;
+	rawData: CopeSession;
+}
+
 export interface ModuleVisit {
 	id?: number;
 	timestamp: string;
@@ -61,16 +68,18 @@ export class TeleCoachDexie extends Dexie {
 	fiveStrategiesAssessments!: Table<RefusalStrategiesAssessment>;
 	bodyLanguageAssessments!: Table<BodyLanguageAssessment>;
 	positiveThoughtsAssessments!: Table<PositiveThoughtsAssessment>;
+	copingAssessments!: Table<CopeAssessment>;
 
 	constructor() {
 		super('TeleCoach User Data');
-		this.version(5).stores({
+		this.version(6).stores({
 			// Primary key and indexed props
 			sevenDayDrinks: '++id, startDate, drinks',
 			aaseAssessments: '++id, timestamp',
 			fiveStrategiesAssessments: '++id, timestamp',
 			bodyLanguageAssessments: '++id, timestamp',
 			positiveThoughtsAssessments: '++id, timestamp',
+			copingAssessments: '++id, timestamp',
 			moduleVisits: '++id, timestamp'
 		});
 	}
