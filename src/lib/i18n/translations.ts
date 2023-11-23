@@ -97,6 +97,26 @@ const config = {
 			locale: 'sv',
 			key: 'relaxation',
 			loader: async () => (await import('./sv/feel_better/relaxation.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'positive_thoughts',
+			loader: async () => (await import('./en/feel_better/positive_thoughts.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'positive_thoughts',
+			loader: async () => (await import('./sv/feel_better/positive_thoughts.json')).default
+		},
+		{
+			locale: 'en',
+			key: 'cope',
+			loader: async () => (await import('./en/feel_better/cope.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'cope',
+			loader: async () => (await import('./sv/feel_better/cope.json')).default
 		}
 	],
 	preprocess: 'preserveArrays'

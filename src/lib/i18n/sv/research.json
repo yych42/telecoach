@@ -4,6 +4,7 @@
 		"title": "Bidra med data för forskning",
 		"description": "Välj vilka data du vill bidra med anonymt för vetenskaplig forskning.",
 		"options": {
+			"allow_all": "Jag vill bidra med alla data",
 			"usage": {
 				"title": "Användningshistorik",
 				"description": "Dela information om när du använde appen och de sidor du besökte, tillsammans med en tidsstämpel."
