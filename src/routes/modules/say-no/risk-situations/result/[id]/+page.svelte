@@ -4,6 +4,7 @@
 	import type { AASE12Assessment } from '$lib/local-db';
 	import type { PageData } from './$types';
 	import { t } from '$lib/i18n/translations';
+	import { paths } from '$lib/paths';
 
 	export let data: PageData;
 
@@ -83,7 +84,7 @@
 			{#if item == 'Craving and Urges'}
 				<a
 					class="p-4 rounded-md transition-colors bg-lime-100 border-2 border-lime-100 hover:border-lime-300 flex"
-					href="/feel-better/manage-cravings"
+					href={paths.modules.feelBetter.cope}
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -113,7 +114,7 @@
 			{:else if item == 'Negative Affect'}
 				<a
 					class="p-4 rounded-md transition-colors bg-lime-100 border-2 border-lime-100 hover:border-lime-300 flex"
-					href="/feel-better/positive-thoughts"
+					href={paths.modules.feelBetter.positiveThoughts}
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -143,7 +144,7 @@
 			{:else if item == 'Physical and Other concerns'}
 				<a
 					class="p-4 rounded-md transition-colors bg-lime-100 border-2 border-lime-100 hover:border-lime-300 flex"
-					href="/feel-better/relaxation-exercises"
+					href={paths.modules.feelBetter.relaxation}
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -173,7 +174,7 @@
 			{:else if item == 'Social Positive'}
 				<a
 					class="p-4 rounded-lg transition-colors bg-yellow-100 border-2 border-yellow-100 hover:border-yellow-300 flex"
-					href="/say-no/five-strategies"
+					href={paths.modules.sayNo.fivePrinciples}
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"

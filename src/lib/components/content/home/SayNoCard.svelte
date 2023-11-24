@@ -1,6 +1,7 @@
 <script>
 	import ModuleCard from '$lib/components/ModuleCard.svelte';
 	import { t } from '$lib/i18n/translations';
+	import { paths } from '$lib/paths';
 </script>
 
 <ModuleCard title={$t('home.A.say_no.title')}>
@@ -25,7 +26,7 @@
 	<!-- 1 -->
 	<div class="flex flex-col space-y-2" slot="content">
 		<a
-			href="/say-no/risk-situations"
+			href={paths.modules.sayNo.riskSituations}
 			role="button"
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"
 		>
@@ -48,7 +49,7 @@
 		<!-- 2 -->
 		<a
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"
-			href="/say-no/five-strategies"
+			href={paths.modules.sayNo.fivePrinciples}
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -69,7 +70,7 @@
 		<!-- 3 -->
 		<a
 			class="p-4 flex w-full border-2 border-yellow-100 hover:border-yellow-300 bg-yellow-100 rounded-md transition-colors"
-			href="/say-no/body-language"
+			href={paths.modules.sayNo.bodyLanguage}
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"

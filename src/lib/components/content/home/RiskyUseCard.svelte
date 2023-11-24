@@ -1,6 +1,7 @@
 <script>
 	import ModuleCard from '$lib/components/ModuleCard.svelte';
 	import { t } from '$lib/i18n/translations';
+	import { paths } from '$lib/paths';
 </script>
 
 <ModuleCard title={$t('home.A.risky_use.title')}>
@@ -24,7 +25,7 @@
 	<!-- Submodules -->
 	<div class="flex flex-col space-y-2" slot="content">
 		<a
-			href="/risky-use/register-intake/start"
+			href={paths.modules.riskyUse.registerIntake}
 			role="button"
 			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50
 			rounded-md transition-colors"
@@ -46,7 +47,7 @@
 			<p class="pl-3 text-base">{$t('home.A.risky_use.modules.1.title')}</p>
 		</a>
 		<a
-			href="/risky-use/learn"
+			href={paths.modules.riskyUse.hazardounsDrinking}
 			role="button"
 			class="p-4 flex w-full border-2 border-red-50 hover:border-red-200 bg-red-50 rounded-md transition-colors"
 		>

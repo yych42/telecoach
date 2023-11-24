@@ -1,6 +1,7 @@
 <script>
 	import ModuleCard from '$lib/components/ModuleCard.svelte';
 	import { t } from '$lib/i18n/translations';
+	import { paths } from '$lib/paths';
 </script>
 
 <ModuleCard title={$t('home.A.feel_better.title')}>
@@ -27,7 +28,7 @@
 		<a
 			role="button"
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
-			href="/feel-better/relaxation-excercise"
+			href={paths.modules.feelBetter.relaxation}
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -48,7 +49,7 @@
 		<!-- 2 -->
 		<a
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
-			href="/feel-better/positive-thoughts"
+			href={paths.modules.feelBetter.positiveThoughts}
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
@@ -69,7 +70,7 @@
 		<!-- 3 -->
 		<a
 			class="p-4 flex w-full border-2 border-lime-100 hover:border-lime-300 bg-lime-100 rounded-md transition-colors"
-			href="/feel-better/cope"
+			href={paths.modules.feelBetter.cope}
 		>
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
