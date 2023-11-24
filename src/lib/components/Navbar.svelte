@@ -1,11 +1,14 @@
 <script lang="ts">
+	import { setLanguageCode } from '$lib/i18n/locale-helper';
 	import { loadTranslations } from '$lib/i18n/translations';
 </script>
 
 <div class="navbar bg-base-100">
+	<!-- Logo -->
 	<div class="flex-1">
 		<a class="btn btn-ghost normal-case text-xl" href="/">TeleCoach</a>
 	</div>
+	<!-- Language options -->
 	<div class="flex-none">
 		<div class="dropdown dropdown-end">
 			<button tabindex="0" class="btn btn-square btn-ghost">
@@ -30,6 +33,7 @@
 						tabindex="0"
 						on:click={() => {
 							loadTranslations('en');
+							setLanguageCode('en');
 						}}>English</button
 					>
 				</li>
@@ -38,6 +42,7 @@
 						tabindex="0"
 						on:click={() => {
 							loadTranslations('sv');
+							setLanguageCode('sv');
 						}}>Svenska</button
 					>
 				</li>
