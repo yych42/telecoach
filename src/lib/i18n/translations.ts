@@ -1,8 +1,10 @@
 import i18n from 'sveltekit-i18n';
 import lang from './lang.json';
+import type { Config } from 'sveltekit-i18n';
 
-/** @type {import('sveltekit-i18n').Config} */
-const config = {
+export const defaultLocale = 'en';
+
+const config: Config = {
 	translations: {
 		en: { lang },
 		sv: { lang }
@@ -122,4 +124,14 @@ const config = {
 	preprocess: 'preserveArrays'
 };
 
-export const { t, locale, locales, loading, loadTranslations } = new i18n(config);
+export const {
+	t,
+	loading,
+	locales,
+	locale,
+	translations,
+	loadTranslations,
+	addTranslations,
+	setLocale,
+	setRoute
+} = new i18n(config);
