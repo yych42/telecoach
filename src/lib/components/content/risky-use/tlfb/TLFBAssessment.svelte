@@ -4,6 +4,7 @@
 	import { t } from '$lib/i18n/translations';
 	import { format, parseISO } from 'date-fns';
 	import { addResult } from '$lib/assessments/tlfb/tlfb';
+	import { paths } from '$lib/paths';
 
 	export let tlfbSession: TLFBSession;
 
@@ -14,7 +15,7 @@
 	function nextDay() {
 		if (currentDayIndex == 6) {
 			addResult(tlfbSession).then((id) => {
-				goto('/risky-use/register-intake/result/' + id);
+				goto(paths.modules.riskyUse.registerIntakeResultPrefix + id);
 			});
 		}
 		currentDayIndex = currentDayIndex < 6 ? currentDayIndex + 1 : currentDayIndex;
@@ -23,7 +24,7 @@
 	// Function to decrement the day index
 	function previousDay() {
 		if (currentDayIndex == 0) {
-			goto('/risky-use/register-intake/start');
+			goto(paths.modules.riskyUse.registerIntake);
 		}
 		currentDayIndex = currentDayIndex > 0 ? currentDayIndex - 1 : currentDayIndex;
 	}
