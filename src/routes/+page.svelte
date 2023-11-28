@@ -14,5 +14,7 @@
 	<RiskyUseCard />
 	<SayNoCard />
 	<FeelBetterCard />
-	<div class="pb-10">TeleCoach 2023</div>
+	<div class="pb-10 text-center text-sm text-slate-400 font-medium cursor-default select-none">
+		TeleCoach 2023
+	</div>
 </div>
