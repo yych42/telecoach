@@ -2,24 +2,19 @@
 	"title": "Slappna av",
 	"description": "Många tycker att alkohol har en spänningslösande effekt och ger ett lugn i kroppen. Men man kan lära sig att slappna av utan alkohol. Öva dig att slappna av med hjälp av dessa ljudinstruktioner.",
 	"audio": {
-		"relaxation": {
-			"title": "Öva på att slappna av",
-			"path": "/audio/relax-se.mp3",
-			"description": "Cirka 3 minuter."
-		},
 		"breathing": {
 			"title": "Andning",
-			"path": "/audio/breathing-se.mp3",
-			"description": "Cirka 2 minuter."
+			"path": "/audio/breath-se.mp3",
+			"description": "Cirka 3 minuter."
 		},
 		"calm": {
 			"title": "Ett lugnande ord",
-			"path": "/audio/calm-se.mp3",
+			"path": "/audio/calming-word-se.mp3",
 			"description": "Cirka 2 minuter."
 		},
 		"imagery": {
 			"title": "En vacker plats",
-			"path": "/audio/imagery-se.mp3",
+			"path": "/audio/beautiful-place-se.mp3",
 			"description": "Cirka 2 minuter."
 		}
 	}
