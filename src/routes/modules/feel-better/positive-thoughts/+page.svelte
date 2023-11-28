@@ -54,6 +54,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>{$t(`common.title.positive_thoughts`)} - TeleCoach</title>
+</svelte:head>
+
 <div class="px-6">
 	<h1 class="text-lg font-medium">{$t(`positive_thoughts.title`)}</h1>
 	<p class="pt-2">{$t(`positive_thoughts.content.1`)}</p>

@@ -85,6 +85,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>{$t(`common.title.five_principles`)} - TeleCoach</title>
+</svelte:head>
+
 <div class="px-6">
 	<h1 class="text-lg font-semibold">
 		{$t(`five_strategies.title`)}

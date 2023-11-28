@@ -5,7 +5,6 @@
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { t } from '$lib/i18n/translations';
 	import { db } from '$lib/local-db';
-	import { onMount } from 'svelte';
 
 	let finishedPlaying = false;
 	let assessmentRating = 0;
@@ -38,6 +37,10 @@
 		}
 	}
 </script>
+
+<svelte:head>
+	<title>{$t(`common.title.cope`)} - TeleCoach</title>
+</svelte:head>
 
 <div class="px-6">
 	<h1 class="text-lg font-medium">{$t(`cope.title`)}</h1>

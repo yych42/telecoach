@@ -3,6 +3,10 @@
 	import { t } from '$lib/i18n/translations';
 </script>
 
+<svelte:head>
+	<title>{$t(`common.title.relaxation`)} - TeleCoach</title>
+</svelte:head>
+
 <div class="px-6">
 	<h1 class="text-lg font-medium">{$t(`relaxation.title`)}</h1>
 	<p class="py-2">{$t(`relaxation.description`)}</p>

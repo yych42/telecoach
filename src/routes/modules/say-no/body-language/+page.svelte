@@ -58,6 +58,10 @@
 	}
 </script>
 
+<svelte:head>
+	<title>{$t(`common.title.body_language`)} - TeleCoach</title>
+</svelte:head>
+
 <div class="px-6">
 	<h1 class="text-lg font-semibold">
 		{$t(`body_language.title`)}
