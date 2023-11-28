@@ -1,6 +1,5 @@
 <script lang="ts">
 	import AudioPlayer from '$lib/components/AudioPlayer.svelte';
-	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { t } from '$lib/i18n/translations';
 </script>
 
@@ -10,12 +9,6 @@
 </div>
 
 <div class="flex flex-col space-y-4 mt-4 mb-8">
-	<AudioPlayer
-		audioSrc={$t(`relaxation.audio.relaxation.path`)}
-		title={$t(`relaxation.audio.relaxation.title`)}
-		description={$t(`relaxation.audio.relaxation.description`)}
-	/>
-
 	<AudioPlayer
 		audioSrc={$t(`relaxation.audio.breathing.path`)}
 		title={$t(`relaxation.audio.breathing.title`)}
