@@ -2,6 +2,10 @@
 	import { t } from '$lib/i18n/translations';
 </script>
 
+<svelte:head>
+	<title>{$t('common.title.join_research')} - TeleCoach</title>
+</svelte:head>
+
 <div role="alert" class="alert alert-warning mb-4">
 	<svg
 		xmlns="http://www.w3.org/2000/svg"

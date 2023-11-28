@@ -3,6 +3,10 @@
 	import { t } from '$lib/i18n/translations';
 </script>
 
+<svelte:head>
+	<title>{$t('common.title.risky_use')} - TeleCoach</title>
+</svelte:head>
+
 <div class="px-6 flex flex-col space-y-4 pb-6">
 	<h2 class="text-lg font-semibold">{$t('learn.lower_risk.title')}</h2>
 	<p>{$t('learn.lower_risk.1')}</p>

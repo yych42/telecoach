@@ -5,9 +5,12 @@
 	import JoinResearch from '$lib/components/JoinResearch.svelte';
 </script>
 
+<svelte:head>
+	<title>TeleCoach</title>
+</svelte:head>
+
 <div class="flex flex-col sm:gap-y-10 gap-y-6 pb-10 px-6 lg:px-0">
 	<JoinResearch />
-
 	<RiskyUseCard />
 	<SayNoCard />
 	<FeelBetterCard />

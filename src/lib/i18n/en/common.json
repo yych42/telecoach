@@ -5,5 +5,10 @@
 		"restart": "Restart",
 		"save_and_go_home": "Save and go home",
 		"go_home": "Go home"
+	},
+	"title": {
+		"join_research": "Join Research",
+		"register_intake": "Register Intake",
+		"risky_use": "Harzardous Drinking"
 	}
 }
