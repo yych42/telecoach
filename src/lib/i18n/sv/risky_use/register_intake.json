@@ -51,6 +51,8 @@
 					"desc": "Baserat på vetenskapliga studier bör kvinnor dricka som mest 9 standardglas under en vecka.\n\nHögre konsumtion innebär ökade risker för skador hos dig själv eller andra och även för att utveckla ett allvarligt alkoholbruk med kännbara negativa konsekvenser."
 				}
 			}
-		}
+		},
+		"redo": "Gör om registrering",
+		"learn_more": "Läs mer om riskbruk"
 	}
 }

@@ -51,6 +51,8 @@
 					"desc": "Based on scientific studies, women should drink a maximum of 9 standard drinks over the course of a week.\n\nHigher consumption carries increased risks of harm to yourself or others and also for developing serious alcohol use with significant negative consequences."
 				}
 			}
-		}
+		},
+		"redo": "Redo registration",
+		"learn_more": "Learn more about risky use"
 	}
 }

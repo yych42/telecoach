@@ -2,6 +2,7 @@ export const paths = {
 	modules: {
 		riskyUse: {
 			registerIntake: '/modules/risky-use/register-intake/start',
+			registerIntakeRegister: '/modules/risky-use/register-intake/register',
 			registerIntakeResultPrefix: '/modules/risky-use/register-intake/result/',
 			hazardounsDrinking: '/modules/risky-use/learn'
 		},

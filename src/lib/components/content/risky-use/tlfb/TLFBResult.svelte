@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { TLFBSevenDayDrinks } from '$lib/local-db';
 	import { t } from '$lib/i18n/translations';
+	import { paths } from '$lib/paths';
 
 	export let record: TLFBSevenDayDrinks;
 </script>
@@ -31,8 +32,8 @@
 		{$t('register_intake.result.description.new_se_guideline')}
 	</p>
 
-	<a href="/risky-use/learn" class="btn btn-primary w-full mt-4"
-		>Learn more about risky use <svg
+	<a href={paths.modules.riskyUse.hazardounsDrinking} class="btn btn-primary w-full mt-4"
+		>{$t(`register_intake.result.learn_more`)}<svg
 			xmlns="http://www.w3.org/2000/svg"
 			fill="none"
 			viewBox="0 0 24 24"
@@ -44,7 +45,7 @@
 		</svg>
 	</a>
 	<div class="flex justify-between mt-2">
-		<a href="/risky-use/register-intake/start" class="btn btn-ghost"
+		<a href={paths.modules.riskyUse.registerIntake} class="btn btn-ghost"
 			><svg
 				xmlns="http://www.w3.org/2000/svg"
 				fill="none"
@@ -59,7 +60,7 @@
 					d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"
 				/>
 			</svg>
-			Redo registration
+			{$t(`register_intake.result.redo`)}
 		</a>
 		<a href="/" class="btn btn-ghost"
 			><svg
