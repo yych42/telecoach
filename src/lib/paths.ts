@@ -2,10 +2,12 @@ export const paths = {
 	modules: {
 		riskyUse: {
 			registerIntake: '/modules/risky-use/register-intake/start',
+			registerIntakeResultPrefix: '/modules/risky-use/register-intake/result/',
 			hazardounsDrinking: '/modules/risky-use/learn'
 		},
 		sayNo: {
 			riskSituations: '/modules/say-no/risk-situations',
+			riskSituationsResultPrefix: '/modules/say-no/risk-situations/result/',
 			fivePrinciples: '/modules/say-no/five-principles',
 			bodyLanguage: '/modules/say-no/body-language'
 		},

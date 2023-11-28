@@ -4,6 +4,7 @@
 	import { fly } from 'svelte/transition';
 	import { createAASE12Session, runAASEAnalysis, addResult } from '$lib/assessments/aase12/aase';
 	import { goto } from '$app/navigation';
+	import { paths } from '$lib/paths';
 
 	let aase_items = [
 		{ id: 1, value: -1 },
@@ -39,7 +40,7 @@
 		const feedback = runAASEAnalysis(session);
 		addResult(session, feedback).then((id) => {
 			if (id != -1) {
-				goto('/say-no/risk-situations/result/' + id);
+				goto(paths.modules.sayNo.riskSituationsResultPrefix + id);
 			}
 		});
 	}
