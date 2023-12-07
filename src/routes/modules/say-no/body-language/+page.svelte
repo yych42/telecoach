@@ -8,6 +8,7 @@
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { goto } from '$app/navigation';
 	import { db } from '$lib/local-db';
+	import { onMount } from 'svelte';
 
 	let items: BodyLanguageItem[] = [
 		{
@@ -24,6 +25,18 @@
 		id: 1,
 		value: ''
 	};
+
+	onMount(async () => {
+		const loaded = await db.bodyLanguageAssessments.orderBy('id').last();
+		if (loaded) {
+			loaded.rawData.items.forEach((item, i) => {
+				console.log(`Setting ${i} to ${item}`);
+				items[i].value = item.value;
+			});
+
+			selfHelpSolution.value = loaded.rawData.selfHelpSolution.value;
+		}
+	});
 
 	function saveResponses() {
 		const session: BodyLanguageSession = {
@@ -67,9 +80,9 @@
 		{$t(`body_language.title`)}
 	</h1>
 
-	<p class="pt-2">{$t(`body_language.content.1`)}</p>
-	<p class="pt-2">{$t(`body_language.content.2`)}</p>
-	<p class="pt-2">{$t(`body_language.content.3`)}</p>
+	<p class="pt-2">{@html $t(`body_language.content.1`)}</p>
+	<p class="pt-2">{@html $t(`body_language.content.2`)}</p>
+	<p class="pt-2">{@html $t(`body_language.content.3`)}</p>
 </div>
 
 <div class="py-2">

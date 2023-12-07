@@ -1,9 +1,9 @@
 {
 	"title": "Säkert kroppsspråk",
 	"content": {
-		"1": "Fundera på vad som ger ett osäkert intryck. Tänk på en person som du tycker ser osäker ut. Hur ser den personens kroppsspråk ut? När man känner sig osäker brukar man ofta krypa ihop lite och undvika att se folk i ögonen. Då signalerar man osäkerhet.",
-		"2": "Hur kan du ge ett säkert intryck? Öva på att sträcka på ryggen, titta dig själv i ögonen i en spegel och säg till exempel “Nej, tack. Jag dricker inte alkohol.”",
-		"3": "Testa i verkligheten. När du till exempel talar med en person i en affär eller med en vän, öva på att sträcka på dig och titta i ögonen när du talar med personen. Lägg sedan märke till hur det känns! Signalerar du säkerhet kan du öka ditt självförtroende!"
+		"1": "<span class='font-medium'>Fundera på vad som ger ett osäkert intryck.</span> Tänk på en person som du tycker ser osäker ut. Hur ser den personens kroppsspråk ut? När man känner sig osäker brukar man ofta krypa ihop lite och undvika att se folk i ögonen. Då signalerar man osäkerhet.",
+		"2": "<span class='font-medium'>Hur kan du ge ett säkert intryck?</span> Öva på att sträcka på ryggen, titta dig själv i ögonen i en spegel och säg till exempel “Nej, tack. Jag dricker inte alkohol.”",
+		"3": "<span class='font-medium'>Testa i verkligheten.</span> När du till exempel talar med en person i en affär eller med en vän, öva på att sträcka på dig och titta i ögonen när du talar med personen. Lägg sedan märke till hur det känns! Signalerar du säkerhet kan du öka ditt självförtroende!"
 	},
 	"assessment": {
 		"1": {
