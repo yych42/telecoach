@@ -27,7 +27,6 @@
 			};
 			items.push(item);
 		}
-		console.log(items);
 		return items;
 	}
 
@@ -60,16 +59,12 @@
 	onMount(async () => {
 		const loaded = await db.fiveStrategiesAssessments.orderBy('id').last();
 		if (loaded) {
-			console.log(loaded);
 			loaded.rawData.items.forEach((item, i) => {
-				console.log(item);
-				console.log(refusalStrategiesEvaluationItems[i]);
-				refusalStrategiesEvaluationItems[i].rating = item.rating;
+				refusalStrategiesItems[i].rating = item.rating as number | -1;
 			});
 
 			loaded.rawData.evaluation.forEach((evaluation, i) => {
-				console.log(evaluation);
-				refusalStrategiesEvaluationItems[i].rating = evaluation.rating;
+				refusalStrategiesEvaluationItems[i].rating = evaluation.rating as number | -1;
 			});
 
 			selfHelpSolution.content = loaded.rawData.selfHelpSolution.content;
