@@ -1,7 +1,7 @@
 {
-	"title": "Five Principles (Strategies?)",
-	"description": "Follow (Explore?) five key strategies to effectively say no to alcohol.",
-	"instruction": "Mark how well you think each principle can work for you.",
+	"title": "Five Principles",
+	"description": "Follow five key strategies to effectively say no to alcohol.",
+	"instruction": "<span class='font-medium'>Mark how well you think each principle can work for you.<span>",
 	"strategy": {
 		"1": {
 			"caption": "Principle 1",

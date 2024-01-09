@@ -10,6 +10,7 @@
 	import TipRating from '$lib/components/TipRating.svelte';
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { goto } from '$app/navigation';
+	import { onMount } from 'svelte';
 
 	function scrollTo(element: HTMLDivElement) {
 		element.scrollIntoView({ behavior: 'smooth' });
@@ -26,6 +27,7 @@
 			};
 			items.push(item);
 		}
+		console.log(items);
 		return items;
 	}
 
@@ -54,6 +56,25 @@
 	let refusalStrategiesItems = initializeRefusalStrategiesItems();
 	let refusalStrategiesEvaluationItems = initializeEvaluationItems();
 	let selfHelpSolution = initializeSelfHelpSolution();
+
+	onMount(async () => {
+		const loaded = await db.fiveStrategiesAssessments.orderBy('id').last();
+		if (loaded) {
+			console.log(loaded);
+			loaded.rawData.items.forEach((item, i) => {
+				console.log(item);
+				console.log(refusalStrategiesEvaluationItems[i]);
+				refusalStrategiesEvaluationItems[i].rating = item.rating;
+			});
+
+			loaded.rawData.evaluation.forEach((evaluation, i) => {
+				console.log(evaluation);
+				refusalStrategiesEvaluationItems[i].rating = evaluation.rating;
+			});
+
+			selfHelpSolution.content = loaded.rawData.selfHelpSolution.content;
+		}
+	});
 
 	function saveResponses() {
 		const session: FiveStrategiesSession = {
@@ -94,7 +115,7 @@
 		{$t(`five_strategies.title`)}
 	</h1>
 
-	<p class="pt-2">{$t(`five_strategies.description`)} {$t(`five_strategies.instruction`)}</p>
+	<p class="pt-2">{$t(`five_strategies.description`)} {@html $t(`five_strategies.instruction`)}</p>
 </div>
 
 <div class="py-2">

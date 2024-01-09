@@ -50,7 +50,7 @@
 	<p class="text-lg font-semibold">{$t('risk_situations.title')}</p>
 	<p class="pt-2 pb-8">{$t('risk_situations.assessment.AASE_risk_survey.description')}</p>
 
-	<p class="pb-4">{$t('risk_situations.assessment.AASE_risk_survey.header')}</p>
+	<p class="pb-4">{@html $t('risk_situations.assessment.AASE_risk_survey.header')}</p>
 	<div class="flex flex-col space-y-4">
 		{#each aase_items as item (item.id)}
 			{#if canDisplayItem(item.id)}

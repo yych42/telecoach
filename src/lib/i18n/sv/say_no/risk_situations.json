@@ -2,7 +2,7 @@
 	"title": "Risksituationer",
 	"assessment": {
 		"AASE_risk_survey": {
-			"header": "Hur pass säker är du på att du inte dricker i följande situation?",
+			"header": "Hur pass säker är du på att du <span class='font-medium'>inte</span> dricker i följande situation?",
 			"description": "Här listas 12 situationer som är kopplade till en risk att dricka alkohol. Skatta situationerna på en skala mellan 1 och 5. Välj 5 om du är helt säker på att du inte dricker och 1 om du är osäker.",
 			"1": {
 				"title": "När jag känner mig deprimerad.",

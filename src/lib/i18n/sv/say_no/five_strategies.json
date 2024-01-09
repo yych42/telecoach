@@ -1,7 +1,7 @@
 {
 	"title": "Fem principer",
 	"description": "Följ fem nyckelprinciper för att effektivt säga nej till alkohol.",
-	"instruction": "Markera hur väl du tycker principen kan fungera för dig.",
+	"instruction": "<span class='font-medium'>Markera hur väl du tycker principen kan fungera för dig.</span>",
 	"strategy": {
 		"1": {
 			"caption": "Princip 1",
