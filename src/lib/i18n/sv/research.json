@@ -2,7 +2,7 @@
 	"homescreen_prompt": "Vill du bidra till vetenskaplig forskning?",
 	"research_preference": {
 		"title": "Bidra med data för forskning",
-		"description": "Välj vilka data du vill bidra med anonymt för vetenskaplig forskning.",
+		"description": "Välj vilka data du vill bidra med anonymt för vetenskaplig forskning. Dina uppgifter kommer att lagras i EU.",
 		"options": {
 			"allow_all": "Jag vill bidra med alla data",
 			"usage": {
