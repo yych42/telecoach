@@ -60,6 +60,15 @@ export interface ModuleVisit {
 		| 'Coping with Urges';
 }
 
+export interface ResearchData {
+	sevenDayDrinks: TLFBSevenDayDrinks[];
+	aaseAssessments: AASE12Assessment[];
+	fiveStrategiesAssessments: RefusalStrategiesAssessment[];
+	bodyLanguageAssessments: BodyLanguageAssessment[];
+	positiveThoughtsAssessments: PositiveThoughtsAssessment[];
+	copingAssessments: CopeAssessment[];
+}
+
 export class TeleCoachDexie extends Dexie {
 	// 'sessions' is added by dexie when declaring the stores()
 	// We just tell the typing system this is the case

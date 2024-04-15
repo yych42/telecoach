@@ -20,6 +20,8 @@
 		"@typescript-eslint/parser": "^6.0.0",
 		"autoprefixer": "^10.4.14",
 		"daisyui": "^3.1.6",
+		"dotenv": "^16.4.5",
+		"dotenv-expand": "^11.0.6",
 		"eslint": "^8.28.0",
 		"eslint-config-prettier": "^8.5.0",
 		"eslint-plugin-svelte": "^2.30.0",
@@ -38,8 +40,11 @@
 	"type": "module",
 	"dependencies": {
 		"@formkit/auto-animate": "^0.8.0",
+		"@vercel/postgres-kysely": "^0.8.0",
 		"date-fns": "^2.30.0",
 		"dexie": "^4.0.1-beta.1",
+		"indexeddb-export-import": "^2.1.5",
+		"kysely": "^0.27.3",
 		"sveltekit-i18n": "^2.4.2"
 	}
 }

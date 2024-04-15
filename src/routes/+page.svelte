@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import RiskyUseCard from '$lib/components/content/home/RiskyUseCard.svelte';
 	import SayNoCard from '$lib/components/content/home/SayNoCard.svelte';
 	import FeelBetterCard from '$lib/components/content/home/FeelBetterCard.svelte';
@@ -11,5 +11,5 @@
 	<RiskyUseCard />
 	<SayNoCard />
 	<FeelBetterCard />
-	<div class="pb-10">TeleCoach 2023</div>
+	<div class="pb-10">TeleCoach 2024</div>
 </div>
