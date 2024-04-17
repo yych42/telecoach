@@ -1,60 +1,66 @@
-import type { Generated, JSONColumnType, Selectable } from 'kysely';
+import type { Generated, ColumnType, JSONColumnType, Selectable } from 'kysely';
 import { createKysely } from '@vercel/postgres-kysely'
-import { CamelCasePlugin, sql } from 'kysely'
-import type { ResearchData } from './local-db';
+import { CamelCasePlugin } from 'kysely'
+import type { AASE12Assessment, BodyLanguageAssessment, CopingAssessment, ModuleVisit, PositiveThoughtsAssessment, RefusalStrategiesAssessment, ResearchData, TLFBSevenDayDrinks } from './local-db';
 
 interface UserTable {
-  id: Generated<number>;
-  created_at: Generated<Date>;
-  data: JSONColumnType<ResearchData>;
+    uuid: ColumnType<string, string, never>;
+    created_at: Generated<Date>;
+    sevenDayDrinks: JSONColumnType<TLFBSevenDayDrinks[]>;
+    aaseAssessments: JSONColumnType<AASE12Assessment[]>;
+    fiveStrategiesAssessments: JSONColumnType<RefusalStrategiesAssessment[]>;
+    bodyLanguageAssessments: JSONColumnType<BodyLanguageAssessment[]>;
+    positiveThoughtsAssessments: JSONColumnType<PositiveThoughtsAssessment[]>;
+    copingAssessments: JSONColumnType<CopingAssessment[]>;
+    moduleVisits: JSONColumnType<ModuleVisit[]>;
 }
 
-export interface Database {
-  users: UserTable;
+interface Database {
+    users: UserTable;
 }
 
 export type User = Selectable<UserTable>
 
 export const db = createKysely<Database>({}, {
-  plugins: [new CamelCasePlugin()],
+    plugins: [new CamelCasePlugin()],
 })
-export { sql } from 'kysely'
 
-export async function initTable() {
-  const createTable = await db.schema
-    .createTable('users')
-    .ifNotExists()
-    .addColumn('id', 'serial', (cb) => cb.primaryKey())
-    .addColumn('createdAt', sql`timestamp with time zone`, (cb) =>
-      cb.defaultTo(sql`current_timestamp`)
-    )
-    .addColumn('data', 'jsonb')
-    .execute()
-  console.log(`Created "users" table`)
+export async function uploadDB(data: ResearchData, id: string) {
+    const result = await db
+        .insertInto('users')
+        .values({
+            uuid: id,
+            sevenDayDrinks: JSON.stringify(data.sevenDayDrinks),
+            aaseAssessments: JSON.stringify(data.aaseAssessments),
+            fiveStrategiesAssessments: JSON.stringify(data.fiveStrategiesAssessments),
+            bodyLanguageAssessments: JSON.stringify(data.bodyLanguageAssessments),
+            positiveThoughtsAssessments: JSON.stringify(data.positiveThoughtsAssessments),
+            copingAssessments: JSON.stringify(data.copingAssessments),
+            moduleVisits: JSON.stringify(data.moduleVisits)
+        })
+        .onConflict((oc) => oc
+            .column('uuid')
+            .doUpdateSet({
+                sevenDayDrinks: JSON.stringify(data.sevenDayDrinks),
+                aaseAssessments: JSON.stringify(data.aaseAssessments),
+                fiveStrategiesAssessments: JSON.stringify(data.fiveStrategiesAssessments),
+                bodyLanguageAssessments: JSON.stringify(data.bodyLanguageAssessments),
+                positiveThoughtsAssessments: JSON.stringify(data.positiveThoughtsAssessments),
+                copingAssessments: JSON.stringify(data.copingAssessments),
+                moduleVisits: JSON.stringify(data.moduleVisits)
+            })
+        )
+        .execute()
 
-  return {
-    createTable
-  }
+    return result;
 }
 
-export async function seed() {
-  const seeder = await db
-    .insertInto('users')
-    .values({
-      data: {
-        sevenDayDrinks: [],
-        aaseAssessments: [],
-        fiveStrategiesAssessments: [],
-        bodyLanguageAssessments: [],
-        positiveThoughtsAssessments: [],
-        copeAssessments: [],
-        moduleVisits: []
-      }
-    })
-    .executeTakeFirst()
-  console.log(`Seeded "users" table with test data`)
+export async function isUUIDInUse(uuid: string) {
+    const result = await db
+        .selectFrom('users')
+        .select('uuid')
+        .where('uuid', '=', uuid)
+        .execute()
 
-  return {
-    seeder
-  }
+    return result.length > 0;
 }

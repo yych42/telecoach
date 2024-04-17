@@ -1,5 +1,20 @@
-<script>
+<script lang="ts">
 	import { t } from '$lib/i18n/translations';
+    import { liveQuery } from "dexie";
+    import { db, type PrivacySettings } from "$lib/local-db";
+	import { uploadLocalDB } from '$lib/sync';
+
+	let privacySettings = liveQuery(async () => {
+		return await db.privacySettings.toArray()
+    });
+
+	$: settings = $privacySettings != null ? $privacySettings[0] : {} as PrivacySettings;
+	$: allowedAll = settings.usageHistory && settings.surveyData && settings.uniqueIdentificationCode;
+
+	function saveSettings() {
+		db.privacySettings.put(settings, 1);
+		uploadLocalDB();
+	}
 </script>
 
 <div role="alert" class="alert alert-warning mb-4">
@@ -35,22 +50,28 @@
 			<div class="flex items-center justify-between">
 				<label
 					class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
-					for="location-data">{$t('research.research_preference.options.allow_all')}</label
+					for="allow-all">{$t('research.research_preference.options.allow_all')}</label
 				><button
 					type="button"
 					role="checkbox"
-					aria-checked="false"
-					data-state="unchecked"
-					value="on"
+					aria-checked={allowedAll}
+					data-state={allowedAll ? "checked" : "unchecked"}
+					value={allowedAll ? "on" : "off"}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
-					id="location-data"
-					aria-label="Check usage history"
-				/><input
-					aria-hidden="true"
-					tabindex="-1"
-					type="checkbox"
-					value="on"
-					style="transform: translateX(-100%); position: absolute; pointer-events: none; opacity: 0; margin: 0px;"
+					id="allow-all"
+					aria-label="Allow all"
+					
+					on:click={() => {
+						if (allowedAll) {
+							settings.usageHistory = false;
+							settings.surveyData = false;
+							settings.uniqueIdentificationCode = false;
+						} else {
+							settings.usageHistory = true;
+							settings.surveyData = true;
+							settings.uniqueIdentificationCode = true;
+						}
+					}}
 				/>
 			</div>
 		</div>
@@ -62,18 +83,15 @@
 				><button
 					type="button"
 					role="checkbox"
-					aria-checked="false"
-					data-state="unchecked"
-					value="on"
+					aria-checked={settings.usageHistory}
+					data-state={settings.usageHistory ? "checked" : "unchecked"}
+					value={settings.usageHistory ? "on" : "off"}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="location-data"
 					aria-label="Check usage history"
-				/><input
-					aria-hidden="true"
-					tabindex="-1"
-					type="checkbox"
-					value="on"
-					style="transform: translateX(-100%); position: absolute; pointer-events: none; opacity: 0; margin: 0px;"
+					on:click={() => {
+						settings.usageHistory = !settings.usageHistory;
+					}}
 				/>
 			</div>
 			<p class="text-sm text-gray-500 dark:text-gray-400 mt-2">
@@ -88,18 +106,15 @@
 				><button
 					type="button"
 					role="checkbox"
-					aria-checked="false"
-					data-state="unchecked"
-					value="on"
+					aria-checked={settings.surveyData}
+					data-state={settings.surveyData ? "checked" : "unchecked"}
+					value={settings.surveyData ? "on" : "off"}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="health-data"
 					aria-label="Check survey data"
-				/><input
-					aria-hidden="true"
-					tabindex="-1"
-					type="checkbox"
-					value="on"
-					style="transform: translateX(-100%); position: absolute; pointer-events: none; opacity: 0; margin: 0px;"
+					on:click={() => {
+						settings.surveyData = !settings.surveyData;
+					}}
 				/>
 			</div>
 			<p class="text-sm text-gray-500 dark:text-gray-400 mt-2">
@@ -114,18 +129,15 @@
 				><button
 					type="button"
 					role="checkbox"
-					aria-checked="false"
-					data-state="unchecked"
-					value="on"
+					aria-checked={settings.uniqueIdentificationCode}
+					data-state={settings.uniqueIdentificationCode ? "checked" : "unchecked"}
+					value={settings.uniqueIdentificationCode ? "on" : "off"}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="activity-data"
 					aria-label="Check unique identification code"
-				/><input
-					aria-hidden="true"
-					tabindex="-1"
-					type="checkbox"
-					value="on"
-					style="transform: translateX(-100%); position: absolute; pointer-events: none; opacity: 0; margin: 0px;"
+					on:click={() => {
+						settings.uniqueIdentificationCode = !settings.uniqueIdentificationCode;
+					}}
 				/>
 			</div>
 			<p class="text-sm text-gray-500 dark:text-gray-400 mt-2">
@@ -135,7 +147,6 @@
 	</div>
 	<div class="flex items-center p-6">
 		<a class="btn" href="/">{$t('research.research_preference.button.cancel')}</a>
-		<button class="btn btn-primary ml-auto">{$t('research.research_preference.button.save')}</button
-		>
+		<button class="btn btn-primary ml-auto" on:click={saveSettings}>{$t('research.research_preference.button.save')}</button>
 	</div>
 </div>

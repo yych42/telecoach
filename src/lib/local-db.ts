@@ -40,7 +40,7 @@ export interface PositiveThoughtsAssessment {
 	rawData: PositiveThoughtsSession;
 }
 
-export interface CopeAssessment {
+export interface CopingAssessment {
 	id?: number;
 	timestamp: string;
 	rawData: CopeSession;
@@ -60,13 +60,22 @@ export interface ModuleVisit {
 		| 'Coping with Urges';
 }
 
+export interface PrivacySettings {
+	id?: number;
+	usageHistory: boolean;
+	surveyData: boolean;
+	uniqueIdentificationCode: boolean;
+	uniqueIdentificationCodeValue: string;
+}
+
 export interface ResearchData {
 	sevenDayDrinks: TLFBSevenDayDrinks[];
 	aaseAssessments: AASE12Assessment[];
 	fiveStrategiesAssessments: RefusalStrategiesAssessment[];
 	bodyLanguageAssessments: BodyLanguageAssessment[];
 	positiveThoughtsAssessments: PositiveThoughtsAssessment[];
-	copingAssessments: CopeAssessment[];
+	copingAssessments: CopingAssessment[];
+	moduleVisits: ModuleVisit[];
 }
 
 export class TeleCoachDexie extends Dexie {
@@ -77,7 +86,10 @@ export class TeleCoachDexie extends Dexie {
 	fiveStrategiesAssessments!: Table<RefusalStrategiesAssessment>;
 	bodyLanguageAssessments!: Table<BodyLanguageAssessment>;
 	positiveThoughtsAssessments!: Table<PositiveThoughtsAssessment>;
-	copingAssessments!: Table<CopeAssessment>;
+	copingAssessments!: Table<CopingAssessment>;
+	moduleVisits!: Table<ModuleVisit>;
+
+	privacySettings!: Table<PrivacySettings>;
 
 	constructor() {
 		super('TeleCoach User Data');
@@ -89,9 +101,22 @@ export class TeleCoachDexie extends Dexie {
 			bodyLanguageAssessments: '++id, timestamp',
 			positiveThoughtsAssessments: '++id, timestamp',
 			copingAssessments: '++id, timestamp',
-			moduleVisits: '++id, timestamp'
+			moduleVisits: '++id, timestamp',
+			privacySettings: 'id',
 		});
 	}
 }
 
 export const db = new TeleCoachDexie();
+
+export async function generateUUID(settingID: number) {
+	const response = await fetch('/api/uuid-generator', {
+        method: 'GET',
+        headers: {
+            'content-type': 'application/json',
+        },
+    });
+
+    const newID = await response.text();
+    db.privacySettings.update(settingID, { uniqueIdentificationCodeValue: newID });
+}
