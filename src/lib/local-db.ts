@@ -94,7 +94,6 @@ export class TeleCoachDexie extends Dexie {
 	constructor() {
 		super('TeleCoach User Data');
 		this.version(6).stores({
-			// Primary key and indexed props
 			sevenDayDrinks: '++id, startDate, drinks',
 			aaseAssessments: '++id, timestamp',
 			fiveStrategiesAssessments: '++id, timestamp',
@@ -109,7 +108,7 @@ export class TeleCoachDexie extends Dexie {
 
 export const db = new TeleCoachDexie();
 
-export async function generateUUID(settingID: number) {
+export async function generateUUID() {
 	const response = await fetch('/api/uuid-generator', {
         method: 'GET',
         headers: {
@@ -118,5 +117,7 @@ export async function generateUUID(settingID: number) {
     });
 
     const newID = await response.text();
-    db.privacySettings.update(settingID, { uniqueIdentificationCodeValue: newID });
+    db.privacySettings.update(1, { uniqueIdentificationCodeValue: newID });
+
+	return newID;
 }

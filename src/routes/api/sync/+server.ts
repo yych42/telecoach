@@ -20,10 +20,6 @@ export const POST: RequestHandler = async ({ request }) => {
         jsonData.copingAssessments = [];
     }
 
-    if (!privacySettings[0].uniqueIdentificationCode) {
-        jsonData.privacySettings[0].uniqueIdentificationCodeValue = '';
-    }
-
     const uuid = jsonData.privacySettings[0].uniqueIdentificationCodeValue;
 
     delete jsonData.privacySettings;

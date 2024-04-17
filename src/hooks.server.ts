@@ -10,6 +10,9 @@ export async function initTable() {
         .addColumn('createdAt', sql`timestamp with time zone`, (cb) =>
             cb.defaultTo(sql`current_timestamp`)
         )
+        .addColumn('modifiedAt', sql`timestamp with time zone`, (cb) =>
+            cb.defaultTo(sql`current_timestamp`)
+        )
         .addColumn('sevenDayDrinks', 'jsonb')
         .addColumn('aaseAssessments', 'jsonb')
         .addColumn('fiveStrategiesAssessments', 'jsonb')

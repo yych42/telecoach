@@ -6,6 +6,7 @@ import type { AASE12Assessment, BodyLanguageAssessment, CopingAssessment, Module
 interface UserTable {
     uuid: ColumnType<string, string, never>;
     created_at: Generated<Date>;
+    modified_at: Generated<Date>;
     sevenDayDrinks: JSONColumnType<TLFBSevenDayDrinks[]>;
     aaseAssessments: JSONColumnType<AASE12Assessment[]>;
     fiveStrategiesAssessments: JSONColumnType<RefusalStrategiesAssessment[]>;
@@ -41,6 +42,7 @@ export async function uploadDB(data: ResearchData, id: string) {
         .onConflict((oc) => oc
             .column('uuid')
             .doUpdateSet({
+                modified_at: new Date(),
                 sevenDayDrinks: JSON.stringify(data.sevenDayDrinks),
                 aaseAssessments: JSON.stringify(data.aaseAssessments),
                 fiveStrategiesAssessments: JSON.stringify(data.fiveStrategiesAssessments),

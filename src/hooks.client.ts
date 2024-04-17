@@ -1,12 +1,20 @@
 import { db, generateUUID, type PrivacySettings } from '$lib/local-db';
 
-const defaultSettings: PrivacySettings = {
-    id: 1,
-    usageHistory: true,
-    surveyData: true,
-    uniqueIdentificationCode: true,
-    uniqueIdentificationCodeValue: ''
-}
+db.privacySettings.get(1).then(async (settings) => {
 
-db.privacySettings.put(defaultSettings);
-await generateUUID(1);
+    const defaultSettings: PrivacySettings = {
+        id: 1,
+        usageHistory: false,
+        surveyData: false,
+        uniqueIdentificationCode: false,
+        uniqueIdentificationCodeValue: ''
+    }
+    
+    if (settings === undefined) {
+        db.privacySettings.put(defaultSettings);
+    } else {
+        if (settings.uniqueIdentificationCode && settings.uniqueIdentificationCodeValue === '') {
+            await generateUUID();
+        }
+    }
+});
