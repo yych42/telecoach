@@ -5,18 +5,19 @@
 	import type { PageData } from './$types';
 	import { t } from '$lib/i18n/translations';
 	import { paths } from '$lib/paths';
+	import { uploadLocalDB } from '$lib/sync';
 
 	export let data: PageData;
 
 	let queriedResult: AASE12Assessment | null = null;
 
 	onMount(async () => {
-		const results = await getResults(data.id);
-		console.log(results);
+		try {
+			queriedResult = await getResults(data.id);
 
-		// Check if the returned results is an array of exactly 1 item, and retrieve that item
-		if (Array.isArray(results) && results.length === 1) {
-			queriedResult = results[0];
+			uploadLocalDB();
+		} catch (error) {
+			console.error(error);
 		}
 	});
 
@@ -99,7 +100,7 @@
 							stroke-linejoin="round"
 							d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"
 						/>
-					</svg>{$t(`risk_situations.assessment.result.links.cravings_and_urges.title`)}
+					</svg>{$t(`risk_situations.assessment.result.links.craving_and_urges.title`)}
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
 						fill="none"

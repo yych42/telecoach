@@ -49,7 +49,6 @@ export function calculateTotalDrinks(days: TLFBDays): number {
 
 export async function addResult(session: TLFBSession): Promise<number> {
 	try {
-		// Add the new friend!
 		const id = await db.sevenDayDrinks.add({
 			startDate: session.days[0].date,
 			endDate: session.days[session.days.length - 1].date,
@@ -65,13 +64,12 @@ export async function addResult(session: TLFBSession): Promise<number> {
 	}
 }
 
-export async function getResults(id: number): Promise<TLFBSevenDayDrinks[]> {
+export async function getResults(id: number): Promise<TLFBSevenDayDrinks> {
 	try {
 		const results = await db.sevenDayDrinks.where('id').equals(id).toArray();
-		console.log(`Successfully retrieved ${results.length} results`);
-		return results;
+		return results[0];
 	} catch (error) {
 		console.log(`Failed to retrieve result ${id}: ${error}`);
-		return [];
+		throw error;
 	}
 }

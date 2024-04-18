@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/translations';
-	import { db, type RefusalStrategiesAssessment } from '$lib/local-db';
+	import { db } from '$lib/local-db';
 	import type {
 		RefusalStrategiesItem,
 		FiveStrategiesSession,
@@ -10,6 +10,7 @@
 	import TipRating from '$lib/components/TipRating.svelte';
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { goto } from '$app/navigation';
+	import { uploadLocalDB } from '$lib/sync';
 
 	function scrollTo(element: HTMLDivElement) {
 		element.scrollIntoView({ behavior: 'smooth' });
@@ -63,14 +64,18 @@
 			selfHelpSolution: selfHelpSolution
 		};
 
-		addResult(session).then((_) => {
-			goto('/');
+		addResult(session).then(() => {
+			try {
+				uploadLocalDB();
+				goto('/');
+			} catch (error) {
+				console.error(error);
+			}
 		});
 	}
 
 	async function addResult(session: FiveStrategiesSession): Promise<number> {
 		try {
-			// Add the new friend!
 			const id = await db.fiveStrategiesAssessments.add({
 				timestamp: new Date().toISOString(),
 				rawData: session

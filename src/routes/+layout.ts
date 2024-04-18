@@ -1,7 +1,7 @@
 import { addTranslations, setLocale, setRoute } from '$lib/i18n/translations';
+import type { LayoutLoad } from './$types';
 
-/** @type {import('@sveltejs/kit').Load} */
-export const load = async ({ data }) => {
+export const load: LayoutLoad = async ({ data }) => {
 	const { i18n, translations } = data;
 	const { locale, route } = i18n;
 

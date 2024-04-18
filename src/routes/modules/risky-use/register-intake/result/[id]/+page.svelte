@@ -1,20 +1,22 @@
-<script>
+<script lang="ts">
 	import { getResults } from '$lib/assessments/tlfb/tlfb';
+	import type { TLFBSevenDayDrinks } from '$lib/local-db';
 	import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte';
 	import { onMount } from 'svelte';
+	import { uploadLocalDB } from '$lib/sync';
+	import type { PageData } from './$types';
 
-	/** @type {import('./$types').PageData} */
-	export let data;
+	export let data: PageData;
 
-	let queriedResult = null;
+	let queriedResult: TLFBSevenDayDrinks | null = null;
 
 	onMount(async () => {
-		const results = await getResults(data.id);
-		console.log(results);
+		try {
+			queriedResult = await getResults(data.id);
 
-		// Check if the returned results is an array of exactly 1 item, and retrieve that item
-		if (Array.isArray(results) && results.length === 1) {
-			queriedResult = results[0];
+			uploadLocalDB();
+		} catch (error) {
+			console.error(error);
 		}
 	});
 </script>

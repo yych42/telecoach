@@ -101,7 +101,7 @@ export class TeleCoachDexie extends Dexie {
 			positiveThoughtsAssessments: '++id, timestamp',
 			copingAssessments: '++id, timestamp',
 			moduleVisits: '++id, timestamp',
-			privacySettings: 'id',
+			privacySettings: 'id'
 		});
 	}
 }
@@ -110,14 +110,29 @@ export const db = new TeleCoachDexie();
 
 export async function generateUUID() {
 	const response = await fetch('/api/uuid-generator', {
-        method: 'GET',
-        headers: {
-            'content-type': 'application/json',
-        },
-    });
+		method: 'GET',
+		headers: {
+			'content-type': 'application/json'
+		}
+	});
 
-    const newID = await response.text();
-    db.privacySettings.update(1, { uniqueIdentificationCodeValue: newID });
+	const newID = await response.text();
+	db.privacySettings.update(1, { uniqueIdentificationCodeValue: newID });
 
 	return newID;
+}
+
+export async function getPrivacySettings(): Promise<PrivacySettings> {
+	try {
+		const results = await db.privacySettings.where('id').equals(1).toArray();
+		return results[0];
+	} catch (error) {
+		console.log(`Failed to retrieve privacy settings: ${error}`);
+		return {
+			usageHistory: false,
+			surveyData: false,
+			uniqueIdentificationCode: false,
+			uniqueIdentificationCodeValue: ''
+		};
+	}
 }

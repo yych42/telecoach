@@ -1,19 +1,24 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/translations';
-    import { liveQuery } from "dexie";
-    import { db, type PrivacySettings } from "$lib/local-db";
+	import { liveQuery } from 'dexie';
+	import { db, type PrivacySettings } from '$lib/local-db';
 	import { uploadLocalDB } from '$lib/sync';
 
 	let privacySettings = liveQuery(async () => {
-		return await db.privacySettings.toArray()
-    });
+		return await db.privacySettings.toArray();
+	});
 
-	$: settings = $privacySettings != null ? $privacySettings[0] : {} as PrivacySettings;
+	$: settings = $privacySettings != null ? $privacySettings[0] : ({} as PrivacySettings);
 	$: allowedAll = settings.usageHistory && settings.surveyData && settings.uniqueIdentificationCode;
 
 	function saveSettings() {
 		db.privacySettings.put(settings, 1);
-		uploadLocalDB();
+
+		try {
+			uploadLocalDB();
+		} catch (error) {
+			console.error(error);
+		}
 	}
 </script>
 
@@ -55,12 +60,11 @@
 					type="button"
 					role="checkbox"
 					aria-checked={allowedAll}
-					data-state={allowedAll ? "checked" : "unchecked"}
-					value={allowedAll ? "on" : "off"}
+					data-state={allowedAll ? 'checked' : 'unchecked'}
+					value={allowedAll ? 'on' : 'off'}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="allow-all"
 					aria-label="Allow all"
-					
 					on:click={() => {
 						if (allowedAll) {
 							settings.usageHistory = false;
@@ -84,8 +88,8 @@
 					type="button"
 					role="checkbox"
 					aria-checked={settings.usageHistory}
-					data-state={settings.usageHistory ? "checked" : "unchecked"}
-					value={settings.usageHistory ? "on" : "off"}
+					data-state={settings.usageHistory ? 'checked' : 'unchecked'}
+					value={settings.usageHistory ? 'on' : 'off'}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="location-data"
 					aria-label="Check usage history"
@@ -107,8 +111,8 @@
 					type="button"
 					role="checkbox"
 					aria-checked={settings.surveyData}
-					data-state={settings.surveyData ? "checked" : "unchecked"}
-					value={settings.surveyData ? "on" : "off"}
+					data-state={settings.surveyData ? 'checked' : 'unchecked'}
+					value={settings.surveyData ? 'on' : 'off'}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="health-data"
 					aria-label="Check survey data"
@@ -130,8 +134,8 @@
 					type="button"
 					role="checkbox"
 					aria-checked={settings.uniqueIdentificationCode}
-					data-state={settings.uniqueIdentificationCode ? "checked" : "unchecked"}
-					value={settings.uniqueIdentificationCode ? "on" : "off"}
+					data-state={settings.uniqueIdentificationCode ? 'checked' : 'unchecked'}
+					value={settings.uniqueIdentificationCode ? 'on' : 'off'}
 					class="peer h-4 w-4 shrink-0 rounded-sm border border-primary ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground"
 					id="activity-data"
 					aria-label="Check unique identification code"
@@ -147,6 +151,8 @@
 	</div>
 	<div class="flex items-center p-6">
 		<a class="btn" href="/">{$t('research.research_preference.button.cancel')}</a>
-		<button class="btn btn-primary ml-auto" on:click={saveSettings}>{$t('research.research_preference.button.save')}</button>
+		<button class="btn btn-primary ml-auto" on:click={saveSettings}
+			>{$t('research.research_preference.button.save')}</button
+		>
 	</div>
 </div>

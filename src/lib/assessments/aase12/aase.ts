@@ -1,15 +1,21 @@
-import type { AASE12Item, AASE12Session, AASE12Subscale, AASE12Feedback } from './types';
+import type {
+	AASE12Item,
+	AASE12Session,
+	AASE12Subscale,
+	AASE12Feedback,
+	AASE12Scores
+} from './types';
 import { db, type AASE12Assessment } from '$lib/local-db';
 
 // The function to run AASE analysis
 export function runAASEAnalysis(session: AASE12Session): AASE12Feedback {
-	let scores = {
+	const scores: AASE12Scores = {
 		'Negative Affect': 0,
 		'Social Positive': 0,
 		'Physical and Other concerns': 0,
 		'Craving and Urges': 0
 	};
-	let count = {
+	const count: AASE12Scores = {
 		'Negative Affect': 0,
 		'Social Positive': 0,
 		'Physical and Other concerns': 0,
@@ -22,8 +28,10 @@ export function runAASEAnalysis(session: AASE12Session): AASE12Feedback {
 		count[item.subscale]++;
 	});
 
+	let key: keyof AASE12Scores;
+
 	// Calculate the average scores
-	for (let key in scores) {
+	for (key in scores) {
 		scores[key] = scores[key] / count[key];
 	}
 
@@ -41,10 +49,10 @@ export function runAASEAnalysis(session: AASE12Session): AASE12Feedback {
 	}
 
 	// Find the highest and lowest scores
-	let highScores: AASE12Subscale[] = [];
-	let lowScores: AASE12Subscale[] = [];
-	let maxScore = Math.max(...Object.values(scores));
-	let minScore = Math.min(...Object.values(scores));
+	const highScores: AASE12Subscale[] = [];
+	const lowScores: AASE12Subscale[] = [];
+	const maxScore = Math.max(...Object.values(scores));
+	const minScore = Math.min(...Object.values(scores));
 
 	Object.keys(scores).forEach((subscale) => {
 		if (scores[subscale] === maxScore) {
@@ -97,7 +105,6 @@ export function createAASE12Session(aase_items: { id: number; value: number }[])
 
 export async function addResult(session: AASE12Session, feedback: AASE12Feedback): Promise<number> {
 	try {
-		// Add the new friend!
 		const id = await db.aaseAssessments.add({
 			timestamp: new Date().toISOString(),
 			rawData: session,
@@ -112,13 +119,12 @@ export async function addResult(session: AASE12Session, feedback: AASE12Feedback
 	}
 }
 
-export async function getResults(id: number): Promise<AASE12Assessment[]> {
+export async function getResults(id: number): Promise<AASE12Assessment> {
 	try {
 		const results = await db.aaseAssessments.where('id').equals(id).toArray();
-		console.log(`Successfully retrieved ${results.length} results`);
-		return results;
+		return results[0];
 	} catch (error) {
 		console.log(`Failed to retrieve results: ${error}`);
-		return [];
+		throw error;
 	}
 }

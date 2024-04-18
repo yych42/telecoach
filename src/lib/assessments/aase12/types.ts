@@ -27,4 +27,12 @@ export type AASE12Feedback = {
 	low: AASE12Subscale[];
 };
 
+export type AASE12Scores = {
+	'Negative Affect': number;
+	'Social Positive': number;
+	'Physical and Other concerns': number;
+	'Craving and Urges': number;
+	[key: string]: number;
+};
+
 export type PageData = { id: number };

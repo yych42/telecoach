@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { t } from '$lib/i18n/translations';
 </script>

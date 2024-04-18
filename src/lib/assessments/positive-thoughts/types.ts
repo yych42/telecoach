@@ -1,5 +1,5 @@
 export type PositiveThoughtsSession = {
 	timestamp: string;
-	items: Boolean[];
+	items: boolean[];
 	assessment_rating: number;
 };

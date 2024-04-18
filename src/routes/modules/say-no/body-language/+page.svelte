@@ -8,6 +8,7 @@
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { goto } from '$app/navigation';
 	import { db } from '$lib/local-db';
+	import { uploadLocalDB } from '$lib/sync';
 
 	let items: BodyLanguageItem[] = [
 		{
@@ -32,14 +33,18 @@
 			selfHelpSolution: selfHelpSolution
 		};
 
-		addResult(session).then((_) => {
-			goto('/');
+		addResult(session).then(() => {
+			try {
+				uploadLocalDB();
+				goto('/');
+			} catch (error) {
+				console.error(error);
+			}
 		});
 	}
 
 	async function addResult(session: BodyLanguageSession): Promise<number> {
 		try {
-			// Add the new friend!
 			const id = await db.bodyLanguageAssessments.add({
 				timestamp: new Date().toISOString(),
 				rawData: session

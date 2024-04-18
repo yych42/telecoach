@@ -5,7 +5,7 @@
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { t } from '$lib/i18n/translations';
 	import { db } from '$lib/local-db';
-	import { onMount } from 'svelte';
+	import { uploadLocalDB } from '$lib/sync';
 
 	let finishedPlaying = false;
 	let assessmentRating = 0;
@@ -17,14 +17,18 @@
 			assessment_rating: assessmentRating
 		};
 
-		addResult(session).then((_) => {
-			goto('/');
+		addResult(session).then(() => {
+			try {
+				uploadLocalDB();
+				goto('/');
+			} catch (error) {
+				console.error(error);
+			}
 		});
 	}
 
 	async function addResult(session: CopeSession): Promise<number> {
 		try {
-			// Add the new friend!
 			const id = await db.copingAssessments.add({
 				timestamp: new Date().toISOString(),
 				rawData: session

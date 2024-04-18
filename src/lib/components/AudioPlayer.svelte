@@ -1,6 +1,4 @@
 <script>
-	import el from 'date-fns/locale/el';
-
 	export let title = 'Title';
 	export let description = '';
 	export let audioSrc = '';

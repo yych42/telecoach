@@ -4,6 +4,7 @@
 	import LikertScale from '$lib/components/LikertScale.svelte';
 	import { t } from '$lib/i18n/translations';
 	import { db } from '$lib/local-db';
+	import { uploadLocalDB } from '$lib/sync';
 	import { onMount } from 'svelte';
 
 	let checklist = Array(14).fill(false);
@@ -15,7 +16,7 @@
 			// Update the checklist with the loaded data
 			console.log(loaded);
 			loaded.rawData.items.forEach((item, i) => {
-				console.log(`Setting ${i} to ${item}`);
+				// console.log(`Setting ${i} to ${item}`);
 				checklist[i] = item;
 			});
 
@@ -32,14 +33,18 @@
 
 		console.log(session);
 
-		addResult(session).then((_) => {
-			goto('/');
+		addResult(session).then(() => {
+			try {
+				uploadLocalDB();
+				goto('/');
+			} catch (error) {
+				console.error(error);
+			}
 		});
 	}
 
 	async function addResult(session: PositiveThoughtsSession): Promise<number> {
 		try {
-			// Add the new friend!
 			const id = await db.positiveThoughtsAssessments.add({
 				timestamp: new Date().toISOString(),
 				rawData: session
