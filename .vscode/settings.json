@@ -2,5 +2,27 @@
 	"i18n-ally.localesPaths": ["src/lib/i18n"],
 	"eslint.validate": ["typescript", "javascript", "svelte"],
 	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"editor.formatOnSave": true
+	"i18n-ally.keystyle": "nested",
+	"i18n-ally.fullReloadOnChanged": true,
+	"i18n-ally.namespace": true,
+	"i18n-ally.extract.autoDetect": true,
+	"prettier.requireConfig": true,
+	"prettier.useTabs": true,
+	"[svelte]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"svelte.enable-ts-plugin": true,
+	"eslint.lintTask.enable": true,
+	"eslint.format.enable": true,
+	"eslint.probe": [
+		"javascript",
+		"javascriptreact",
+		"typescript",
+		"typescriptreact",
+		"html",
+		"vue",
+		"markdown",
+		"svelte"
+	],
+	"eslint.useESLintClass": true
 }

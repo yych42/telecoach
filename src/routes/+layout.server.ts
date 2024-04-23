@@ -1,7 +1,7 @@
 import { locales, loadTranslations, translations, defaultLocale } from '$lib/i18n/translations';
+import type { LayoutServerLoad } from './$types';
 
-/** @type {import('@sveltejs/kit').ServerLoad} */
-export const load = async ({ url, cookies, request }) => {
+export const load: LayoutServerLoad = async ({ url, cookies, request }) => {
 	const { pathname } = url;
 
 	// Try to get the locale from cookie

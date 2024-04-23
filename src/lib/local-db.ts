@@ -1,5 +1,5 @@
 // db.ts
-import Dexie, { type Table } from 'dexie';
+import Dexie, { type Collection, type Table, type TableSchema } from 'dexie';
 import type { TLFBSession } from './assessments/tlfb/types';
 import type { AASE12Session, AASE12Feedback } from './assessments/aase12/types';
 import type { FiveStrategiesSession } from './assessments/refusal-strategies/types';
@@ -127,7 +127,6 @@ export async function getPrivacySettings(): Promise<PrivacySettings> {
 		const results = await db.privacySettings.where('id').equals(1).toArray();
 		return results[0];
 	} catch (error) {
-		console.log(`Failed to retrieve privacy settings: ${error}`);
 		return {
 			usageHistory: false,
 			surveyData: false,
@@ -136,3 +135,51 @@ export async function getPrivacySettings(): Promise<PrivacySettings> {
 		};
 	}
 }
+
+export async function countTables(): Promise<number> {
+	let count = 0;
+
+	for (const table of db.tables) {
+		if ((await table.count()) > 0) {
+			count = count + 1;
+		}
+	}
+
+	return count;
+}
+
+export async function wipeTables(): Promise<void> {
+	for (const table of db.tables) {
+		await table.clear();
+	}
+}
+
+export function getTableNames(): string[] {
+	const names: string[] = [];
+
+	for (const table of db.tables) {
+		names.push(table.name);
+	}
+
+	return names;
+}
+
+export function getTableContent(table: string): Collection | undefined {
+	try {
+		return db.table(table).toCollection();
+	} catch (error) {
+		return undefined;
+	}
+}
+
+export function getSchema(table: string): TableSchema {
+	return db.table(table).schema;
+}
+
+export const defaultSettings: PrivacySettings = {
+	id: 1,
+	usageHistory: false,
+	surveyData: false,
+	uniqueIdentificationCode: false,
+	uniqueIdentificationCodeValue: ''
+};

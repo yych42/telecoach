@@ -22,6 +22,18 @@ const config: Config = {
 		},
 		{
 			locale: 'en',
+			key: 'data',
+			routes: ['/', 'manage-data'],
+			loader: async () => (await import('./en/data.json')).default
+		},
+		{
+			locale: 'sv',
+			key: 'data',
+			routes: ['/', 'manage-data'],
+			loader: async () => (await import('./sv/data.json')).default
+		},
+		{
+			locale: 'en',
 			key: 'home',
 			loader: async () => (await import('./en/home.json')).default
 		},
@@ -53,11 +65,13 @@ const config: Config = {
 		{
 			locale: 'en',
 			key: 'research',
+			routes: ['/', 'research'],
 			loader: async () => (await import('./en/research.json')).default
 		},
 		{
 			locale: 'sv',
 			key: 'research',
+			routes: ['/', 'research'],
 			loader: async () => (await import('./sv/research.json')).default
 		},
 		{
