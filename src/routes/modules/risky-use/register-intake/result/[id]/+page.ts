@@ -7,5 +7,5 @@ export function load({ params }) {
 		return { id: parseInt(id) };
 	}
 
-	throw error(404, 'Not found');
+	error(404, 'Not found');
 }
