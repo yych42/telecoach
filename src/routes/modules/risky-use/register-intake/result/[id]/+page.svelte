@@ -1,26 +1,27 @@
-<script lang="ts">
-	import { getResults } from '$lib/assessments/tlfb/tlfb';
-	import type { TLFBSevenDayDrinks } from '$lib/local-db';
-	import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte';
-	import { onMount } from 'svelte';
-	import { uploadLocalDB } from '$lib/sync';
-	import type { PageData } from './$types';
+<script lang='ts'>
+  import { onMount } from 'svelte'
+  import type { PageData } from './$types'
+  import { getResults } from '$lib/assessments/tlfb/tlfb'
+  import type { TLFBSevenDayDrinks } from '$lib/local-db'
+  import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte'
+  import { uploadLocalDB } from '$lib/sync'
 
-	export let data: PageData;
+  export let data: PageData
 
-	let queriedResult: TLFBSevenDayDrinks | null = null;
+  let queriedResult: TLFBSevenDayDrinks | null = null
 
-	onMount(async () => {
-		try {
-			queriedResult = await getResults(data.id);
+  onMount(async () => {
+    try {
+      queriedResult = await getResults(data.id)
 
-			uploadLocalDB();
-		} catch (error) {
-			console.error(error);
-		}
-	});
+      await uploadLocalDB()
+    }
+    catch (error) {
+      console.error(error)
+    }
+  })
 </script>
 
 {#if queriedResult != null}
-	<TLFBResult record={queriedResult} />
+  <TLFBResult record={queriedResult} />
 {/if}

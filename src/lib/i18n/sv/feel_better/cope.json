@@ -1,27 +1,27 @@
 {
-	"title": "Hantera sug efter alkohol",
-	"content": {
-		"1": "Det är väldigt vanligt att känna ett starkt sug efter alkohol när man vill sluta dricka. Det är inte fel, och suget är inte heller skadligt men det kan vara jobbigt.",
-		"2": {
-			"title": "Betrakta",
-			"sentences": "Du kan lära dig att stanna upp och betrakta suget i stället för att vara i det."
-		},
-		"3": {
-			"title": "Vågor",
-			"sentences": "Man kan likna suget vid vågor i havet. Ökar en stund och minskar sedan och kanske kommer tillbaka eller försvinner. Man kanske ger efter för suget innan vågen börjat minska. Sug varar sällan mer än 10 minuter."
-		},
-		"4": {
-			"title": "Surfövning",
-			"sentences": "Sätt dig gärna ned för att öva. Sedan kan du göra det här var som helst. Tryck på pilen i rutan för att spela upp övningen."
-		}
-	},
-	"audio": {
-		"title": "Surfövning",
-		"path": "/audio/urge-surfing-se.mp3",
-		"description": "About 2 minutes"
-	},
-	"assessment": {
-		"question": "Jag vet vad jag kan göra om jag känner sug efter alkohol",
-		"labels": ["Osäker", "NA", "NA", "NA", "Säker"]
-	}
+  "title": "Hantera sug efter alkohol",
+  "content": {
+    "1": "Det är väldigt vanligt att känna ett starkt sug efter alkohol när man vill sluta dricka. Det är inte fel, och suget är inte heller skadligt men det kan vara jobbigt.",
+    "2": {
+      "title": "Betrakta",
+      "sentences": "Du kan lära dig att stanna upp och betrakta suget i stället för att vara i det."
+    },
+    "3": {
+      "title": "Vågor",
+      "sentences": "Man kan likna suget vid vågor i havet. Ökar en stund och minskar sedan och kanske kommer tillbaka eller försvinner. Man kanske ger efter för suget innan vågen börjat minska. Sug varar sällan mer än 10 minuter."
+    },
+    "4": {
+      "title": "Surfövning",
+      "sentences": "Sätt dig gärna ned för att öva. Sedan kan du göra det här var som helst. Tryck på pilen i rutan för att spela upp övningen."
+    }
+  },
+  "audio": {
+    "title": "Surfövning",
+    "path": "/audio/urge-surfing-se.mp3",
+    "description": "About 2 minutes"
+  },
+  "assessment": {
+    "question": "Jag vet vad jag kan göra om jag känner sug efter alkohol",
+    "labels": ["Osäker", "NA", "NA", "NA", "Säker"]
+  }
 }

@@ -1,24 +1,24 @@
-export type RefusalStrategiesItem = {
-	id: number;
-	content: string;
-	rating: number;
-};
+export interface RefusalStrategiesItem {
+  id: number
+  content: string
+  rating: number
+}
 
-export type RefusalStrategiesEvaluationItem = {
-	id: number;
-	content: string;
-	rating: number;
-};
+export interface RefusalStrategiesEvaluationItem {
+  id: number
+  content: string
+  rating: number
+}
 
-export type FiveStrategiesSession = {
-	timestamp: string;
-	items: RefusalStrategiesItem[];
-	evaluation: RefusalStrategiesEvaluationItem[];
-	selfHelpSolution: FiveStrategiesSelfHelpSolution;
-};
+export interface FiveStrategiesSession {
+  timestamp: string
+  items: RefusalStrategiesItem[]
+  evaluation: RefusalStrategiesEvaluationItem[]
+  selfHelpSolution: FiveStrategiesSelfHelpSolution
+}
 
-export type FiveStrategiesSelfHelpSolution = {
-	content: string;
-};
+export interface FiveStrategiesSelfHelpSolution {
+  content: string
+}
 
-export type PageData = { id: number };
+export interface PageData { id: number }

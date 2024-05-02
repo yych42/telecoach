@@ -1,59 +1,59 @@
 {
-	"A": {
-		"risky_use": {
-			"title": "Intake and hazardous drinking",
-			"modules": {
-				"1": {
-					"title": "Register intake"
-				},
-				"2": {
-					"title": "Hazardous drinking"
-				}
-			}
-		},
-		"say_no": {
-			"title": "Say No to Alcohol",
-			"modules": {
-				"1": {
-					"title": "Risk situations"
-				},
-				"2": {
-					"title": "Five principles"
-				},
-				"3": {
-					"title": "Confident body language"
-				}
-			}
-		},
-		"feel_better": {
-			"title": "Feel Better Without Alcohol",
-			"modules": {
-				"1": {
-					"title": "Relaxing excercise"
-				},
-				"2": {
-					"title": "Positive thoughts"
-				},
-				"3": {
-					"title": "Coping with the urge to drink"
-				}
-			}
-		}
-	},
-	"B": {
-		"when_dangerous": {
-			"title": "When does alcohol become dangerous?"
-		},
-		"risky_use": {
-			"title": "Do I have an alcohol use problem?",
-			"modules": {
-				"1": {
-					"title": "Early signs of hazardous drinking"
-				},
-				"2": {
-					"title": "Signs of serious use"
-				}
-			}
-		}
-	}
+  "A": {
+    "risky_use": {
+      "title": "Intake and hazardous drinking",
+      "modules": {
+        "1": {
+          "title": "Register intake"
+        },
+        "2": {
+          "title": "Hazardous drinking"
+        }
+      }
+    },
+    "say_no": {
+      "title": "Say No to Alcohol",
+      "modules": {
+        "1": {
+          "title": "Risk situations"
+        },
+        "2": {
+          "title": "Five principles"
+        },
+        "3": {
+          "title": "Confident body language"
+        }
+      }
+    },
+    "feel_better": {
+      "title": "Feel Better Without Alcohol",
+      "modules": {
+        "1": {
+          "title": "Relaxing excercise"
+        },
+        "2": {
+          "title": "Positive thoughts"
+        },
+        "3": {
+          "title": "Coping with the urge to drink"
+        }
+      }
+    }
+  },
+  "B": {
+    "when_dangerous": {
+      "title": "When does alcohol become dangerous?"
+    },
+    "risky_use": {
+      "title": "Do I have an alcohol use problem?",
+      "modules": {
+        "1": {
+          "title": "Early signs of hazardous drinking"
+        },
+        "2": {
+          "title": "Signs of serious use"
+        }
+      }
+    }
+  }
 }

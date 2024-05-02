@@ -1,102 +1,102 @@
 {
-	"title": "Risksituationer",
-	"assessment": {
-		"AASE_risk_survey": {
-			"header": "Hur pass säker är du på att du inte dricker i följande situation?",
-			"description": "Här listas 12 situationer som är kopplade till en risk att dricka alkohol. Skatta situationerna på en skala mellan 1 och 5. Välj 5 om du är helt säker på att du inte dricker och 1 om du är osäker.",
-			"1": {
-				"title": "När jag känner mig deprimerad.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"2": {
-				"title": "När jag ser andra dricka vid fester eller på krogen.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"3": {
-				"title": "När jag är nervös eller orolig.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"4": {
-				"title": "När jag får en lust att testa en enstaka drink för att se vad som händer.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"5": {
-				"title": "När jag är glad eller när jag firar med andra.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"6": {
-				"title": "När jag känner ett fysiskt sug efter alkohol.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"7": {
-				"title": "När jag känner mig fysiskt utmattad.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"8": {
-				"title": "När jag oroar mig för någon annan.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"9": {
-				"title": "När jag har ont eller är skadad.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"10": {
-				"title": "När jag känner mig så frustrerad att det känns som om jag skulle explodera.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"11": {
-				"title": "När jag vill testa min kontroll över drickandet.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			},
-			"12": {
-				"title": "När personer jag tidigare drack tillsammans med uppmuntrar mig att dricka.",
-				"labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
-			}
-		},
-		"result": {
-			"title": "Resultat",
-			"scenario": {
-				"AASE_tied": {
-					"confident": "Du är mycket säker eller helt säker på att du inte dricker i alla situationer.",
-					"unsure": "Du är ungefär lika osäker på att inte dricka i alla situationer."
-				},
-				"AASE_top_safe": {
-					"title": "Du är säkrast på att inte dricka alkohol när…",
-					"alts": {
-						"negative_affect": "du känner jobbiga känslor",
-						"social_positive": "du är glad eller tillsammans med andra",
-						"physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
-						"craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
-					}
-				},
-				"AASE_top_risk": {
-					"title": "Du är minst säker på att inte dricka alkohol när…",
-					"alts": {
-						"negative_affect": "du känner jobbiga känslor",
-						"social_positive": "du är glad eller tillsammans med andra",
-						"physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
-						"craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
-					}
-				}
-			},
-			"linksTitle": {
-				"singular": "Prova följande övning som kan hjälpa dig hantera den situation där du känner dig osäker på att du kan avstå från att dricka alkohol.",
-				"plural": "Prova följande övningar som kan hjälpa dig hantera de situationer där du känner dig minst säker på att du kan avstå från att dricka alkohol."
-			},
-			"links": {
-				"negative_affect": {
-					"title": "Positiva tankar"
-				},
-				"social_positive": {
-					"title": "Tacka nej till alkohol"
-				},
-				"physical_and_other_concerns": {
-					"title": "Avslappningsövningar"
-				},
-				"craving_and_urges": {
-					"title": "Hantera alkoholsuget"
-				}
-			}
-		}
-	}
+  "title": "Risksituationer",
+  "assessment": {
+    "AASE_risk_survey": {
+      "header": "Hur pass säker är du på att du inte dricker i följande situation?",
+      "description": "Här listas 12 situationer som är kopplade till en risk att dricka alkohol. Skatta situationerna på en skala mellan 1 och 5. Välj 5 om du är helt säker på att du inte dricker och 1 om du är osäker.",
+      "1": {
+        "title": "När jag känner mig deprimerad.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "2": {
+        "title": "När jag ser andra dricka vid fester eller på krogen.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "3": {
+        "title": "När jag är nervös eller orolig.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "4": {
+        "title": "När jag får en lust att testa en enstaka drink för att se vad som händer.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "5": {
+        "title": "När jag är glad eller när jag firar med andra.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "6": {
+        "title": "När jag känner ett fysiskt sug efter alkohol.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "7": {
+        "title": "När jag känner mig fysiskt utmattad.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "8": {
+        "title": "När jag oroar mig för någon annan.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "9": {
+        "title": "När jag har ont eller är skadad.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "10": {
+        "title": "När jag känner mig så frustrerad att det känns som om jag skulle explodera.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "11": {
+        "title": "När jag vill testa min kontroll över drickandet.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      },
+      "12": {
+        "title": "När personer jag tidigare drack tillsammans med uppmuntrar mig att dricka.",
+        "labels": ["Inte alls säker", "NA", "Ganska säker", "NA", "Helt säker"]
+      }
+    },
+    "result": {
+      "title": "Resultat",
+      "scenario": {
+        "AASE_tied": {
+          "confident": "Du är mycket säker eller helt säker på att du inte dricker i alla situationer.",
+          "unsure": "Du är ungefär lika osäker på att inte dricka i alla situationer."
+        },
+        "AASE_top_safe": {
+          "title": "Du är säkrast på att inte dricka alkohol när…",
+          "alts": {
+            "negative_affect": "du känner jobbiga känslor",
+            "social_positive": "du är glad eller tillsammans med andra",
+            "physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
+            "craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
+          }
+        },
+        "AASE_top_risk": {
+          "title": "Du är minst säker på att inte dricka alkohol när…",
+          "alts": {
+            "negative_affect": "du känner jobbiga känslor",
+            "social_positive": "du är glad eller tillsammans med andra",
+            "physical_and_other_concerns": "du har fysiska besvär eller andra besvär",
+            "craving_and_urges": "du känner ett sug eller vill utmana suget efter alkohol"
+          }
+        }
+      },
+      "linksTitle": {
+        "singular": "Prova följande övning som kan hjälpa dig hantera den situation där du känner dig osäker på att du kan avstå från att dricka alkohol.",
+        "plural": "Prova följande övningar som kan hjälpa dig hantera de situationer där du känner dig minst säker på att du kan avstå från att dricka alkohol."
+      },
+      "links": {
+        "negative_affect": {
+          "title": "Positiva tankar"
+        },
+        "social_positive": {
+          "title": "Tacka nej till alkohol"
+        },
+        "physical_and_other_concerns": {
+          "title": "Avslappningsövningar"
+        },
+        "craving_and_urges": {
+          "title": "Hantera alkoholsuget"
+        }
+      }
+    }
+  }
 }

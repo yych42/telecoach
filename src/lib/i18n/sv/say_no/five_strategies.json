@@ -1,42 +1,42 @@
 {
-	"title": "Fem principer",
-	"description": "Följ fem nyckelprinciper för att effektivt säga nej till alkohol.",
-	"instruction": "Markera hur väl du tycker principen kan fungera för dig.",
-	"strategy": {
-		"1": {
-			"caption": "Princip 1",
-			"content": "Säg ”Nej, tack” på en gång. Säg det bestämt och tydligt. Om du tvekar kanske andra tror att du inte menar det du säger."
-		},
-		"2": {
-			"caption": "Princip 2",
-			"content": "Föreslå ett alternativ. När du sagt ”Nej, tack”, föreslå att ni gör någonting annat, till exempel att ni dricker juice eller kaffe eller gör något helt annat, som att ni går en promenad."
-		},
-		"3": {
-			"caption": "Princip 3",
-			"content": "Be den andre sluta pressa dig. Svara så att du återtar kontrollen. Om den fortsätter pressa, till exempel: ”Vad tråkig du är”, svara till exempel ”Det jag tycker är tråkigt är att du försöker få mig att göra någonting jag inte vill.”"
-		},
-		"4": {
-			"caption": "Princip 4",
-			"content": "Byt samtalsämne. När du sagt ”Nej, tack” kan du börja tala om någonting annat, till exempel ”Nej, tack, jag dricker inte. Hur har du haft det sen vi hördes senast?”"
-		},
-		"5": {
-			"caption": "Princip 5",
-			"content": "Undvik ursäkter eller vaga svar. Säger du ”Nej tack, inte just nu...” kan andra tolka det som att du inte bestämt dig. Bättre är att enkelt säga ”Nej tack, jag dricker inte längre.”"
-		},
-		"response_labels": [
-			"Definitivt kommer inte att fungera",
-			"NA",
-			"NA",
-			"NA",
-			"Definitivt kommer att fungera"
-		],
-		"practice_tip": "Öva på att använda de fem principerna så att du är förberedd för framtida situationer där du skulle vilja tacka nej för att uppnå ditt mål."
-	},
-	"strategies_evaluation": {
-		"knowledge_question": "Hur mycket vet du om att tacka nej när någon erbjuder dig alkohol?",
-		"knowledge_labels": ["Litet", "NA", "NA", "NA", "Mycket"],
-		"confidence_question": "Hur säker är du på att du kan tacka nej när någon erbjuder dig alkohol?",
-		"confidence_labels": ["Osäker", "NA", "NA", "NA", "Säker"],
-		"confidence_selfhelp": "Vad behöver du göra för att känna dig säkrare?"
-	}
+  "title": "Fem principer",
+  "description": "Följ fem nyckelprinciper för att effektivt säga nej till alkohol.",
+  "instruction": "Markera hur väl du tycker principen kan fungera för dig.",
+  "strategy": {
+    "1": {
+      "caption": "Princip 1",
+      "content": "Säg ”Nej, tack” på en gång. Säg det bestämt och tydligt. Om du tvekar kanske andra tror att du inte menar det du säger."
+    },
+    "2": {
+      "caption": "Princip 2",
+      "content": "Föreslå ett alternativ. När du sagt ”Nej, tack”, föreslå att ni gör någonting annat, till exempel att ni dricker juice eller kaffe eller gör något helt annat, som att ni går en promenad."
+    },
+    "3": {
+      "caption": "Princip 3",
+      "content": "Be den andre sluta pressa dig. Svara så att du återtar kontrollen. Om den fortsätter pressa, till exempel: ”Vad tråkig du är”, svara till exempel ”Det jag tycker är tråkigt är att du försöker få mig att göra någonting jag inte vill.”"
+    },
+    "4": {
+      "caption": "Princip 4",
+      "content": "Byt samtalsämne. När du sagt ”Nej, tack” kan du börja tala om någonting annat, till exempel ”Nej, tack, jag dricker inte. Hur har du haft det sen vi hördes senast?”"
+    },
+    "5": {
+      "caption": "Princip 5",
+      "content": "Undvik ursäkter eller vaga svar. Säger du ”Nej tack, inte just nu...” kan andra tolka det som att du inte bestämt dig. Bättre är att enkelt säga ”Nej tack, jag dricker inte längre.”"
+    },
+    "response_labels": [
+      "Definitivt kommer inte att fungera",
+      "NA",
+      "NA",
+      "NA",
+      "Definitivt kommer att fungera"
+    ],
+    "practice_tip": "Öva på att använda de fem principerna så att du är förberedd för framtida situationer där du skulle vilja tacka nej för att uppnå ditt mål."
+  },
+  "strategies_evaluation": {
+    "knowledge_question": "Hur mycket vet du om att tacka nej när någon erbjuder dig alkohol?",
+    "knowledge_labels": ["Litet", "NA", "NA", "NA", "Mycket"],
+    "confidence_question": "Hur säker är du på att du kan tacka nej när någon erbjuder dig alkohol?",
+    "confidence_labels": ["Osäker", "NA", "NA", "NA", "Säker"],
+    "confidence_selfhelp": "Vad behöver du göra för att känna dig säkrare?"
+  }
 }

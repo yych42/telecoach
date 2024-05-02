@@ -1,5 +1,5 @@
-export type PositiveThoughtsSession = {
-	timestamp: string;
-	items: boolean[];
-	assessment_rating: number;
-};
+export interface PositiveThoughtsSession {
+  timestamp: string
+  items: boolean[]
+  assessment_rating: number
+}
