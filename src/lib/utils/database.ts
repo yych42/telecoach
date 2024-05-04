@@ -1,6 +1,7 @@
 import IDBExportImport from 'indexeddb-export-import'
 import type { Collection, TableSchema } from 'dexie'
-import { CamelCasePlugin, type Kysely } from 'kysely'
+import type { DeleteResult, InsertResult, Kysely, UpdateResult } from 'kysely'
+import { CamelCasePlugin } from 'kysely'
 import { createKysely } from '@vercel/postgres-kysely'
 import { TeleCoachDexie } from './dexie'
 import { DatabaseError } from './errors'
@@ -8,10 +9,10 @@ import type { DBItem, PrivacySettings, ResearchData, TableNames } from './databa
 import type { Database } from './kysely'
 
 export abstract class AbstractDatabase {
-  abstract create(table: string, object: object): Promise<number>
+  abstract create(table: string, object: object): Promise<any>
   abstract read(table: string, id?: string | number): Promise<DBItem[]>
-  abstract update(table: string, id: string | number, object: object): Promise<void>
-  abstract delete(table: string, id: string | number): Promise<void>
+  abstract update(table: string, id: string | number, object: object): Promise<any>
+  abstract delete(table: string, id: string | number): Promise<any>
   abstract upload(data?: ResearchData, id?: string): void
 }
 
@@ -62,8 +63,8 @@ export class ClientSideDatabase extends AbstractDatabase {
     await this.db.table(table).put(object, id)
   }
 
-  delete(table: string, id: number): Promise<void> {
-    throw new Error('Method not implemented.')
+  async delete(table: string, id: number): Promise<void> {
+    return await this.db.table(table).delete(id)
   }
 
   // Implementation specific to the client-side database (e.g., IndexedDB)
@@ -205,12 +206,12 @@ export class ServerSideDatabase extends AbstractDatabase {
     return ServerSideDatabase.instance
   }
 
-  create(table: string, object: object): Promise<number> {
-    throw new Error('Method not implemented.')
+  async create(table: string, object: object): Promise<InsertResult> {
+    return await this.db.insertInto('users').values(object).executeTakeFirst()
   }
 
   async read(table: string, id?: string): Promise<DBItem[]> {
-    const { ref } = this.db.dynamic
+    const ref = this.db.dynamic.ref.bind(this.db.dynamic)
 
     if (id && typeof id == 'string') {
       try {
@@ -234,12 +235,19 @@ export class ServerSideDatabase extends AbstractDatabase {
     return data.map(item => item[table as TableNames] as unknown as DBItem)
   }
 
-  update(table: string, id: string, object: object): Promise<void> {
-    throw new Error('Method not implemented.')
+  async update(table: string, id: string, object: object): Promise<UpdateResult> {
+    return await this.db
+      .updateTable('users')
+      .set(object)
+      .where('id', '=', id)
+      .executeTakeFirst()
   }
 
-  delete(table: string, id: string): Promise<void> {
-    throw new Error('Method not implemented.')
+  async delete(table: string, id: string): Promise<DeleteResult> {
+    return await this.db
+      .deleteFrom('users')
+      .where('uuid', '=', id)
+      .executeTakeFirst()
   }
 
   // Implementation specific to the server-side database (e.g., PostgreSQL, MySQL)
@@ -261,7 +269,7 @@ export class ServerSideDatabase extends AbstractDatabase {
   }
 
   async upload(data: ResearchData, id: string) {
-    const result = await this.db
+    await this.db
       .insertInto('users')
       .values({
         uuid: id,

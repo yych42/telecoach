@@ -1,5 +1,5 @@
-import type { ColumnType, Generated, JSONColumnType, Selectable } from 'kysely'
-import type { AASE12Assessment, BodyLanguageAssessment, CopingAssessment, ModuleVisit, PositiveThoughtsAssessment, RefusalStrategiesAssessment, ResearchData, TLFBSevenDayDrinks } from './database-types'
+import type { ColumnType, Generated, JSONColumnType } from 'kysely'
+import type { AASE12Assessment, BodyLanguageAssessment, CopingAssessment, ModuleVisit, PositiveThoughtsAssessment, RefusalStrategiesAssessment, TLFBSevenDayDrinks } from './database-types'
 
 interface UserTable {
   uuid: ColumnType<string, string, never>
@@ -17,5 +17,3 @@ interface UserTable {
 export interface Database {
   users: UserTable
 }
-
-type User = Selectable<UserTable>
