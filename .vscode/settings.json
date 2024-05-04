@@ -78,11 +78,8 @@
   "i18n-ally.extract.autoDetect": true,
   "svelte.enable-ts-plugin": true,
   "svelte.plugin.svelte.format.enable": false,
-  "svelte.plugin.typescript.diagnostics.enable": false,
   "svelte.plugin.svelte.defaultScriptLanguage": "ts",
   "svelte.plugin.svelte.enable": false,
-  "svelte.plugin.typescript.codeActions.enable": false,
-  "svelte.plugin.svelte.codeActions.enable": false,
 
   "tailwindCSS.codeActions": false,
   "github.copilot.editor.enableCodeActions": false,
@@ -148,12 +145,16 @@
     "dexie",
     "dprint",
     "indexeddb",
+    "kunskap",
     "kysely",
     "Likert",
+    "Liten",
     "mdsvex",
+    "Medel",
     "tailwindcss",
     "telecoach",
-    "TLFB"
+    "TLFB",
+    "vilka"
   ],
 
   "fileNestingUpdater.autoUpdate": true,

@@ -1,10 +1,19 @@
 <script lang='ts'>
   import { liveQuery } from 'dexie'
   import { t } from '$lib/i18n/translations'
-  import { db, defaultSettings } from '$lib/local-db'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
+  import type { PrivacySettings } from '$lib/utils/database-types'
 
-  const privacySettings = liveQuery(() => db.privacySettings.toArray())
+  const db = ClientSideDatabase.getInstance()
+  const privacySettings = liveQuery(() => db.db.privacySettings.toArray())
+
+  const defaultSettings: PrivacySettings = {
+    id: 1,
+    usageHistory: false,
+    surveyData: false,
+    uniqueIdentificationCode: false,
+    uniqueIdentificationCodeValue: '',
+  }
 
   $: settings
     = $privacySettings !== undefined && $privacySettings[0] !== undefined
@@ -18,14 +27,9 @@
         && settings.uniqueIdentificationCode
 
   function saveSettings() {
-    void db.privacySettings.put(settings, 1)
-
-    try {
-      void uploadLocalDB()
-    }
-    catch (error) {
-      console.error(error)
-    }
+    db.update('privacySettings', 1, settings).then(() => {
+      db.upload()
+    })
   }
 </script>
 

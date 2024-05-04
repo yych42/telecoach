@@ -2,10 +2,10 @@
   import { onMount } from 'svelte'
   import type { PageData } from './$types'
   import { getResults } from '$lib/assessments/aase12/aase'
-  import type { AASE12Assessment } from '$lib/local-db'
+  import type { AASE12Assessment } from '$lib/utils/database-types'
   import { t } from '$lib/i18n/translations'
   import { paths } from '$lib/paths'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
 
   export let data: PageData
 
@@ -13,9 +13,10 @@
 
   onMount(async () => {
     try {
+      const db = ClientSideDatabase.getInstance()
       queriedResult = await getResults(data.id)
 
-      await uploadLocalDB()
+      await db.upload()
     }
     catch (error) {
       console.error(error)

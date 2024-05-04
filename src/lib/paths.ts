@@ -4,7 +4,7 @@ export const paths = {
       registerIntake: '/modules/risky-use/register-intake/start',
       registerIntakeRegister: '/modules/risky-use/register-intake/register',
       registerIntakeResultPrefix: '/modules/risky-use/register-intake/result/',
-      hazardounsDrinking: '/modules/risky-use/learn',
+      hazardousDrinking: '/modules/risky-use/learn',
     },
     sayNo: {
       riskSituations: '/modules/say-no/risk-situations',
@@ -13,7 +13,7 @@ export const paths = {
       bodyLanguage: '/modules/say-no/body-language',
     },
     feelBetter: {
-      relaxation: '/modules/feel-better/relaxation-excercise',
+      relaxation: '/modules/feel-better/relaxation-exercise',
       positiveThoughts: '/modules/feel-better/positive-thoughts',
       cope: '/modules/feel-better/cope',
     },

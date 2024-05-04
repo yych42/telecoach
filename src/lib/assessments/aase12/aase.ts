@@ -5,7 +5,10 @@ import type {
   AASE12Session,
   AASE12Subscale,
 } from './types'
-import { type AASE12Assessment, db } from '$lib/local-db'
+import type { AASE12Assessment } from '$lib/utils/database-types'
+import { ClientSideDatabase } from '$lib/utils/database'
+
+const db = ClientSideDatabase.getInstance()
 
 // The function to run AASE analysis
 export function runAASEAnalysis(session: AASE12Session): AASE12Feedback {
@@ -107,11 +110,11 @@ export async function addResult(
   feedback: AASE12Feedback,
 ): Promise<number> {
   try {
-    const id: number = (await db.aaseAssessments.add({
+    const id = await db.create('aaseAssessments', {
       timestamp: new Date().toISOString(),
       rawData: session,
       feedback,
-    })) as number
+    })
 
     return id
   }
@@ -121,6 +124,5 @@ export async function addResult(
 }
 
 export async function getResults(id: number): Promise<AASE12Assessment> {
-  const results = await db.aaseAssessments.where('id').equals(id).toArray()
-  return results[0]
+  return (await db.read('aaseAssessments', id))[0] as AASE12Assessment
 }

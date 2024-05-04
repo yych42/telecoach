@@ -1,5 +1,8 @@
 import type { TLFBDays, TLFBSession } from './types'
-import { type TLFBSevenDayDrinks, db } from '$lib/local-db'
+import type { TLFBSevenDayDrinks } from '$lib/utils/database-types'
+import { ClientSideDatabase } from '$lib/utils/database'
+
+const db = ClientSideDatabase.getInstance()
 
 // A helper function to get the date string 'YYYY-MM-DD' format for a given number of days back
 function getDateNDaysAgo(n: number): string {
@@ -49,12 +52,12 @@ export function calculateTotalDrinks(days: TLFBDays): number {
 
 export async function addResult(session: TLFBSession): Promise<number> {
   try {
-    const id: number = (await db.sevenDayDrinks.add({
+    const id = await db.create('sevenDayDrinks', {
       startDate: session.days[0].date,
       endDate: session.days[session.days.length - 1].date,
       drinks: calculateTotalDrinks(session.days),
       rawData: session,
-    })) as number
+    })
 
     return id
   }
@@ -64,6 +67,5 @@ export async function addResult(session: TLFBSession): Promise<number> {
 }
 
 export async function getResults(id: number): Promise<TLFBSevenDayDrinks> {
-  const results = await db.sevenDayDrinks.where('id').equals(id).toArray()
-  return results[0]
+  return (await db.read('sevenDayDrinks', id))[0] as TLFBSevenDayDrinks
 }

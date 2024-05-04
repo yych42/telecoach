@@ -44,7 +44,7 @@
     addResult(session, feedback)
       .then((id) => {
         if (id !== -1)
-          void goto(paths.modules.sayNo.riskSituationsResultPrefix + id)
+          goto(paths.modules.sayNo.riskSituationsResultPrefix + id)
       })
       .catch((error) => {
         console.error(error)

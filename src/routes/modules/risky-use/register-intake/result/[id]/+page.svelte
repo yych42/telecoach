@@ -2,9 +2,9 @@
   import { onMount } from 'svelte'
   import type { PageData } from './$types'
   import { getResults } from '$lib/assessments/tlfb/tlfb'
-  import type { TLFBSevenDayDrinks } from '$lib/local-db'
+  import type { TLFBSevenDayDrinks } from '$lib/utils/database-types'
   import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
 
   export let data: PageData
 
@@ -12,9 +12,10 @@
 
   onMount(async () => {
     try {
+      const db = ClientSideDatabase.getInstance()
       queriedResult = await getResults(data.id)
 
-      await uploadLocalDB()
+      await db.upload()
     }
     catch (error) {
       console.error(error)

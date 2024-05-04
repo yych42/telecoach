@@ -47,7 +47,7 @@
       <p class='pl-3 text-base'>{$t('home.A.risky_use.modules.1.title')}</p>
     </a>
     <a
-      href={paths.modules.riskyUse.hazardounsDrinking}
+      href={paths.modules.riskyUse.hazardousDrinking}
       role='button'
       class='flex w-full rounded-md border-2 border-red-50 bg-red-50 p-4 transition-colors hover:border-red-200'
     >

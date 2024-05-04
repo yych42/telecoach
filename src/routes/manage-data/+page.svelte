@@ -2,23 +2,18 @@
   import { fade } from 'svelte/transition'
   import { linear } from 'svelte/easing'
   import { t } from '$lib/i18n/translations'
-  import {
-    countTables,
-    getSchema,
-    getTableContent,
-    getTableNames,
-    wipeTables,
-  } from '$lib/local-db'
+  import { ClientSideDatabase } from '$lib/utils/database'
 
   let deleteLocal = false
+  const db = ClientSideDatabase.getInstance()
 
-  const nTables: Promise<number> = countTables()
+  const nTables: Promise<number> = db.countTables()
 
-  const tables: string[] = getTableNames()
+  const tables: string[] = db.getTableNames()
   let selectedTable = tables[0]
 
-  $: schema = getSchema(selectedTable)
-  $: content = getTableContent(selectedTable)
+  $: schema = db.getSchema(selectedTable)
+  $: content = db.getTableContent(selectedTable)
 
   function pop(
     node: HTMLElement,
@@ -126,7 +121,7 @@
             on:click={() => {
               selectedTable
                 = tables[(tables.indexOf(selectedTable) + 1) % tables.length]
-              content = getTableContent(selectedTable)
+              content = db.getTableContent(selectedTable)
             }}>Cycle</button
           >
         </div>
@@ -232,7 +227,7 @@
               type='button'
               class='btn btn-warning ml-auto'
               on:click={() => {
-                void wipeTables()
+                db.wipeTables()
                 deleteLocal = false
               }}
             >

@@ -1,15 +1,14 @@
 import { sql } from 'kysely'
-import { db } from '$lib/remote-db'
+import { ServerSideDatabase } from '$lib/utils/database'
 
 async function prepareDB() {
+  const db = ServerSideDatabase.getInstance()
   try {
-    await db.selectFrom('users').selectAll().execute()
+    await db.read('users')
   }
   catch (e) {
     if ((e as Error).message === 'relation "users" does not exist') {
-      // console.log('Table does not exist, creating now...');
-
-      await db.schema
+      await db.db.schema
         .createTable('users')
         .ifNotExists()
         .addColumn('uuid', 'varchar', cb => cb.primaryKey())

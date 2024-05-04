@@ -4,14 +4,15 @@
   import type { PositiveThoughtsSession } from '$lib/assessments/positive-thoughts/types'
   import LikertScale from '$lib/components/LikertScale.svelte'
   import { t } from '$lib/i18n/translations'
-  import { db } from '$lib/local-db'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
+
+  const db = ClientSideDatabase.getInstance()
 
   const checklist: boolean[] = Array(14).fill(false) as boolean[]
   let assessmentRating = 0
 
   onMount(async () => {
-    const loaded = await db.positiveThoughtsAssessments.orderBy('id').last()
+    const loaded = await db.db.positiveThoughtsAssessments.orderBy('id').last()
     if (loaded) {
       // Update the checklist with the loaded data
       loaded.rawData.items.forEach((item, i) => {
@@ -32,10 +33,8 @@
 
     addResult(session)
       .then(() => {
-        uploadLocalDB().catch((error) => {
-          console.error(error)
-        })
-        void goto('/')
+        db.upload()
+        goto('/')
       })
       .catch((error) => {
         console.error(error)
@@ -44,10 +43,10 @@
 
   async function addResult(session: PositiveThoughtsSession): Promise<number> {
     try {
-      const id: number = (await db.positiveThoughtsAssessments.add({
+      const id: number = await db.create('positiveThoughtsAssessments', {
         timestamp: new Date().toISOString(),
         rawData: session,
-      })) as number
+      })
 
       return id
     }

@@ -16,7 +16,7 @@
     if (currentDayIndex === 6) {
       addResult(tlfbSession)
         .then((id) => {
-          void goto(paths.modules.riskyUse.registerIntakeResultPrefix + id)
+          goto(paths.modules.riskyUse.registerIntakeResultPrefix + id)
         })
         .catch((error) => {
           console.error(error)
@@ -29,7 +29,7 @@
   // Function to decrement the day index
   function previousDay() {
     if (currentDayIndex === 0)
-      void goto(paths.modules.riskyUse.registerIntake)
+      goto(paths.modules.riskyUse.registerIntake)
 
     currentDayIndex
       = currentDayIndex > 0 ? currentDayIndex - 1 : currentDayIndex

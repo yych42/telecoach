@@ -4,8 +4,9 @@
   import AudioPlayer from '$lib/components/AudioPlayer.svelte'
   import LikertScale from '$lib/components/LikertScale.svelte'
   import { t } from '$lib/i18n/translations'
-  import { db } from '$lib/local-db'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
+
+  const db = ClientSideDatabase.getInstance()
 
   let finishedPlaying = false
   let assessmentRating = 0
@@ -19,11 +20,8 @@
 
     addResult(session)
       .then(() => {
-        uploadLocalDB().catch((error) => {
-          console.error(error)
-        })
-
-        void goto('/')
+        db.upload()
+        goto('/')
       })
       .catch((error) => {
         console.error(error)
@@ -32,10 +30,10 @@
 
   async function addResult(session: CopeSession): Promise<number> {
     try {
-      const id: number = (await db.copingAssessments.add({
+      const id = await db.create('copingAssessments', {
         timestamp: new Date().toISOString(),
         rawData: session,
-      })) as number
+      })
 
       return id
     }

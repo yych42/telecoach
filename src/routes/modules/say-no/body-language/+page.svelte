@@ -7,8 +7,9 @@
   } from '$lib/assessments/body-language/types'
   import LikertScale from '$lib/components/LikertScale.svelte'
   import { goto } from '$app/navigation'
-  import { db } from '$lib/local-db'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
+
+  const db = ClientSideDatabase.getInstance()
 
   const items: BodyLanguageItem[] = [
     {
@@ -35,10 +36,8 @@
 
     addResult(session)
       .then(() => {
-        uploadLocalDB().catch((error) => {
-          console.error(error)
-        })
-        void goto('/')
+        db.upload()
+        goto('/')
       })
       .catch((error) => {
         console.error(error)
@@ -47,10 +46,10 @@
 
   async function addResult(session: BodyLanguageSession): Promise<number> {
     try {
-      const id: number = (await db.bodyLanguageAssessments.add({
+      const id = await db.create('bodyLanguageAssessments', {
         timestamp: new Date().toISOString(),
         rawData: session,
-      })) as number
+      })
 
       return id
     }

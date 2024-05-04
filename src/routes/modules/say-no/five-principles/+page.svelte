@@ -1,6 +1,5 @@
 <script lang='ts'>
   import { t } from '$lib/i18n/translations'
-  import { db } from '$lib/local-db'
   import type {
     FiveStrategiesSelfHelpSolution,
     FiveStrategiesSession,
@@ -10,7 +9,9 @@
   import TipRating from '$lib/components/TipRating.svelte'
   import LikertScale from '$lib/components/LikertScale.svelte'
   import { goto } from '$app/navigation'
-  import { uploadLocalDB } from '$lib/sync'
+  import { ClientSideDatabase } from '$lib/utils/database'
+
+  const db = ClientSideDatabase.getInstance()
 
   function scrollTo(element: HTMLDivElement) {
     element.scrollIntoView({ behavior: 'smooth' })
@@ -72,10 +73,8 @@
 
     addResult(session)
       .then(() => {
-        uploadLocalDB().catch((error) => {
-          console.error(error)
-        })
-        void goto('/')
+        db.upload()
+        goto('/')
       })
       .catch((error) => {
         console.error(error)
@@ -84,10 +83,10 @@
 
   async function addResult(session: FiveStrategiesSession): Promise<number> {
     try {
-      const id: number = (await db.fiveStrategiesAssessments.add({
+      const id = await db.create('fiveStrategiesAssessments', {
         timestamp: new Date().toISOString(),
         rawData: session,
-      })) as number
+      })
 
       return id
     }

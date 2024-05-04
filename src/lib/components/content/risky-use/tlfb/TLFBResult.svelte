@@ -1,5 +1,5 @@
 <script lang='ts'>
-  import type { TLFBSevenDayDrinks } from '$lib/local-db'
+  import type { TLFBSevenDayDrinks } from '$lib/utils/database-types'
   import { t } from '$lib/i18n/translations'
   import { paths } from '$lib/paths'
 
@@ -37,7 +37,7 @@
   </p>
 
   <a
-    href={paths.modules.riskyUse.hazardounsDrinking}
+    href={paths.modules.riskyUse.hazardousDrinking}
     class='btn btn-primary mt-4 w-full'
   >{$t('register_intake.result.learn_more')}<svg
     xmlns='http://www.w3.org/2000/svg'
