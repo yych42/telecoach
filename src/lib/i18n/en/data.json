@@ -1,0 +1,23 @@
+{
+  "homescreen_prompt": "Manage My Data",
+  "manage": {
+    "title": "Manage My Data",
+    "description": "You can delete your data from the cloud or just from your browser. Choose the option that best suits your needs.",
+    "options": {
+      "cloud": {
+        "title": "Cloud",
+        "description": "Deleting your data from the cloud ensures that your information is removed from our servers. This means opting out of any future research that rely on this data.",
+        "button": "Delete from cloud"
+      },
+      "local": {
+        "title": "Local",
+        "description": "Deleting your data locally removes it from your device. This can help free up storage space and ensure that your information is not accessible to others who may use the device.",
+        "button": "Delete locally"
+      }
+    }
+  },
+  "statistics": {
+    "title": "Local DB Inspector",
+    "description": "Use this handy tool to check the content of the data saved locally within your browser."
+  }
+}

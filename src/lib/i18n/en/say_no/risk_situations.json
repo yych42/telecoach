@@ -1,174 +1,174 @@
 {
-	"title": "Understand your volunerable situations",
-	"assessment": {
-		"AASE_risk_survey": {
-			"header": "How confident are you that you will not drink in the following situation?",
-			"description": "This 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
-			"1": {
-				"title": "When I feel depressed.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"2": {
-				"title": "When I see others drinking at a bar or a party.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"3": {
-				"title": "When I am worried.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"4": {
-				"title": "When I have the urge to try just one drink to see what happens.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"5": {
-				"title": "When I am excited or celebrating with others.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"6": {
-				"title": "When I am feeling a physical need or craving for alcohol.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"7": {
-				"title": "When I feel physically tired.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"8": {
-				"title": "When I concerned about someone else.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"9": {
-				"title": "When I experience some physical pain or injury.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"10": {
-				"title": "When I feel like blowing up because of frustration.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"11": {
-				"title": "When I want to test my will power over drinking.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			},
-			"12": {
-				"title": "When people I used to drink with encourage me to drink.",
-				"labels": [
-					"Not at all confident",
-					"NA",
-					"Moderately confident",
-					"NA",
-					"Extremely confident"
-				]
-			}
-		},
-		"result": {
-			"title": "Result",
-			"scenario": {
-				"AASE_tied": {
-					"confident": "You are very sure or Extremely confident that you do not drink in all situations.",
-					"unsure": "You are about equally unsure about not drinking in all situations."
-				},
-				"AASE_top_safe": {
-					"title": "You are most sure about not drinking alcohol when…",
-					"alts": {
-						"negative_affect": "You experience difficult emotions",
-						"social_positive": "You are happy or with others",
-						"physical_and_other_concerns": "You have physical discomfort or other issues",
-						"craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
-					}
-				},
-				"AASE_top_risk": {
-					"title": "You are least sure about not drinking alcohol when…",
-					"alts": {
-						"negative_affect": "You experience difficult emotions",
-						"social_positive": "You are happy or with others",
-						"physical_and_other_concerns": "You have physical discomfort or other issues",
-						"craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
-					}
-				}
-			},
-			"linksTitle": {
-				"singular": "Try the following exercise that can help you manage the situation where you feel unsure about abstaining from alcohol.",
-				"plural": "Try the following exercises that can help you manage the situations where you feel least sure about abstaining from alcohol."
-			},
-			"links": {
-				"negative_affect": {
-					"title": "Positive thoughts"
-				},
-				"social_positive": {
-					"title": "Say no to alcohol"
-				},
-				"physical_and_other_concerns": {
-					"title": "Relaxation exercise"
-				},
-				"craving_and_urges": {
-					"title": "Coping with the urge to drink"
-				}
-			}
-		}
-	}
+  "title": "Understand your volunerable situations",
+  "assessment": {
+    "AASE_risk_survey": {
+      "header": "How confident are you that you will not drink in the following situation?",
+      "description": "This 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
+      "1": {
+        "title": "When I feel depressed.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "2": {
+        "title": "When I see others drinking at a bar or a party.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "3": {
+        "title": "When I am worried.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "4": {
+        "title": "When I have the urge to try just one drink to see what happens.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "5": {
+        "title": "When I am excited or celebrating with others.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "6": {
+        "title": "When I am feeling a physical need or craving for alcohol.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "7": {
+        "title": "When I feel physically tired.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "8": {
+        "title": "When I concerned about someone else.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "9": {
+        "title": "When I experience some physical pain or injury.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "10": {
+        "title": "When I feel like blowing up because of frustration.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "11": {
+        "title": "When I want to test my will power over drinking.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      },
+      "12": {
+        "title": "When people I used to drink with encourage me to drink.",
+        "labels": [
+          "Not at all confident",
+          "NA",
+          "Moderately confident",
+          "NA",
+          "Extremely confident"
+        ]
+      }
+    },
+    "result": {
+      "title": "Result",
+      "scenario": {
+        "AASE_tied": {
+          "confident": "You are very sure or Extremely confident that you do not drink in all situations.",
+          "unsure": "You are about equally unsure about not drinking in all situations."
+        },
+        "AASE_top_safe": {
+          "title": "You are most sure about not drinking alcohol when…",
+          "alts": {
+            "negative_affect": "You experience difficult emotions",
+            "social_positive": "You are happy or with others",
+            "physical_and_other_concerns": "You have physical discomfort or other issues",
+            "craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
+          }
+        },
+        "AASE_top_risk": {
+          "title": "You are least sure about not drinking alcohol when…",
+          "alts": {
+            "negative_affect": "You experience difficult emotions",
+            "social_positive": "You are happy or with others",
+            "physical_and_other_concerns": "You have physical discomfort or other issues",
+            "craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
+          }
+        }
+      },
+      "linksTitle": {
+        "singular": "Try the following exercise that can help you manage the situation where you feel unsure about abstaining from alcohol.",
+        "plural": "Try the following exercises that can help you manage the situations where you feel least sure about abstaining from alcohol."
+      },
+      "links": {
+        "negative_affect": {
+          "title": "Positive thoughts"
+        },
+        "social_positive": {
+          "title": "Say no to alcohol"
+        },
+        "physical_and_other_concerns": {
+          "title": "Relaxation exercise"
+        },
+        "craving_and_urges": {
+          "title": "Coping with the urge to drink"
+        }
+      }
+    }
+  }
 }

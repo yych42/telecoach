@@ -1,29 +1,29 @@
 {
-	"title": "Positiva tankar",
-	"content": {
-		"1": "Tänker du ofta negativa tankar om dig själv? Då kanske du känner dig spänd och ser negativa saker omkring dig. Du kan samla på tankar om det som faktiskt har varit bra under dagen. Det räcker med ganska enkla vardagliga saker.",
-		"2": "Till och med ett enkelt exempel som ”idag åt jag en god macka” kan fungera om det gör dig litet mer glad eller avslappnad.",
-		"3": "Här kommer en lista över fler positiva tankar. Välj det som passar dig bäst. Du kan ändra ditt svar när du vill."
-	},
-	"checklist": [
-		"Jag såg ett vackert träd idag.",
-		"Jag utvecklas hela tiden.",
-		"Jag hörde en fågel kvittra idag!",
-		"På radion spelade de en låt som jag tycker mycket om.",
-		"Min vän ringde idag och ville prata med mig.",
-		"Jag såg ett mycket intressant TV-program idag.",
-		"Jag tycker om mitt hem.",
-		"Det är varmt och skönt inomhus fast det är kallt ute.",
-		"Jag har en bra jacka för att värma mig om jag går ut.",
-		"Jag kan låna bra böcker på biblioteket.",
-		"I tidningen kan jag läsa om folk som har det sämre än vad jag har det.",
-		"Vad underbart att jag kan se!",
-		"Vad underbart att jag kan känna dofter!",
-		"Vad underbart att jag kan höra!",
-		"Vad underbart att jag kan känna olika smaker!"
-	],
-	"assessment": {
-		"question": "Jag har en eller flera positiva tankar jag kan använda.",
-		"labels": ["Osäker", "NA", "NA", "NA", "Säker"]
-	}
+  "title": "Positiva tankar",
+  "content": {
+    "1": "Tänker du ofta negativa tankar om dig själv? Då kanske du känner dig spänd och ser negativa saker omkring dig. Du kan samla på tankar om det som faktiskt har varit bra under dagen. Det räcker med ganska enkla vardagliga saker.",
+    "2": "Till och med ett enkelt exempel som ”idag åt jag en god macka” kan fungera om det gör dig litet mer glad eller avslappnad.",
+    "3": "Här kommer en lista över fler positiva tankar. Välj det som passar dig bäst. Du kan ändra ditt svar när du vill."
+  },
+  "checklist": [
+    "Jag såg ett vackert träd idag.",
+    "Jag utvecklas hela tiden.",
+    "Jag hörde en fågel kvittra idag!",
+    "På radion spelade de en låt som jag tycker mycket om.",
+    "Min vän ringde idag och ville prata med mig.",
+    "Jag såg ett mycket intressant TV-program idag.",
+    "Jag tycker om mitt hem.",
+    "Det är varmt och skönt inomhus fast det är kallt ute.",
+    "Jag har en bra jacka för att värma mig om jag går ut.",
+    "Jag kan låna bra böcker på biblioteket.",
+    "I tidningen kan jag läsa om folk som har det sämre än vad jag har det.",
+    "Vad underbart att jag kan se!",
+    "Vad underbart att jag kan känna dofter!",
+    "Vad underbart att jag kan höra!",
+    "Vad underbart att jag kan känna olika smaker!"
+  ],
+  "assessment": {
+    "question": "Jag har en eller flera positiva tankar jag kan använda.",
+    "labels": ["Osäker", "NA", "NA", "NA", "Säker"]
+  }
 }

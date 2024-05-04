@@ -1,9 +1,9 @@
 {
-	"button": {
-		"next": "Nästa",
-		"back": "Tillbaka",
-		"restart": "Börja om",
-		"save_and_go_home": "Spara och gå hem",
-		"go_home": "Gå hem"
-	}
+  "button": {
+    "next": "Nästa",
+    "back": "Tillbaka",
+    "restart": "Börja om",
+    "save_and_go_home": "Spara och gå hem",
+    "go_home": "Gå hem"
+  }
 }

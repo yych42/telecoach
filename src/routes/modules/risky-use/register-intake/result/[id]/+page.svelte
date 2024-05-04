@@ -1,24 +1,28 @@
-<script>
-	import { getResults } from '$lib/assessments/tlfb/tlfb';
-	import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte';
-	import { onMount } from 'svelte';
+<script lang='ts'>
+  import { onMount } from 'svelte'
+  import type { PageData } from './$types'
+  import { getResults } from '$lib/assessments/tlfb/tlfb'
+  import type { TLFBSevenDayDrinks } from '$lib/utils/database-types'
+  import TLFBResult from '$lib/components/content/risky-use/tlfb/TLFBResult.svelte'
+  import { ClientSideDatabase } from '$lib/utils/database'
 
-	/** @type {import('./$types').PageData} */
-	export let data;
+  export let data: PageData
 
-	let queriedResult = null;
+  let queriedResult: TLFBSevenDayDrinks | null = null
 
-	onMount(async () => {
-		const results = await getResults(data.id);
-		console.log(results);
+  onMount(async () => {
+    try {
+      const db = ClientSideDatabase.getInstance()
+      queriedResult = await getResults(data.id)
 
-		// Check if the returned results is an array of exactly 1 item, and retrieve that item
-		if (Array.isArray(results) && results.length === 1) {
-			queriedResult = results[0];
-		}
-	});
+      await db.upload()
+    }
+    catch (error) {
+      console.error(error)
+    }
+  })
 </script>
 
 {#if queriedResult != null}
-	<TLFBResult record={queriedResult} />
+  <TLFBResult record={queriedResult} />
 {/if}

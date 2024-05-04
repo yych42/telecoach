@@ -1,11 +1,10 @@
-import { error } from '@sveltejs/kit';
+import { error } from '@sveltejs/kit'
+import type { PageLoad } from './$types'
 
-/** @type {import('./$types').PageLoad} */
-export function load({ params }) {
-	const { id } = params;
-	if (id) {
-		return { id: parseInt(id) };
-	}
+export const load: PageLoad = ({ params }) => {
+  const { id } = params
+  if (id)
+    return { id: Number.parseInt(id) }
 
-	throw error(404, 'Not found');
+  error(404, 'Not found')
 }

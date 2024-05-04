@@ -1,0 +1,34 @@
+import { sql } from 'kysely'
+import { ServerSideDatabase } from '$lib/utils/database'
+
+async function prepareDB() {
+  const db = ServerSideDatabase.getInstance()
+  try {
+    await db.read('users')
+  }
+  catch (e) {
+    if ((e as Error).message === 'relation "users" does not exist') {
+      await db.db.schema
+        .createTable('users')
+        .ifNotExists()
+        .addColumn('uuid', 'varchar', cb => cb.primaryKey())
+        .addColumn('createdAt', sql`timestamp with time zone`, cb =>
+          cb.defaultTo(sql`current_timestamp`))
+        .addColumn('modifiedAt', sql`timestamp with time zone`, cb =>
+          cb.defaultTo(sql`current_timestamp`))
+        .addColumn('sevenDayDrinks', 'jsonb')
+        .addColumn('aaseAssessments', 'jsonb')
+        .addColumn('fiveStrategiesAssessments', 'jsonb')
+        .addColumn('bodyLanguageAssessments', 'jsonb')
+        .addColumn('positiveThoughtsAssessments', 'jsonb')
+        .addColumn('copingAssessments', 'jsonb')
+        .addColumn('moduleVisits', 'jsonb')
+        .execute()
+    }
+    else {
+      throw (e as Error)
+    }
+  }
+}
+
+await prepareDB()

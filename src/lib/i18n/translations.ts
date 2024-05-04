@@ -1,137 +1,164 @@
-import i18n from 'sveltekit-i18n';
-import lang from './lang.json';
-import type { Config } from 'sveltekit-i18n';
+import i18n from 'sveltekit-i18n'
+import type { Config } from 'sveltekit-i18n'
+import lang from './lang.json'
 
-export const defaultLocale = 'en';
+export const defaultLocale = 'en'
 
 const config: Config = {
-	translations: {
-		en: { lang },
-		sv: { lang }
-	},
-	loaders: [
-		{
-			locale: 'en',
-			key: 'common',
-			loader: async () => (await import('./en/common.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'common',
-			loader: async () => (await import('./sv/common.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'home',
-			loader: async () => (await import('./en/home.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'home',
-			loader: async () => (await import('./sv/home.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'register_intake',
-			loader: async () => (await import('./en/risky_use/register_intake.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'register_intake',
-			loader: async () => (await import('./sv/risky_use/register_intake.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'learn',
-			loader: async () => (await import('./en/risky_use/learn.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'learn',
-			loader: async () => (await import('./sv/risky_use/learn.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'research',
-			loader: async () => (await import('./en/research.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'research',
-			loader: async () => (await import('./sv/research.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'risk_situations',
-			loader: async () => (await import('./en/say_no/risk_situations.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'risk_situations',
-			loader: async () => (await import('./sv/say_no/risk_situations.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'five_strategies',
-			loader: async () => (await import('./en/say_no/five_strategies.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'five_strategies',
-			loader: async () => (await import('./sv/say_no/five_strategies.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'body_language',
-			loader: async () => (await import('./en/say_no/body_language.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'body_language',
-			loader: async () => (await import('./sv/say_no/body_language.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'relaxation',
-			loader: async () => (await import('./en/feel_better/relaxation.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'relaxation',
-			loader: async () => (await import('./sv/feel_better/relaxation.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'positive_thoughts',
-			loader: async () => (await import('./en/feel_better/positive_thoughts.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'positive_thoughts',
-			loader: async () => (await import('./sv/feel_better/positive_thoughts.json')).default
-		},
-		{
-			locale: 'en',
-			key: 'cope',
-			loader: async () => (await import('./en/feel_better/cope.json')).default
-		},
-		{
-			locale: 'sv',
-			key: 'cope',
-			loader: async () => (await import('./sv/feel_better/cope.json')).default
-		}
-	],
-	preprocess: 'preserveArrays'
-};
+  translations: {
+    en: { lang },
+    sv: { lang },
+  },
+  loaders: [
+    {
+      locale: 'en',
+      key: 'common',
+      loader: async () => (await import('./en/common.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'common',
+      loader: async () => (await import('./sv/common.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'data',
+      routes: ['/', 'manage-data'],
+      loader: async () => (await import('./en/data.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'data',
+      routes: ['/', 'manage-data'],
+      loader: async () => (await import('./sv/data.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'home',
+      loader: async () => (await import('./en/home.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'home',
+      loader: async () => (await import('./sv/home.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'register_intake',
+      loader: async () =>
+        (await import('./en/risky_use/register_intake.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'register_intake',
+      loader: async () =>
+        (await import('./sv/risky_use/register_intake.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'learn',
+      loader: async () => (await import('./en/risky_use/learn.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'learn',
+      loader: async () => (await import('./sv/risky_use/learn.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'research',
+      routes: ['/', 'research'],
+      loader: async () => (await import('./en/research.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'research',
+      routes: ['/', 'research'],
+      loader: async () => (await import('./sv/research.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'risk_situations',
+      loader: async () =>
+        (await import('./en/say_no/risk_situations.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'risk_situations',
+      loader: async () =>
+        (await import('./sv/say_no/risk_situations.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'five_strategies',
+      loader: async () =>
+        (await import('./en/say_no/five_strategies.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'five_strategies',
+      loader: async () =>
+        (await import('./sv/say_no/five_strategies.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'body_language',
+      loader: async () =>
+        (await import('./en/say_no/body_language.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'body_language',
+      loader: async () =>
+        (await import('./sv/say_no/body_language.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'relaxation',
+      loader: async () =>
+        (await import('./en/feel_better/relaxation.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'relaxation',
+      loader: async () =>
+        (await import('./sv/feel_better/relaxation.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'positive_thoughts',
+      loader: async () =>
+        (await import('./en/feel_better/positive_thoughts.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'positive_thoughts',
+      loader: async () =>
+        (await import('./sv/feel_better/positive_thoughts.json')).default,
+    },
+    {
+      locale: 'en',
+      key: 'cope',
+      loader: async () => (await import('./en/feel_better/cope.json')).default,
+    },
+    {
+      locale: 'sv',
+      key: 'cope',
+      loader: async () => (await import('./sv/feel_better/cope.json')).default,
+    },
+  ],
+  preprocess: 'preserveArrays',
+}
 
 export const {
-	t,
-	loading,
-	locales,
-	locale,
-	translations,
-	loadTranslations,
-	addTranslations,
-	setLocale,
-	setRoute
-} = new i18n(config);
+  t,
+  loading,
+  locales,
+  locale,
+  translations,
+  loadTranslations,
+  addTranslations,
+  setLocale,
+  setRoute,
+// eslint-disable-next-line new-cap
+} = new i18n(config)
