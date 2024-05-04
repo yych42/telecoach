@@ -96,64 +96,59 @@
   }
 </script>
 
-<div class='px-6'>
-  <h1 class='text-lg font-semibold'>
-    {$t('five_strategies.title')}
-  </h1>
+<h1 class='text-lg font-semibold'>
+  {$t('five_strategies.title')}
+</h1>
 
-  <p class='pt-2'>
-    {$t('five_strategies.description')}
-    {$t('five_strategies.instruction')}
-  </p>
-</div>
+<p>
+  {$t('five_strategies.description')}
+  {$t('five_strategies.instruction')}
+</p>
 
-<div class='py-2'>
+<div>
   {#each refusalStrategiesItems as item (item.id)}
     <TipRating
-      bind:selectedValue={item.rating}
-      content={$t(`five_strategies.strategy.${item.id}.content`)}
       caption={$t(`five_strategies.strategy.${item.id}.caption`)}
+      content={$t(`five_strategies.strategy.${item.id}.content`)}
+      bind:selectedValue={item.rating}
     />
   {/each}
 </div>
 
-<p class='px-6'>{$t('five_strategies.strategy.practice_tip')}</p>
+<p>{$t('five_strategies.strategy.practice_tip')}</p>
 
-<div class='py-2'>
-  <LikertScale
-    bind:selectedValue={refusalStrategiesEvaluationItems[0].rating}
-    question={$t('five_strategies.strategies_evaluation.knowledge_question')}
-    topLabels={$t('five_strategies.strategies_evaluation.knowledge_labels')}
-  />
-  <LikertScale
-    bind:selectedValue={refusalStrategiesEvaluationItems[1].rating}
-    question={$t('five_strategies.strategies_evaluation.confidence_question')}
-    topLabels={$t('five_strategies.strategies_evaluation.confidence_labels')}
-  />
-  {#if refusalStrategiesEvaluationItems[1].rating <= 3 && refusalStrategiesEvaluationItems[1].rating > 0}
-    <div use:scrollTo class='mb-2'>
-      <label
-        for='selfhelp'
-        class='block text-sm font-medium leading-6 text-gray-900'
-      >{$t(
+<LikertScale
+  question={$t('five_strategies.strategies_evaluation.knowledge_question')}
+  topLabels={$t('five_strategies.strategies_evaluation.knowledge_labels')}
+  bind:selectedValue={refusalStrategiesEvaluationItems[0].rating}
+/>
+<LikertScale
+  question={$t('five_strategies.strategies_evaluation.confidence_question')}
+  topLabels={$t('five_strategies.strategies_evaluation.confidence_labels')}
+  bind:selectedValue={refusalStrategiesEvaluationItems[1].rating}
+/>
+{#if refusalStrategiesEvaluationItems[1].rating <= 3 && refusalStrategiesEvaluationItems[1].rating > 0}
+  <div use:scrollTo>
+    <label
+      class='block text-sm font-medium leading-6 text-gray-900'
+      for='selfhelp'
+    >
+      {$t(
         'five_strategies.strategies_evaluation.confidence_selfhelp',
-      )}</label
-      >
-      <div class='mt-2'>
-        <textarea
-          rows='4'
-          name='selfhelp'
-          id='selfhelp'
-          value={selfHelpSolution.content}
-          class='block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6'
-        ></textarea>
-      </div>
+      )}
+    </label>
+    <div class='mt-2'>
+      <textarea
+        id='selfhelp'
+        name='selfhelp'
+        class='block w-full rounded-md border-0 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6'
+        rows='4'
+        value={selfHelpSolution.content}
+      />
     </div>
-  {/if}
-</div>
+  </div>
+{/if}
 
-<div class='p-6'>
-  <button on:click={saveResponses} class='btn btn-primary w-full'
-  >{$t('common.button.save_and_go_home')}</button
-  >
-</div>
+<button class='btn btn-primary w-full' on:click={saveResponses}>
+  {$t('common.button.save_and_go_home')}
+</button>

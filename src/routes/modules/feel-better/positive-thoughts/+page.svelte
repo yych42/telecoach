@@ -56,21 +56,19 @@
   }
 </script>
 
-<div class='px-6'>
-  <h1 class='text-lg font-medium'>{$t('positive_thoughts.title')}</h1>
-  <p class='pt-2'>{$t('positive_thoughts.content.1')}</p>
-  <p class='pt-2'>{$t('positive_thoughts.content.2')}</p>
-  <p class='pt-2'>{$t('positive_thoughts.content.3')}</p>
-</div>
+<h1 class='text-lg font-medium'>{$t('positive_thoughts.title')}</h1>
+<p>{$t('positive_thoughts.content.1')}</p>
+<p>{$t('positive_thoughts.content.2')}</p>
+<p>{$t('positive_thoughts.content.3')}</p>
 
-<div class='card my-4 border bg-slate-50 p-6 shadow-lg'>
+<div class='card border bg-slate-50 p-6 shadow-lg'>
   {#each $t('positive_thoughts.checklist') as item, i}
     <div class='flex items-start pt-4 first:pt-0'>
       <input
         id='checkbox-{i}'
+        class='checkbox-info checkbox checkbox-sm mr-2'
         type='checkbox'
         bind:checked={checklist[i]}
-        class='checkbox-info checkbox checkbox-sm mr-2'
       />
       <label class='leading-5' for='checkbox-{i}'>{item}</label>
     </div>
@@ -78,13 +76,11 @@
 </div>
 
 <LikertScale
-  bind:selectedValue={assessmentRating}
   question={$t('positive_thoughts.assessment.question')}
   topLabels={$t('positive_thoughts.assessment.labels')}
+  bind:selectedValue={assessmentRating}
 />
 
-<div class='p-6'>
-  <button on:click={saveResponses} class='btn btn-primary w-full'
-  >{$t('common.button.save_and_go_home')}</button
-  >
-</div>
+<button class='btn btn-primary w-full' on:click={saveResponses}>
+  {$t('common.button.save_and_go_home')}
+</button>

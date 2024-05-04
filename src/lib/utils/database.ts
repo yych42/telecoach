@@ -38,7 +38,7 @@ export class ClientSideDatabase extends AbstractDatabase {
   }
 
   async read(table: string, id?: number): Promise<DBItem[]> {
-    if (id && typeof id == 'string') {
+    if (id && typeof id == 'number') {
       try {
         const dataArray = await this.db.table(table).where('id').equals(id).toArray()
         if (!dataArray.length) {
@@ -48,7 +48,7 @@ export class ClientSideDatabase extends AbstractDatabase {
           })
         }
 
-        return dataArray[0] as DBItem[]
+        return dataArray as DBItem[]
       }
       catch (e) {
         if (e instanceof DatabaseError)
@@ -64,7 +64,7 @@ export class ClientSideDatabase extends AbstractDatabase {
   }
 
   async delete(table: string, id: number): Promise<void> {
-    return await this.db.table(table).delete(id)
+    return this.db.table(table).delete(id)
   }
 
   // Implementation specific to the client-side database (e.g., IndexedDB)
@@ -102,7 +102,8 @@ export class ClientSideDatabase extends AbstractDatabase {
   async upload() {
     try {
       const privacySettings = await this.getPrivacySettings()
-      if (privacySettings.surveyData) {
+
+      if (privacySettings && privacySettings.surveyData) {
         const body = await this.exportDB()
         const parsed = (await JSON.parse(body)) as ResearchData
 
@@ -138,8 +139,8 @@ export class ClientSideDatabase extends AbstractDatabase {
   }
 
   async getPrivacySettings(): Promise<PrivacySettings> {
-    const results = await this.db.privacySettings.where('id').equals(1).toArray()
-    return results[0]
+    const results = this.db.privacySettings.where('id').equals(1).toArray()
+    return (await results)[0]
   }
 
   async countTables(): Promise<number> {
@@ -207,7 +208,7 @@ export class ServerSideDatabase extends AbstractDatabase {
   }
 
   async create(table: string, object: object): Promise<InsertResult> {
-    return await this.db.insertInto('users').values(object).executeTakeFirst()
+    return this.db.insertInto('users').values(object).executeTakeFirst()
   }
 
   async read(table: string, id?: string): Promise<DBItem[]> {
@@ -236,7 +237,7 @@ export class ServerSideDatabase extends AbstractDatabase {
   }
 
   async update(table: string, id: string, object: object): Promise<UpdateResult> {
-    return await this.db
+    return this.db
       .updateTable('users')
       .set(object)
       .where('id', '=', id)
@@ -244,7 +245,7 @@ export class ServerSideDatabase extends AbstractDatabase {
   }
 
   async delete(table: string, id: string): Promise<DeleteResult> {
-    return await this.db
+    return this.db
       .deleteFrom('users')
       .where('uuid', '=', id)
       .executeTakeFirst()

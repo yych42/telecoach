@@ -43,34 +43,28 @@
   }
 </script>
 
-<div class='px-6'>
-  <h1 class='text-lg font-medium'>{$t('cope.title')}</h1>
-  <p class='pt-2'>{$t('cope.content.1')}</p>
-  <h2 class='pt-4 font-medium'>{$t('cope.content.2.title')}</h2>
-  <p class='pt-2'>{$t('cope.content.2.sentences')}</p>
-  <h2 class='pt-4 font-medium'>{$t('cope.content.3.title')}</h2>
-  <p class='pt-2'>{$t('cope.content.3.sentences')}</p>
-  <h2 class='pt-4 font-medium'>{$t('cope.content.4.title')}</h2>
-  <p class='pt-2'>{$t('cope.content.4.sentences')}</p>
-</div>
+<h1 class='text-lg font-medium'>{$t('cope.title')}</h1>
+<p>{$t('cope.content.1')}</p>
+<h2 class='pt-2 font-medium'>{$t('cope.content.2.title')}</h2>
+<p>{$t('cope.content.2.sentences')}</p>
+<h2 class='pt-2 font-medium'>{$t('cope.content.3.title')}</h2>
+<p>{$t('cope.content.3.sentences')}</p>
+<h2 class='pt-2 font-medium'>{$t('cope.content.4.title')}</h2>
+<p>{$t('cope.content.4.sentences')}</p>
 
-<div class='my-4'>
-  <AudioPlayer
-    title={$t('cope.audio.title')}
-    description={$t('cope.audio.description')}
-    audioSrc={$t('cope.audio.path')}
-    bind:finished={finishedPlaying}
-  />
-</div>
-
-<LikertScale
-  bind:selectedValue={assessmentRating}
-  question={$t('cope.assessment.question')}
-  topLabels={$t('cope.assessment.labels')}
+<AudioPlayer
+  audioSrc={$t('cope.audio.path')}
+  description={$t('cope.audio.description')}
+  title={$t('cope.audio.title')}
+  bind:finished={finishedPlaying}
 />
 
-<div class='p-6'>
-  <button on:click={saveResponses} class='btn btn-primary w-full'
-  >{$t('common.button.save_and_go_home')}</button
-  >
-</div>
+<LikertScale
+  question={$t('cope.assessment.question')}
+  topLabels={$t('cope.assessment.labels')}
+  bind:selectedValue={assessmentRating}
+/>
+
+<button class='btn btn-primary w-full' on:click={saveResponses}>
+  {$t('common.button.save_and_go_home')}
+</button>

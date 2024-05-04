@@ -1,5 +1,5 @@
 <script lang='ts'>
-  import { fly } from 'svelte/transition'
+  import autoAnimate from '@formkit/auto-animate'
   import { t } from '$lib/i18n/translations'
   import LikertScale from '$lib/components/LikertScale.svelte'
   import {
@@ -52,30 +52,26 @@
   }
 </script>
 
-<div class='px-6 pb-6'>
-  <p class='text-lg font-semibold'>{$t('risk_situations.title')}</p>
-  <p class='pb-8 pt-2'>
-    {$t('risk_situations.assessment.AASE_risk_survey.description')}
-  </p>
+<p class='text-lg font-semibold'>{$t('risk_situations.title')}</p>
+<p class='pb-8'>
+  {$t('risk_situations.assessment.AASE_risk_survey.description')}
+</p>
 
-  <p class='pb-4'>{$t('risk_situations.assessment.AASE_risk_survey.header')}</p>
-  <div class='flex flex-col space-y-4'>
-    {#each aase_items as item (item.id)}
-      {#if canDisplayItem(item.id)}
-        <div use:scrollTo>
-          <div in:fly={{ y: 10, duration: 200 }}>
-            <LikertScale
-              question={$t(
-                `risk_situations.assessment.AASE_risk_survey.${item.id}.title`,
-              )}
-              topLabels={$t(
-                `risk_situations.assessment.AASE_risk_survey.${item.id}.labels`,
-              )}
-              bind:selectedValue={item.value}
-            />
-          </div>
-        </div>
-      {/if}
-    {/each}
-  </div>
+<p>{$t('risk_situations.assessment.AASE_risk_survey.header')}</p>
+<div class='flex flex-col space-y-4' use:autoAnimate>
+  {#each aase_items as item (item.id)}
+    {#if canDisplayItem(item.id)}
+      <div use:scrollTo>
+        <LikertScale
+          question={$t(
+            `risk_situations.assessment.AASE_risk_survey.${item.id}.title`,
+          )}
+          topLabels={$t(
+            `risk_situations.assessment.AASE_risk_survey.${item.id}.labels`,
+          )}
+          bind:selectedValue={item.value}
+        />
+      </div>
+    {/if}
+  {/each}
 </div>

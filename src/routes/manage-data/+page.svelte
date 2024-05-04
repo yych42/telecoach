@@ -1,6 +1,5 @@
 <script lang='ts'>
-  import { fade } from 'svelte/transition'
-  import { linear } from 'svelte/easing'
+  import autoAnimate from '@formkit/auto-animate'
   import { t } from '$lib/i18n/translations'
   import { ClientSideDatabase } from '$lib/utils/database'
 
@@ -14,45 +13,25 @@
 
   $: schema = db.getSchema(selectedTable)
   $: content = db.getTableContent(selectedTable)
-
-  function pop(
-    node: HTMLElement,
-    params: {
-      delay?: number
-      duration?: number
-      easing?: (t: number) => number
-    },
-  ) {
-    return {
-      delay: params.delay || 0,
-      duration: params.duration || 400,
-      easing: params.easing || linear,
-      css: (t: number) => `
-        transform: scale(${0.95 + 0.05 * t});
-        opacity: ${t};
-      `,
-    }
-  }
 </script>
 
-<div role='alert' class='alert alert-warning mb-4'>
+<div class='alert alert-warning mb-4' role='alert'>
   <svg
-    xmlns='http://www.w3.org/2000/svg'
     class='h-6 w-6 shrink-0 stroke-current'
     fill='none'
     viewBox='0 0 24 24'
+    xmlns='http://www.w3.org/2000/svg'
   ><path
+    d='M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z'
     stroke-linecap='round'
     stroke-linejoin='round'
     stroke-width='2'
-    d='M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z'
-  ></path></svg
+  /></svg
   >
   <span>Deleting from the cloud is not supported yet.</span>
 </div>
 
-<div
-  class='bg-card text-card-foreground mb-4 w-full max-w-lg rounded-2xl border shadow-sm'
+<div class='bg-card text-card-foreground mb-4 w-full max-w-lg rounded-2xl border shadow-sm'
 >
   <div class='flex flex-col space-y-1.5 p-6'>
     <h3 class='text-2xl font-semibold leading-none tracking-tight'>
@@ -88,8 +67,7 @@
   </div>
 </div>
 
-<div
-  class='bg-card text-card-foreground w-full max-w-lg rounded-2xl border shadow-sm'
+<div class='bg-card text-card-foreground w-full max-w-lg rounded-2xl border shadow-sm'
 >
   <div class='flex flex-col space-y-1.5 p-6'>
     <h3 class='text-2xl font-semibold leading-none tracking-tight'>
@@ -119,9 +97,7 @@
           <button
             class='btn btn-sm'
             on:click={() => {
-              selectedTable
-                = tables[(tables.indexOf(selectedTable) + 1) % tables.length]
-              content = db.getTableContent(selectedTable)
+              selectedTable = tables[(tables.indexOf(selectedTable) + 1) % tables.length]
             }}>Cycle</button
           >
         </div>
@@ -129,80 +105,68 @@
     </div>
   </div>
   <div class='space-y-6 border-t p-6 pt-4'>
-    <div class='overflow-x-auto'>
-      <table class='table'>
-        <thead>
-          <tr>
-            <th>{schema.primKey.name}</th>
-            {#each schema.indexes as column}
-              <th>{column.name}</th>
+    <table class='table'>
+      <thead>
+        <tr>
+          <th>{schema.primKey.name}</th>
+          {#each schema.indexes as column}
+            <th>{column.name}</th>
+          {/each}
+        </tr>
+      </thead>
+      <tbody>
+        {#if content}
+          {#await content.toArray() then data}
+            {#each data as row}
+              <tr>
+                <td>{row.id}</td>
+                {#each schema.indexes as column}
+                  <th>{row[column.name]}</th>
+                {/each}
+              </tr>
             {/each}
-          </tr>
-        </thead>
-        <tbody>
-          {#if content}
-            {#await content.toArray() then data}
-              {#each data as row}
-                <tr>
-                  <td>{row.id}</td>
-                  {#each schema.indexes as column}
-                    <th>{row[column.name]}</th>
-                  {/each}
-                </tr>
-              {/each}
-            {/await}
-          {/if}
-        </tbody>
-      </table>
-    </div>
+          {/await}
+        {/if}
+      </tbody>
+    </table>
   </div>
 </div>
 
-{#if deleteLocal}
-  <div
-    class='relative z-10'
-    aria-labelledby='modal-title'
-    role='dialog'
-    aria-modal='true'
-  >
-    <div
-      class='fixed inset-0 bg-gray-500 bg-opacity-75 transition-opacity'
-      in:fade={{ duration: 300 }}
-      out:fade={{ duration: 200 }}
-    ></div>
-
-    <div class='fixed inset-0 z-10 w-screen overflow-y-auto'>
-      <div
-        class='flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0'
+<div
+  class='relative z-10 overflow-hidden'
+  aria-labelledby='modal-title'
+  aria-modal='true'
+  role='dialog'
+  use:autoAnimate
+>
+  {#if deleteLocal}
+    <div class='fixed inset-0 z-10 w-screen'>
+      <div class='flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0'
       >
-        <div
-          class='relative transform overflow-hidden rounded-lg bg-white px-4 pb-4 pt-5 text-left shadow-xl transition-all sm:my-8 sm:w-full sm:max-w-lg sm:p-6'
-          in:pop={{ duration: 300 }}
-          out:pop={{ duration: 200 }}
+        <div class='relative transform rounded-lg bg-white px-4 pb-4 pt-5 text-left shadow-xl transition-all sm:my-8 sm:w-full sm:max-w-lg sm:p-6'
         >
           <div class='sm:flex sm:items-start'>
-            <div
-              class='mx-auto flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-red-100 sm:mx-0 sm:h-10 sm:w-10'
+            <div class='mx-auto flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-red-100 sm:mx-0 sm:h-10 sm:w-10'
             >
               <svg
                 class='h-6 w-6 text-red-600'
-                fill='none'
-                viewBox='0 0 24 24'
-                stroke-width='1.5'
-                stroke='currentColor'
                 aria-hidden='true'
+                fill='none'
+                stroke='currentColor'
+                stroke-width='1.5'
+                viewBox='0 0 24 24'
               >
                 <path
+                  d='M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z'
                   stroke-linecap='round'
                   stroke-linejoin='round'
-                  d='M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z'
-                ></path>
+                />
               </svg>
             </div>
             <div class='mt-3 text-center sm:ml-4 sm:mt-0 sm:text-left'>
               <h3
-                class='text-base font-semibold leading-6 text-gray-900'
                 id='modal-title'
+                class='text-base font-semibold leading-6 text-gray-900'
               >
                 Delete local data
               </h3>
@@ -217,15 +181,15 @@
           </div>
           <div class='mt-5 flex items-center sm:mt-4'>
             <button
-              type='button'
               class='btn'
+              type='button'
               on:click={() => (deleteLocal = false)}
             >
               Cancel
             </button>
             <button
-              type='button'
               class='btn btn-warning ml-auto'
+              type='button'
               on:click={() => {
                 db.wipeTables()
                 deleteLocal = false
@@ -237,5 +201,5 @@
         </div>
       </div>
     </div>
-  </div>
-{/if}
+  {/if}
+</div>

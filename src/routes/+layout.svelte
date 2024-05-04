@@ -3,7 +3,7 @@
   import Navbar from '$lib/components/Navbar.svelte'
 </script>
 
-<div class='max-w-md mx-auto'>
+<div class='max-w-md mx-auto pb-10'>
   <Navbar />
   <slot />
 </div>

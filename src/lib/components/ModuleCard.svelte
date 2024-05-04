@@ -2,8 +2,7 @@
   export let title: string
 </script>
 
-<div
-  class='overflow-clip rounded-2xl bg-base-100 shadow-lg transition-shadow hover:shadow-xl'
+<div class='overflow-clip rounded-2xl bg-base-100 shadow-lg transition-shadow hover:shadow-xl'
 >
   <slot name='cover' />
   <div class='flex flex-row items-center justify-between p-6'>

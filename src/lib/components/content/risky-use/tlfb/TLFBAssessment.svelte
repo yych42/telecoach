@@ -36,8 +36,7 @@
   }
 </script>
 
-<div
-  class='card mb-6 w-full border bg-slate-50 sm:mb-0 sm:rounded-2xl sm:shadow-lg'
+<div class='card w-full border bg-slate-50 sm:rounded-2xl sm:shadow-lg'
 >
   <div class='card-body'>
     <h2 class='card-title justify-between'>
@@ -46,7 +45,7 @@
       >{currentDayIndex + 1}/7</span
       >
     </h2>
-    <div class='overflow-x-auto'>
+    <div class='overflow-hidden'>
       <table class='table'>
         <tbody>
           <!-- row 1 -->
@@ -65,18 +64,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M12 6v12m6-6H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M12 6v12m6-6H6'
-                  ></path>
+                  />
                 </svg>
               </button>
               <button
@@ -87,18 +86,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M18 12H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M18 12H6'
-                  ></path>
+                  />
                 </svg>
               </button>
             </td>
@@ -119,18 +118,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M12 6v12m6-6H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M12 6v12m6-6H6'
-                  ></path>
+                  />
                 </svg>
               </button>
               <button
@@ -142,18 +141,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M18 12H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M18 12H6'
-                  ></path>
+                  />
                 </svg>
               </button>
             </td>
@@ -174,18 +173,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M12 6v12m6-6H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M12 6v12m6-6H6'
-                  ></path>
+                  />
                 </svg>
               </button>
               <button
@@ -197,18 +196,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M18 12H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M18 12H6'
-                  ></path>
+                  />
                 </svg>
               </button>
             </td>
@@ -229,18 +228,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M12 6v12m6-6H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M12 6v12m6-6H6'
-                  ></path>
+                  />
                 </svg>
               </button>
               <button
@@ -252,18 +251,18 @@
                 }}
               >
                 <svg
-                  xmlns='http://www.w3.org/2000/svg'
-                  fill='none'
-                  viewBox='0 0 24 24'
-                  stroke-width='1.5'
-                  stroke='currentColor'
                   class='h-6 w-6'
+                  fill='none'
+                  stroke='currentColor'
+                  stroke-width='1.5'
+                  viewBox='0 0 24 24'
+                  xmlns='http://www.w3.org/2000/svg'
                 >
                   <path
+                    d='M18 12H6'
                     stroke-linecap='round'
                     stroke-linejoin='round'
-                    d='M18 12H6'
-                  ></path>
+                  />
                 </svg>
               </button>
             </td>

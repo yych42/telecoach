@@ -6,13 +6,13 @@
   import JoinResearch from '$lib/components/JoinResearch.svelte'
 </script>
 
-<div class='flex flex-col gap-y-6 px-6 pb-10 sm:gap-y-10 lg:px-0'>
+<div class='flex flex-col gap-y-6 px-6 sm:gap-y-10 lg:px-0'>
   <JoinResearch />
 
   <RiskyUseCard />
   <SayNoCard />
   <FeelBetterCard />
-  <div class='flex justify-between pb-10'>
+  <div class='flex justify-between'>
     <div>TeleCoach 2024</div>
     <a href='/manage-data'>{$t('data.homescreen_prompt')}</a>
   </div>
