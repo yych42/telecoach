@@ -17,10 +17,6 @@
         "title": "Unik identifieringskod",
         "description": "En slumpmässig kod som gör det möjligt för forskare att länka dina data över flera besök. Detta är inte kopplat till din personliga identitet."
       }
-    },
-    "button": {
-      "save": "Spara ändringar",
-      "cancel": "Avbryt"
     }
   }
 }

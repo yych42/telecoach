@@ -1,3 +1,39 @@
 {
-  "homescreen_prompt": ""
+  "homescreen_prompt": "Hantera mina data",
+  "manage": {
+    "description": "Du kan ta bort dina data från molnet eller enbart från din webbläsare. Välj det alternativ som bäst passar dina behov.",
+    "options": {
+      "cloud": {
+        "button": "Radera användardata från molnet",
+        "description": "Raderar dina användardata från molnet. För närvarande kan endast användardata tas bort från detta gränssnitt.",
+        "dialog": {
+          "cancel": "Avbryt",
+          "delete": "Radera",
+          "message": "Är du säker på att du vill radera dina användardata från molnet? Denna åtgärd kan ångras genom att aktivera användardata igen.",
+          "title": "Radera användardata"
+        },
+        "title": "Moln"
+      },
+      "local": {
+        "button": "Radera lokalt",
+        "description": "Att radera dina data lokalt tar bort dem från din enhet. Detta kan hjälpa till att frigöra lagringsutrymme och se till att din information inte är tillgänglig för andra som kan använda enheten.",
+        "dialog": {
+          "cancel": "Avbryt",
+          "delete": "Radera",
+          "message": "Är du säker på att du vill radera dina data? De kommer att tas bort permanent från din webbläsare för alltid. Denna åtgärd kan inte ångras.",
+          "title": "Radera lokal data"
+        },
+        "title": "Lokal"
+      }
+    },
+    "title": "Hantera mina data"
+  },
+  "statistics": {
+    "description": "Använd detta praktiska verktyg för att kontrollera innehållet i de data som sparats lokalt i din webbläsare.",
+    "title": "Lokal DB-inspektör",
+    "cycle": "Cirkulera",
+    "non_empty": "Icke-tom",
+    "selected_table": "Vald tabell",
+    "total_table": "Totalt antal tabeller"
+  }
 }

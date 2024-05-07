@@ -11,7 +11,7 @@ export const POST: RequestHandler = async ({ request }) => {
   ) as ResearchData
 
   if (!jsonData.privacySettings?.[0]?.usageHistory)
-    delete jsonData.moduleVisits
+    jsonData.moduleVisits = []
 
   const uuid = jsonData.privacySettings?.[0]?.uniqueIdentificationCodeValue ?? ''
 

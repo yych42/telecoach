@@ -1,0 +1,22 @@
+{
+  "homescreen_prompt": "您愿意为科学研究做出贡献吗？",
+  "research_preference": {
+    "title": "为研究贡献数据",
+    "description": "选择您愿意匿名贡献给科学研究的数据。",
+    "options": {
+      "allow_all": "允许所有",
+      "usage": {
+        "title": "使用历史",
+        "description": "分享您使用应用程序的时间、访问的页面以及时间戳的信息。"
+      },
+      "survey": {
+        "title": "调查数据",
+        "description": "分享您完成的互动调查以及时间戳。"
+      },
+      "id": {
+        "title": "唯一识别码",
+        "description": "一个随机码，允许研究人员将您的数据链接到多次访问。这与您的个人身份无关。"
+      }
+    }
+  }
+}

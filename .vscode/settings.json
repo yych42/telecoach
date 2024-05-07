@@ -128,13 +128,9 @@
     "postcss"
   ],
 
-  "cSpell.language": "en,en-US",
+  "cSpell.language": "en,en-US,sv,sv-SE,zh,zh-CN,ar,ar-MA",
   "cSpell.allowCompoundWords": true,
   "css.lint.hexColorLength": "ignore",
-
-  "files.associations": {
-    "*.postcss": "postcss"
-  },
 
   "cSpell.words": [
     "AASE",
@@ -154,12 +150,16 @@
     "tailwindcss",
     "telecoach",
     "TLFB",
-    "vilka"
+    "vilka",
+    "العربية"
   ],
 
   "fileNestingUpdater.autoUpdate": true,
   "fileNestingUpdater.autoUpdateInterval": 720,
   "fileNestingUpdater.promptOnAutoUpdate": true,
   "fileNestingUpdater.upstreamRepo": "antfu/vscode-file-nesting-config",
-  "fileNestingUpdater.upstreamBranch": "main"
+  "fileNestingUpdater.upstreamBranch": "main",
+  "i18n-ally.extract.ignored": [
+    "TeleCoach 2024"
+  ]
 }

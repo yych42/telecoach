@@ -99,6 +99,38 @@ export class ClientSideDatabase extends AbstractDatabase {
     })
   }
 
+  async optOutUsage(): Promise<boolean> {
+    try {
+      const privacySettings = await this.getPrivacySettings()
+
+      if (privacySettings) {
+        privacySettings.usageHistory = false
+        await this.update('privacySettings', 1, privacySettings)
+
+        const body = await this.exportDB()
+        const parsed = (await JSON.parse(body)) as ResearchData
+
+        if (parsed.privacySettings && (!privacySettings.uniqueIdentificationCode || !privacySettings.uniqueIdentificationCodeValue))
+          parsed.privacySettings[0].uniqueIdentificationCodeValue = await this.generateUUID()
+
+        await fetch('/api/sync', {
+          method: 'POST',
+          body: JSON.stringify(parsed),
+          headers: {
+            'content-type': 'application/json',
+          },
+        })
+
+        return true
+      }
+    }
+    catch (error) {
+      console.error(error)
+    }
+
+    return false
+  }
+
   async upload() {
     try {
       const privacySettings = await this.getPrivacySettings()

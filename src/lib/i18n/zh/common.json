@@ -1,0 +1,9 @@
+{
+  "button": {
+    "next": "下一步",
+    "back": "返回",
+    "restart": "重新开始",
+    "save_and_go_home": "保存并返回首页",
+    "go_home": "回到首页"
+  }
+}

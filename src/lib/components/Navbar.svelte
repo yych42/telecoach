@@ -47,8 +47,13 @@
             }}>Svenska</button
           >
         </li>
-        <li><button class='opacity-50' disabled>العربية</button></li>
-        <li><button class='opacity-50'>简体中文</button></li>
+        <li><button class='opacity-50'>العربية</button></li>
+        <li><button
+          tabindex='0'
+          on:click={() => {
+            loadTranslations('zh')?.catch(console.error)
+            setLanguageCode('zh')
+          }}>简体中文</button></li>
       </ul>
     </div>
   </div>

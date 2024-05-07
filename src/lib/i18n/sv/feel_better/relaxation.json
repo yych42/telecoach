@@ -16,6 +16,11 @@
       "title": "En vacker plats",
       "path": "/audio/beautiful-place-se.mp3",
       "description": "Cirka 2 minuter."
+    },
+    "relaxation": {
+      "description": "Ungefär 3 minuter.",
+      "path": "/audio/relax-sv.mp3",
+      "title": "Slappna av"
     }
   }
 }

@@ -17,10 +17,6 @@
         "title": "Unique identification code",
         "description": "A random code that will allow researchers to link your data across multiple visits. This is not tied to your personal identity."
       }
-    },
-    "button": {
-      "save": "Save changes",
-      "cancel": "Cancel"
     }
   }
 }
