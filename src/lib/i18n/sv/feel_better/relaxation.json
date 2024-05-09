@@ -1,26 +1,26 @@
 {
-  "title": "Slappna av",
-  "description": "Många tycker att alkohol har en spänningslösande effekt och ger ett lugn i kroppen. Men man kan lära sig att slappna av utan alkohol. Öva dig att slappna av med hjälp av dessa ljudinstruktioner.",
-  "audio": {
-    "breathing": {
-      "title": "Andning",
-      "path": "/audio/breath-se.mp3",
-      "description": "Cirka 3 minuter."
-    },
-    "calm": {
-      "title": "Ett lugnande ord",
-      "path": "/audio/calming-word-se.mp3",
-      "description": "Cirka 2 minuter."
-    },
-    "imagery": {
-      "title": "En vacker plats",
-      "path": "/audio/beautiful-place-se.mp3",
-      "description": "Cirka 2 minuter."
-    },
-    "relaxation": {
-      "description": "Ungefär 3 minuter.",
-      "path": "/audio/relax-sv.mp3",
-      "title": "Slappna av"
+    "title": "Slappna av",
+    "description": "Många tycker att alkohol har en spänningslösande effekt och ger ett lugn i kroppen. Men man kan lära sig att slappna av utan alkohol. Öva dig att slappna av med hjälp av dessa ljudinstruktioner.",
+    "audio": {
+        "breathing": {
+            "title": "Andning",
+            "path": "/audio/breath-se.mp3",
+            "description": "Cirka 3 minuter."
+        },
+        "calm": {
+            "title": "Ett lugnande ord",
+            "path": "/audio/calming-word-se.mp3",
+            "description": "Cirka 2 minuter."
+        },
+        "imagery": {
+            "title": "En vacker plats",
+            "path": "/audio/beautiful-place-se.mp3",
+            "description": "Cirka 2 minuter."
+        },
+        "relaxation": {
+            "description": "Ungefär 3 minuter.",
+            "path": "/audio/relax-sv.mp3",
+            "title": "Slappna av"
+        }
     }
-  }
 }

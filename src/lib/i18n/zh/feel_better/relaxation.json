@@ -1,26 +1,26 @@
 {
-  "title": "放松练习",
-  "description": "许多人发现酒精具有缓解紧张的效果，并能使身体平静下来。但是，你可以学会不借助酒精来放松。请跟随这些音频指导进行放松练习。",
-  "audio": {
-    "relaxation": {
-      "title": "放松",
-      "path": "/audio/relax-zh.mp3",
-      "description": "大约3分钟。"
-    },
-    "breathing": {
-      "title": "呼吸",
-      "path": "/audio/breathing-zh.mp3",
-      "description": "大约2分钟。"
-    },
-    "calm": {
-      "title": "平静的话语",
-      "path": "/audio/calm-zh.mp3",
-      "description": "大约2分钟。"
-    },
-    "imagery": {
-      "title": "美丽的地方",
-      "path": "/audio/imagery-zh.mp3",
-      "description": "大约2分钟。"
+    "title": "放松练习",
+    "description": "许多人发现酒精具有缓解紧张的效果，并能使身体平静下来。但是，你可以学会不借助酒精来放松。请跟随这些音频指导进行放松练习。",
+    "audio": {
+        "relaxation": {
+            "title": "放松",
+            "path": "/audio/relax-zh.mp3",
+            "description": "大约3分钟。"
+        },
+        "breathing": {
+            "title": "呼吸",
+            "path": "/audio/breathing-zh.mp3",
+            "description": "大约2分钟。"
+        },
+        "calm": {
+            "title": "平静的话语",
+            "path": "/audio/calm-zh.mp3",
+            "description": "大约2分钟。"
+        },
+        "imagery": {
+            "title": "美丽的地方",
+            "path": "/audio/imagery-zh.mp3",
+            "description": "大约2分钟。"
+        }
     }
-  }
 }

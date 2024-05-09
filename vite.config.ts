@@ -3,12 +3,12 @@ import dotenvExpand from 'dotenv-expand'
 import { defineConfig, loadEnv } from 'vite'
 
 export default defineConfig(({ mode }) => {
-  if (mode === 'development') {
-    const env = loadEnv(mode, process.cwd(), '')
-    dotenvExpand.expand({ parsed: env })
-  }
+    if (mode === 'development') {
+        const env = loadEnv(mode, process.cwd(), '')
+        dotenvExpand.expand({ parsed: env })
+    }
 
-  return {
-    plugins: [sveltekit()],
-  }
+    return {
+        plugins: [sveltekit()]
+    }
 })

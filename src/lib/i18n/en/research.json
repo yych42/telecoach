@@ -1,22 +1,22 @@
 {
-  "homescreen_prompt": "Would you like to contribute to scientific research?",
-  "research_preference": {
-    "title": "Contribute Data for Research",
-    "description": "Choose which data you would like to contribute anonymously for scientific research.",
-    "options": {
-      "allow_all": "Allow all",
-      "usage": {
-        "title": "Usage history",
-        "description": "Share information about when you used the app, and the pages you visited, along with a timestamp."
-      },
-      "survey": {
-        "title": "Survey data",
-        "description": "Share the interactive surveys you completed, along with a timestamp."
-      },
-      "id": {
-        "title": "Unique identification code",
-        "description": "A random code that will allow researchers to link your data across multiple visits. This is not tied to your personal identity."
-      }
+    "homescreen_prompt": "Would you like to contribute to scientific research?",
+    "research_preference": {
+        "title": "Contribute Data for Research",
+        "description": "Choose which data you would like to contribute anonymously for scientific research.",
+        "options": {
+            "allow_all": "Allow all",
+            "usage": {
+                "title": "Usage history",
+                "description": "Share information about when you used the app, and the pages you visited, along with a timestamp."
+            },
+            "survey": {
+                "title": "Survey data",
+                "description": "Share the interactive surveys you completed, along with a timestamp."
+            },
+            "id": {
+                "title": "Unique identification code",
+                "description": "A random code that will allow researchers to link your data across multiple visits. This is not tied to your personal identity."
+            }
+        }
     }
-  }
 }

@@ -1,42 +1,48 @@
 {
-  "title": "Five Principles (Strategies?)",
-  "description": "Follow (Explore?) five key strategies to effectively say no to alcohol.",
-  "instruction": "Mark how well you think each principle can work for you.",
-  "strategy": {
-    "1": {
-      "caption": "Principle 1",
-      "content": "Say “No, thank you” right away. Say it firmly and clearly. If you hesitate, others may think you don't mean what you say."
+    "title": "Five Principles (Strategies?)",
+    "description": "Follow (Explore?) five key strategies to effectively say no to alcohol.",
+    "instruction": "Mark how well you think each principle can work for you.",
+    "strategy": {
+        "1": {
+            "caption": "Principle 1",
+            "content": "Say “No, thank you” right away. Say it firmly and clearly. If you hesitate, others may think you don't mean what you say."
+        },
+        "2": {
+            "caption": "Principle 2",
+            "content": "Suggest an alternative. When you say “No, thank you”, suggest doing something else, such as drinking juice or coffee or doing something completely different, such as going for a walk."
+        },
+        "3": {
+            "caption": "Principle 3",
+            "content": "Tell the other person to stop pressuring you. Respond so that you regain control. If they continue to press, for example: ”You're so boring”, respond with something like “What I find boring is that you're trying to make me do something I don't want to do.”"
+        },
+        "4": {
+            "caption": "Principle 4",
+            "content": "Change the subject. After saying “No, thank you” you can start talking about something else, for example “No, thank you, I don't drink. How have you been since we last spoke?”"
+        },
+        "5": {
+            "caption": "Principle 5",
+            "content": "Avoid excuses or vague answers. If you say “No thanks, not right now...” others may interpret it as an undecided answer. It is better to simply say “No thanks, I don't drink anymore.”"
+        },
+        "response_labels": [
+            "Definitely will not work",
+            "NA",
+            "NA",
+            "NA",
+            "Definitely will work"
+        ],
+        "practice_tip": "Practice using the five principles so that you are prepared for future situations where you might want to say no to achieve your goal."
     },
-    "2": {
-      "caption": "Principle 2",
-      "content": "Suggest an alternative. When you say “No, thank you”, suggest doing something else, such as drinking juice or coffee or doing something completely different, such as going for a walk."
-    },
-    "3": {
-      "caption": "Principle 3",
-      "content": "Tell the other person to stop pressuring you. Respond so that you regain control. If they continue to press, for example: ”You're so boring”, respond with something like “What I find boring is that you're trying to make me do something I don't want to do.”"
-    },
-    "4": {
-      "caption": "Principle 4",
-      "content": "Change the subject. After saying “No, thank you” you can start talking about something else, for example “No, thank you, I don't drink. How have you been since we last spoke?”"
-    },
-    "5": {
-      "caption": "Principle 5",
-      "content": "Avoid excuses or vague answers. If you say “No thanks, not right now...” others may interpret it as an undecided answer. It is better to simply say “No thanks, I don't drink anymore.”"
-    },
-    "response_labels": [
-      "Definitely will not work",
-      "NA",
-      "NA",
-      "NA",
-      "Definitely will work"
-    ],
-    "practice_tip": "Practice using the five principles so that you are prepared for future situations where you might want to say no to achieve your goal."
-  },
-  "strategies_evaluation": {
-    "knowledge_question": "How much do you know about saying no when someone offers you alcohol?",
-    "knowledge_labels": ["Little", "NA", "NA", "NA", "A lot"],
-    "confidence_question": "How confident are you that you can say no when someone offers you alcohol?",
-    "confidence_labels": ["Unsure", "NA", "NA", "NA", "Confident"],
-    "confidence_selfhelp": "What do you need to do to feel more confident?"
-  }
+    "strategies_evaluation": {
+        "knowledge_question": "How much do you know about saying no when someone offers you alcohol?",
+        "knowledge_labels": {
+            "min": "Little",
+            "max": "A lot"
+        },
+        "confidence_question": "How confident are you that you can say no when someone offers you alcohol?",
+        "confidence_labels": {
+            "min": "Unsure",
+            "max": "Confident"
+        },
+        "confidence_selfhelp": "What do you need to do to feel more confident?"
+    }
 }

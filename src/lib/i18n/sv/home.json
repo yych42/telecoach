@@ -1,59 +1,59 @@
 {
-  "A": {
-    "risky_use": {
-      "title": "Intag och riskbruk",
-      "modules": {
-        "1": {
-          "title": "Registrera intag"
+    "A": {
+        "risky_use": {
+            "title": "Intag och riskbruk",
+            "modules": {
+                "1": {
+                    "title": "Registrera intag"
+                },
+                "2": {
+                    "title": "Riskbruk för alkohol"
+                }
+            }
         },
-        "2": {
-          "title": "Riskbruk för alkohol"
+        "say_no": {
+            "title": "Kunna säga nej till alkohol",
+            "modules": {
+                "1": {
+                    "title": "Risksituationer"
+                },
+                "2": {
+                    "title": "Fem principer"
+                },
+                "3": {
+                    "title": "Säkert kroppsspråk"
+                }
+            }
+        },
+        "feel_better": {
+            "title": "Må bättre utan alkohol",
+            "modules": {
+                "1": {
+                    "title": "Öva på att slappna av"
+                },
+                "2": {
+                    "title": "Positiva tankar"
+                },
+                "3": {
+                    "title": "Hantera sug efter alkohol"
+                }
+            }
         }
-      }
     },
-    "say_no": {
-      "title": "Kunna säga nej till alkohol",
-      "modules": {
-        "1": {
-          "title": "Risksituationer"
+    "B": {
+        "when_dangerous": {
+            "title": "När blir det farligt med alkohol?"
         },
-        "2": {
-          "title": "Fem principer"
-        },
-        "3": {
-          "title": "Säkert kroppsspråk"
+        "risky_use": {
+            "title": "Hur vet jag om jag har ett riskbruk av alkohol?",
+            "modules": {
+                "1": {
+                    "title": "Tidiga tecken på riskbruk"
+                },
+                "2": {
+                    "title": "Tecken på allvarligt bruk"
+                }
+            }
         }
-      }
-    },
-    "feel_better": {
-      "title": "Må bättre utan alkohol",
-      "modules": {
-        "1": {
-          "title": "Öva på att slappna av"
-        },
-        "2": {
-          "title": "Positiva tankar"
-        },
-        "3": {
-          "title": "Hantera sug efter alkohol"
-        }
-      }
     }
-  },
-  "B": {
-    "when_dangerous": {
-      "title": "När blir det farligt med alkohol?"
-    },
-    "risky_use": {
-      "title": "Hur vet jag om jag har ett riskbruk av alkohol?",
-      "modules": {
-        "1": {
-          "title": "Tidiga tecken på riskbruk"
-        },
-        "2": {
-          "title": "Tecken på allvarligt bruk"
-        }
-      }
-    }
-  }
 }

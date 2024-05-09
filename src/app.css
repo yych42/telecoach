@@ -1,3 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer components {
+    .btn-menu {
+        @apply flex w-full rounded-md border-2 p-4 transition-colors;
+    }
+    .btn-lime {
+        @apply border-lime-100 bg-lime-100 hover:border-lime-300;
+    }
+    .btn-red {
+        @apply border-red-50 bg-red-50 hover:border-red-200;
+    }
+    .btn-yellow {
+        @apply border-yellow-100 bg-yellow-100 hover:border-yellow-300;
+    }
+}

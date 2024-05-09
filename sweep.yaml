@@ -3,8 +3,8 @@
 
 # This setting contains a list of rules that Sweep will check for. If any of these rules are broken in a new commit, Sweep will create an pull request to fix the broken rule.
 rules:
-  - name: All docstrings and comments should be up to date.
-    description: Ensure all docstrings and comments are relevant and up-to-date.
+    - name: All docstrings and comments should be up to date.
+        description: Ensure all docstrings and comments are relevant and up-to-date.
 
 # This is the branch that Sweep will develop from and make pull requests to. Most people use 'main' or 'master' but some users also use 'dev' or 'staging'.
 branch: main
@@ -35,8 +35,8 @@ docs: []
 
 # Sandbox executes commands in a sandboxed environment to validate code changes after every edit to guarantee pristine code. For more details, see the [Sandbox](./sandbox) page.
 sandbox:
-  install:
-    - trunk init
-  check:
-    - trunk fmt {file_path} || return 0
-    - trunk check --fix --print-failures {file_path}
+    install:
+        - trunk init
+    check:
+        - trunk fmt {file_path} || return 0
+        - trunk check --fix --print-failures {file_path}

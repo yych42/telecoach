@@ -1,13 +1,13 @@
 {
-  "recommendations": [
-    "dbaeumer.vscode-eslint",
-    "GitHub.copilot",
-    "usernamehw.errorlens",
-    "streetsidesoftware.code-spell-checker",
-    "lokalise.i18n-ally",
-    "csstools.postcss",
-    "antfu.file-nesting",
-    "svelte.svelte-vscode",
-    "bradlc.vscode-tailwindcss"
-  ]
+    "recommendations": [
+        "dbaeumer.vscode-eslint",
+        "GitHub.copilot",
+        "usernamehw.errorlens",
+        "streetsidesoftware.code-spell-checker",
+        "lokalise.i18n-ally",
+        "csstools.postcss",
+        "antfu.file-nesting",
+        "svelte.svelte-vscode",
+        "bradlc.vscode-tailwindcss"
+    ]
 }

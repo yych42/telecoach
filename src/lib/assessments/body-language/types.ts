@@ -1,17 +1,19 @@
 export interface BodyLanguageItem {
-  id: number
-  value: number
+    id: number
+    value: number
 }
 
 export interface BodyLanguageSelfHelpSolution {
-  id: number
-  value: string
+    id: number
+    value: string
 }
 
 export interface BodyLanguageSession {
-  timestamp: string
-  items: BodyLanguageItem[]
-  selfHelpSolution: BodyLanguageSelfHelpSolution
+    timestamp: string
+    items: BodyLanguageItem[]
+    selfHelpSolution: BodyLanguageSelfHelpSolution
 }
 
-export interface PageData { id: number }
+export interface PageData {
+    id: number
+}

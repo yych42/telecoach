@@ -1,24 +1,26 @@
 export interface RefusalStrategiesItem {
-  id: number
-  content: string
-  rating: number
+    id: number
+    content: string
+    rating: number
 }
 
 export interface RefusalStrategiesEvaluationItem {
-  id: number
-  content: string
-  rating: number
+    id: number
+    content: string
+    rating: number
 }
 
 export interface FiveStrategiesSession {
-  timestamp: string
-  items: RefusalStrategiesItem[]
-  evaluation: RefusalStrategiesEvaluationItem[]
-  selfHelpSolution: FiveStrategiesSelfHelpSolution
+    timestamp: string
+    items: RefusalStrategiesItem[]
+    evaluation: RefusalStrategiesEvaluationItem[]
+    selfHelpSolution: FiveStrategiesSelfHelpSolution
 }
 
 export interface FiveStrategiesSelfHelpSolution {
-  content: string
+    content: string
 }
 
-export interface PageData { id: number }
+export interface PageData {
+    id: number
+}

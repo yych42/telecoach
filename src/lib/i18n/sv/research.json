@@ -1,22 +1,22 @@
 {
-  "homescreen_prompt": "Vill du bidra till vetenskaplig forskning?",
-  "research_preference": {
-    "title": "Bidra med data för forskning",
-    "description": "Välj vilka data du vill bidra med anonymt för vetenskaplig forskning.",
-    "options": {
-      "allow_all": "Jag vill bidra med alla data",
-      "usage": {
-        "title": "Användningshistorik",
-        "description": "Dela information om när du använde appen och de sidor du besökte, tillsammans med en tidsstämpel."
-      },
-      "survey": {
-        "title": "Enkätdata",
-        "description": "Dela de interaktiva enkäter du slutförde, tillsammans med en tidsstämpel."
-      },
-      "id": {
-        "title": "Unik identifieringskod",
-        "description": "En slumpmässig kod som gör det möjligt för forskare att länka dina data över flera besök. Detta är inte kopplat till din personliga identitet."
-      }
+    "homescreen_prompt": "Vill du bidra till vetenskaplig forskning?",
+    "research_preference": {
+        "title": "Bidra med data för forskning",
+        "description": "Välj vilka data du vill bidra med anonymt för vetenskaplig forskning.",
+        "options": {
+            "allow_all": "Jag vill bidra med alla data",
+            "usage": {
+                "title": "Användningshistorik",
+                "description": "Dela information om när du använde appen och de sidor du besökte, tillsammans med en tidsstämpel."
+            },
+            "survey": {
+                "title": "Enkätdata",
+                "description": "Dela de interaktiva enkäter du slutförde, tillsammans med en tidsstämpel."
+            },
+            "id": {
+                "title": "Unik identifieringskod",
+                "description": "En slumpmässig kod som gör det möjligt för forskare att länka dina data över flera besök. Detta är inte kopplat till din personliga identitet."
+            }
+        }
     }
-  }
 }

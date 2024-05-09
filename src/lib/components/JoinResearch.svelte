@@ -1,24 +1,28 @@
-<script lang='ts'>
-  import { t } from '$lib/i18n/translations'
+<script lang="ts">
+    import { t } from '$lib/i18n/translations'
 </script>
 
 <a
-  class='mt-2 flex w-full items-center justify-between rounded-2xl bg-blue-500 py-2 pl-4 pr-2 shadow-lg transition-shadow hover:shadow-xl'
-  href='/research'
+    class="mt-2 flex items-center justify-between rounded-2xl bg-blue-500 py-2 pl-4 pr-2 shadow-lg transition-shadow hover:shadow-xl text-sm text-white"
+    href="/research"
 >
-  <p class='text-sm text-white'>{$t('research.homescreen_prompt')}</p>
-  <i class='ring-offset-background focus-visible:ring-ring inline-flex h-10 items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50'
-  ><svg
-    class=' h-5 w-5 text-white'
-    fill='none'
-    height='24'
-    stroke='currentColor'
-    stroke-linecap='round'
-    stroke-linejoin='round'
-    stroke-width='2'
-    viewBox='0 0 24 24'
-    width='24'
-    xmlns='http://www.w3.org/2000/svg'><path d='m9 18 6-6-6-6' /></svg
-  ></i
-  >
+    <p>{$t('research.homescreen_prompt')}</p>
+    <i
+        class="ring-offset-background focus-visible:ring-ring inline-flex h-10 items-center justify-center rounded-lg px-4 py-2 font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"
+    >
+        <svg
+            class="size-5"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+            <path d="m9 18 6-6-6-6" />
+        </svg>
+    </i>
 </a>

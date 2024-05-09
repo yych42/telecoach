@@ -1,39 +1,39 @@
 {
-  "homescreen_prompt": "管理我的数据",
-  "manage": {
-    "title": "管理我的数据",
-    "description": "您可以从云端或仅从您的浏览器中删除您的数据。选择最适合您需求的选项。",
-    "options": {
-      "cloud": {
-        "title": "云端",
-        "description": "从云端删除您的使用数据。目前只能通过此界面删除使用数据。",
-        "button": "从云端删除使用数据",
-        "dialog": {
-          "title": "删除使用数据",
-          "message": "您确定要从云端删除您的使用数据吗？此操作可以通过开启使用数据来撤销。",
-          "delete": "删除",
-          "cancel": "取消"
+    "homescreen_prompt": "管理我的数据",
+    "manage": {
+        "title": "管理我的数据",
+        "description": "您可以从云端或仅从您的浏览器中删除您的数据。选择最适合您需求的选项。",
+        "options": {
+            "cloud": {
+                "title": "云端",
+                "description": "从云端删除您的使用数据。目前只能通过此界面删除使用数据。",
+                "button": "从云端删除使用数据",
+                "dialog": {
+                    "title": "删除使用数据",
+                    "message": "您确定要从云端删除您的使用数据吗？此操作可以通过开启使用数据来撤销。",
+                    "delete": "删除",
+                    "cancel": "取消"
+                }
+            },
+            "local": {
+                "title": "本地",
+                "description": "本地删除您的数据可以将其从您的设备中移除。这可以帮助释放存储空间，并确保您的信息不会被可能使用该设备的其他人访问。",
+                "button": "本地删除",
+                "dialog": {
+                    "title": "删除本地数据",
+                    "message": "您确定要删除您的数据吗？它们将永久从您的浏览器中删除。此操作无法撤销。",
+                    "delete": "删除",
+                    "cancel": "取消"
+                }
+            }
         }
-      },
-      "local": {
-        "title": "本地",
-        "description": "本地删除您的数据可以将其从您的设备中移除。这可以帮助释放存储空间，并确保您的信息不会被可能使用该设备的其他人访问。",
-        "button": "本地删除",
-        "dialog": {
-          "title": "删除本地数据",
-          "message": "您确定要删除您的数据吗？它们将永久从您的浏览器中删除。此操作无法撤销。",
-          "delete": "删除",
-          "cancel": "取消"
-        }
-      }
+    },
+    "statistics": {
+        "title": "本地数据库检查器",
+        "description": "使用这个便捷的工具来检查保存在您浏览器内的数据内容。",
+        "total_table": "总表格数",
+        "non_empty": "非空",
+        "selected_table": "选择的表格",
+        "cycle": "循环"
     }
-  },
-  "statistics": {
-    "title": "本地数据库检查器",
-    "description": "使用这个便捷的工具来检查保存在您浏览器内的数据内容。",
-    "total_table": "总表格数",
-    "non_empty": "非空",
-    "selected_table": "选择的表格",
-    "cycle": "循环"
-  }
 }
