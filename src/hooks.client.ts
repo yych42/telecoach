@@ -9,7 +9,8 @@ async function setupLocal() {
 
     privacySettings.subscribe((value) => {
         db.update('privacySettings', 1, value).then(() => {
-            if (value.uniqueIdentificationCode && !value.uniqueIdentificationCodeValue) {
+            if (value.uniqueIdentificationCode
+                && !value.uniqueIdentificationCodeValue) {
                 db.generateUUID().catch((error) => {
                     console.error(error)
                 })
