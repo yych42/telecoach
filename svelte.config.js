@@ -10,9 +10,6 @@ const config = {
         adapter: adapter(),
         serviceWorker: {
             register: false
-        },
-        files: {
-            serviceWorker: generateSW ? undefined : 'src/prompt-sw.ts'
         }
     }
 }
