@@ -6,10 +6,7 @@ const config = {
     extensions: ['.svelte'],
     preprocess: [vitePreprocess({})],
     kit: {
-        adapter: adapter(),
-        serviceWorker: {
-            register: false
-        }
+        adapter: adapter()
     }
 }
 

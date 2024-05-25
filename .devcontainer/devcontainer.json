@@ -1,0 +1,21 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/typescript-node",
+    "postCreateCommand": "npm install -g pnpm && pnpm config set store-dir ~/.pnpm-store && pnpm install",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "svelte.svelte-vscode",
+                "bradlc.vscode-tailwindcss",
+                "csstools.postcss",
+                "lokalise.i18n-ally",
+                "streetsidesoftware.code-spell-checker",
+                "dbaeumer.vscode-eslint"
+            ],
+            "settings": {
+                "svelte.ask-to-enable-ts-plugin": false,
+                "svelte.enable-ts-plugin": true
+            }
+        },
+        "forwardPorts": [5173]
+    }
+}
