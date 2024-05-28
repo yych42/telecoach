@@ -49,8 +49,8 @@
         </p>
     {:else}
         <!-- A list of most confident areas -->
-        <div class="rounded-2xl border border-green-300 bg-green-200">
-            <p class="font-mono text-xs font-medium uppercase text-green-700">
+        <div class="rounded-2xl border border-green-300 bg-green-200 px-2">
+            <p class="px-1 py-2 font-mono text-xs font-medium uppercase text-green-700">
                 {$t(
                     'risk_situations.assessment.result.scenario.AASE_top_safe.title'
                 )}
@@ -58,7 +58,7 @@
             <ul>
                 {#each queriedResult.feedback.high as item}
                     <li
-                        class="list-inside list-disc rounded-xl bg-green-50 text-green-700"
+                        class="list-inside list-disc rounded-xl bg-green-50 text-green-700 px-4 py-2 mb-2"
                     >
                         {$t(
                             `risk_situations.assessment.result.scenario.AASE_top_safe.alts.${toSnakeCase(item)}`
@@ -69,8 +69,8 @@
         </div>
 
         <!-- A list of least confident areas -->
-        <div class="rounded-2xl border border-yellow-200 bg-yellow-100">
-            <p class="font-mono text-xs font-medium uppercase text-yellow-700">
+        <div class="rounded-2xl border border-yellow-200 bg-yellow-100 px-2">
+            <p class="px-1 py-2 font-mono text-xs font-medium uppercase text-yellow-700">
                 {$t(
                     'risk_situations.assessment.result.scenario.AASE_top_risk.title'
                 )}
@@ -78,7 +78,7 @@
             <ul>
                 {#each queriedResult.feedback.low as item}
                     <li
-                        class="list-inside list-disc rounded-xl bg-yellow-50 text-yellow-700"
+                        class="list-inside list-disc rounded-xl bg-yellow-50 text-yellow-700 px-4 py-2 mb-2"
                     >
                         {$t(
                             `risk_situations.assessment.result.scenario.AASE_top_risk.alts.${toSnakeCase(item)}`
