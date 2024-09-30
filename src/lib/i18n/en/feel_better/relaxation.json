@@ -9,17 +9,17 @@
         },
         "breathing": {
             "title": "Breathing",
-            "path": "/audio/breathing-en.mp3",
+            "path": "/audio/breath-en.mp3",
             "description": "About 2 minutes."
         },
         "calm": {
             "title": "A Calming Word",
-            "path": "/audio/calm-en.mp3",
+            "path": "/audio/calming-word-en.mp3",
             "description": "About 2 minutes."
         },
         "imagery": {
             "title": "A Beautiful Place",
-            "path": "/audio/imagery-en.mp3",
+            "path": "/audio/beautiful-place-en.mp3",
             "description": "About 2 minutes."
         }
     }
