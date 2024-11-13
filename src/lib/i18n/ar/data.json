@@ -1,0 +1,39 @@
+{
+    "homescreen_prompt": "Manage My Data",
+    "manage": {
+        "title": "Manage My Data",
+        "description": "You can delete your data from the cloud or just from your browser. Choose the option that best suits your needs.",
+        "options": {
+            "cloud": {
+                "title": "Cloud",
+                "description": "Deleting your usage data from the cloud. Currently only usage data can be removed from this interface.",
+                "button": "Delete Usage Data from Cloud",
+                "dialog": {
+                    "title": "Delete Usage Data",
+                    "message": "Are you sure you want to delete your usage data from the cloud? This action can be undone by toggling usage data back on.",
+                    "delete": "Delete",
+                    "cancel": "Cancel"
+                }
+            },
+            "local": {
+                "title": "Local",
+                "description": "Deleting your data locally removes it from your device. This can help free up storage space and ensure that your information is not accessible to others who may use the device.",
+                "button": "Delete locally",
+                "dialog": {
+                    "title": "Delete Local Data",
+                    "message": "Are you sure you want to delete your data? They will be permanently removed from your browser forever. This action cannot be undone.",
+                    "delete": "Delete",
+                    "cancel": "Cancel"
+                }
+            }
+        }
+    },
+    "statistics": {
+        "title": "Local DB Inspector",
+        "description": "Use this handy tool to check the content of the data saved locally within your browser.",
+        "total_table": "Total Tables",
+        "non_empty": "Non-Empty",
+        "selected_table": "Selected Table",
+        "cycle": "Cycle"
+    }
+}

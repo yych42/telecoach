@@ -1,0 +1,51 @@
+{
+    "lower_risk": {
+        "title": "Lower Risk",
+        "1": "Drinking ½ standard glass, equivalent to a light beer, a couple of times a week is so little that it is likely not harmful. Someone who drinks up to 10 standard glasses is considered to have a low risk. The risk increases with increased consumption."
+    },
+    "misuse": {
+        "title": "Alcohol Misuse",
+        "1": "Someone who drinks more than 10 standard glasses per week is considered to have \"alcohol misuse.\" With this level of consumption, there are risks of health problems such as fatigue, depression, stomach issues, sleep disturbances, high blood pressure, irritability, irregular heart rhythm, and anxiety.",
+        "2": "It can also lead to serious alcohol misuse with noticeable negative consequences (often referred to as \"alcohol dependence\"). This can also lead to an increase in social problems, especially in men, which may include increased violence."
+    },
+    "harmful_use": {
+        "title": "Significantly increased risk",
+        "1": "A woman who drinks more than 14 standard glasses per week, or more than 20 standard glasses for men, is considered to have \"harmful alcohol use.\" Here, there is a high risk of causing severe damage, some of which may be difficult to repair.",
+        "2": "These damages can include high blood pressure, back problems, other muscle issues, infections, mental health problems, liver damage, impotence, infertility, or social problems.",
+        "3": "Cognitive (mental) disturbances can also occur in this category. There is also a significant risk of developing serious alcohol misuse with noticeable negative consequences."
+    },
+    "binge_drinking": {
+        "title": "Limit drinking",
+        "1": "The limits are gender-specific based on the research conducted. For women, binge drinking is defined as consuming 4 standard glasses or more on a single occasion or 1 or more times per month. During pregnancy, no alcohol consumption is recommended!"
+    },
+    "risk_value_expectancy_survey": {
+        "1": {
+            "title": "How much did you know about the risks?",
+            "labels": {
+                "min": "A little",
+                "max": "A lot"
+            }
+        },
+        "2": {
+            "title": "To what extent do you think your alcohol intake is excessive?",
+            "labels": {
+                "min": "A little",
+                "max": "A lot"
+            }
+        },
+        "3": {
+            "title": "How important is it to you to reduce your alcohol consumption?",
+            "labels": {
+                "min": "Unimportant",
+                "max": "Important"
+            }
+        },
+        "4": {
+            "title": "How confident are you that you can reduce your alcohol consumption if you decide to?",
+            "labels": {
+                "min": "Unsure",
+                "max": "Confident"
+            }
+        }
+    }
+}

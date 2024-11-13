@@ -1,0 +1,30 @@
+{
+    "title": "Managing Alcohol Cravings",
+    "content": {
+        "1": "It's very common to feel a strong craving for alcohol when you want to stop drinking. There's nothing wrong with it, and the craving itself is not harmful, but it can be troublesome.",
+        "2": {
+            "title": "Observe",
+            "sentences": "You can learn to pause and observe the craving instead of being in it."
+        },
+        "3": {
+            "title": "Waves",
+            "sentences": "The craving can be likened to waves in the sea. It increases for a while and then decreases, and it might come back or disappear. You might give in to the craving before the wave starts to decrease. Cravings rarely last more than 10 minutes."
+        },
+        "4": {
+            "title": "Surfing Exercise",
+            "sentences": "Feel free to sit down to practice. Then you can do this anywhere. Press the arrow in the box to play the exercise."
+        }
+    },
+    "audio": {
+        "title": "Surfing Exercise",
+        "path": "/audio/urge-surfing-en.mp3",
+        "description": "About 2 minutes"
+    },
+    "assessment": {
+        "question": "I know what I can do if I feel a craving for alcohol",
+        "labels": {
+            "min": "Uncertain",
+            "max": "Certain"
+        }
+    }
+}
