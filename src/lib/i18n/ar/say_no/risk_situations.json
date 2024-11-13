@@ -1,95 +1,95 @@
 {
-    "title": "Understand your vulnerable situations",
-    "assessment": {
-        "AASE_risk_survey": {
-            "header": "How confident are you that you will not drink in the following situation?",
-            "description": "This 12 situations that are linked to a risk of drinking alcohol. Rate the situations on a scale between 1 and 5. Choose 5 if you are Extremely confident that you do not drink and 1 if you are unsure.",
-            "labels": {
-                "min": "Not at all confident",
-                "mid": "Moderately confident",
-                "max": "Extremely confident"
-            },
-            "1": {
-                "title": "When I feel depressed."
-            },
-            "2": {
-                "title": "When I see others drinking at a bar or a party."
-            },
-            "3": {
-                "title": "When I am worried."
-            },
-            "4": {
-                "title": "When I have the urge to try just one drink to see what happens."
-            },
-            "5": {
-                "title": "When I am excited or celebrating with others."
-            },
-            "6": {
-                "title": "When I am feeling a physical need or craving for alcohol."
-            },
-            "7": {
-                "title": "When I feel physically tired."
-            },
-            "8": {
-                "title": "When I concerned about someone else."
-            },
-            "9": {
-                "title": "When I experience some physical pain or injury."
-            },
-            "10": {
-                "title": "When I feel like blowing up because of frustration."
-            },
-            "11": {
-                "title": "When I want to test my will power over drinking."
-            },
-            "12": {
-                "title": "When people I used to drink with encourage me to drink."
-            }
+  "title": "فهم المواقف التي تجعلك عرضة للشرب",
+  "assessment": {
+    "AASE_risk_survey": {
+      "header": "ما مدى ثقتك أنك لن تشرب في المواقف التالية؟",
+      "description": "هذه 12 موقفاً مرتبطة بمخاطر شرب الكحول. قيّم المواقف على مقياس من 1 إلى 5. اختر 5 إذا كنت واثقًا جدًا أنك لن تشرب واختر 1 إذا كنت غير متأكد.",
+      "labels": {
+        "min": "غير واثق على الإطلاق",
+        "mid": "واثق بشكل معتدل",
+        "max": "واثق للغاية"
+      },
+      "1": {
+        "title": "عندما أشعر بالاكتئاب."
+      },
+      "2": {
+        "title": "عندما أرى الآخرين يشربون في حانة أو حفلة."
+      },
+      "3": {
+        "title": "عندما أكون قلقًا."
+      },
+      "4": {
+        "title": "عندما أشعر برغبة في تجربة مشروب واحد فقط لأرى ما يحدث."
+      },
+      "5": {
+        "title": "عندما أكون متحمسًا أو أحتفل مع الآخرين."
+      },
+      "6": {
+        "title": "عندما أشعر بحاجة جسدية أو شغف للكحول."
+      },
+      "7": {
+        "title": "عندما أشعر بالتعب الجسدي."
+      },
+      "8": {
+        "title": "عندما أكون قلقًا بشأن شخص آخر."
+      },
+      "9": {
+        "title": "عندما أشعر بألم جسدي أو إصابة."
+      },
+      "10": {
+        "title": "عندما أشعر برغبة في الانفجار بسبب الإحباط."
+      },
+      "11": {
+        "title": "عندما أرغب في اختبار إرادتي تجاه الشرب."
+      },
+      "12": {
+        "title": "عندما يشجعني الأشخاص الذين كنت أشرب معهم على الشرب."
+      }
+    },
+    "result": {
+      "title": "النتيجة",
+      "scenario": {
+        "AASE_tied": {
+          "confident": "أنت واثق جدًا أو واثق للغاية من أنك لن تشرب في جميع المواقف.",
+          "unsure": "أنت غير واثق بنفس القدر تقريباً بعدم الشرب في جميع المواقف."
         },
-        "result": {
-            "title": "Result",
-            "scenario": {
-                "AASE_tied": {
-                    "confident": "You are very sure or Extremely confident that you do not drink in all situations.",
-                    "unsure": "You are about equally unsure about not drinking in all situations."
-                },
-                "AASE_top_safe": {
-                    "title": "You are most sure about not drinking alcohol when…",
-                    "alts": {
-                        "negative_affect": "You experience difficult emotions",
-                        "social_positive": "You are happy or with others",
-                        "physical_and_other_concerns": "You have physical discomfort or other issues",
-                        "craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
-                    }
-                },
-                "AASE_top_risk": {
-                    "title": "You are least sure about not drinking alcohol when…",
-                    "alts": {
-                        "negative_affect": "You experience difficult emotions",
-                        "social_positive": "You are happy or with others",
-                        "physical_and_other_concerns": "You have physical discomfort or other issues",
-                        "craving_and_urges": "You feel a craving or want to challenge the craving for alcohol"
-                    }
-                }
-            },
-            "linksTitle": {
-                "singular": "Try the following exercise that can help you manage the situation where you feel unsure about abstaining from alcohol.",
-                "plural": "Try the following exercises that can help you manage the situations where you feel least sure about abstaining from alcohol."
-            },
-            "links": {
-                "negative_affect": {
-                    "title": "Positive thoughts"
-                },
-                "social_positive": {
-                    "title": "Say no to alcohol"
-                },
-                "physical_and_other_concerns": {
-                    "title": "Relaxation exercise"
-                },
-                "craving_and_urges": {
-                    "title": "Coping with the urge to drink"
-                }
-            }
+        "AASE_top_safe": {
+          "title": "أنت أكثر ثقة بعدم شرب الكحول عندما...",
+          "alts": {
+            "negative_affect": "تواجه مشاعر صعبة",
+            "social_positive": "تكون سعيدًا أو مع الآخرين",
+            "physical_and_other_concerns": "تشعر بعدم الراحة الجسدية أو تواجه مشاكل أخرى",
+            "craving_and_urges": "تشعر بشغف أو ترغب في مواجهة الشغف للكحول"
+          }
+        },
+        "AASE_top_risk": {
+          "title": "أنت أقل ثقة بعدم شرب الكحول عندما...",
+          "alts": {
+            "negative_affect": "تواجه مشاعر صعبة",
+            "social_positive": "تكون سعيدًا أو مع الآخرين",
+            "physical_and_other_concerns": "تشعر بعدم الراحة الجسدية أو تواجه مشاكل أخرى",
+            "craving_and_urges": "تشعر بشغف أو ترغب في مواجهة الشغف للكحول"
+          }
         }
+      },
+      "linksTitle": {
+        "singular": "جرب التمرين التالي الذي يمكن أن يساعدك في إدارة الموقف الذي تشعر فيه بعدم الثقة بالامتناع عن الكحول.",
+        "plural": "جرب التمارين التالية التي يمكن أن تساعدك في إدارة المواقف التي تشعر فيها بأقل ثقة بالامتناع عن الكحول."
+      },
+      "links": {
+        "negative_affect": {
+          "title": "الأفكار الإيجابية"
+        },
+        "social_positive": {
+          "title": "قل لا للكحول"
+        },
+        "physical_and_other_concerns": {
+          "title": "تمرين الاسترخاء"
+        },
+        "craving_and_urges": {
+          "title": "التعامل مع الرغبة في الشرب"
+        }
+      }
     }
+  }
 }

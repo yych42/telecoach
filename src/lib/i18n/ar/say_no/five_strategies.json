@@ -1,48 +1,48 @@
 {
-    "title": "Five Principles (Strategies?)",
-    "description": "Follow (Explore?) five key strategies to effectively say no to alcohol.",
-    "instruction": "Mark how well you think each principle can work for you.",
-    "strategy": {
-        "1": {
-            "caption": "Principle 1",
-            "content": "Say “No, thank you” right away. Say it firmly and clearly. If you hesitate, others may think you don't mean what you say."
-        },
-        "2": {
-            "caption": "Principle 2",
-            "content": "Suggest an alternative. When you say “No, thank you”, suggest doing something else, such as drinking juice or coffee or doing something completely different, such as going for a walk."
-        },
-        "3": {
-            "caption": "Principle 3",
-            "content": "Tell the other person to stop pressuring you. Respond so that you regain control. If they continue to press, for example: ”You're so boring”, respond with something like “What I find boring is that you're trying to make me do something I don't want to do.”"
-        },
-        "4": {
-            "caption": "Principle 4",
-            "content": "Change the subject. After saying “No, thank you” you can start talking about something else, for example “No, thank you, I don't drink. How have you been since we last spoke?”"
-        },
-        "5": {
-            "caption": "Principle 5",
-            "content": "Avoid excuses or vague answers. If you say “No thanks, not right now...” others may interpret it as an undecided answer. It is better to simply say “No thanks, I don't drink anymore.”"
-        },
-        "response_labels": [
-            "Definitely will not work",
-            "NA",
-            "NA",
-            "NA",
-            "Definitely will work"
-        ],
-        "practice_tip": "Practice using the five principles so that you are prepared for future situations where you might want to say no to achieve your goal."
+  "title": "المبادئ الخمسة",
+  "description": "اتبع خمس استراتيجيات أساسية لقول لا للكحول بفعالية.",
+  "instruction": "حدد مدى اعتقادك بأن كل مبدأ يمكن أن يعمل بشكل جيد بالنسبة لك.",
+  "strategy": {
+    "1": {
+      "caption": "المبدأ 1",
+      "content": "قل 'لا، شكرًا' فورًا. قلها بحزم ووضوح. إذا ترددت، قد يعتقد الآخرون أنك لا تعني ما تقول."
     },
-    "strategies_evaluation": {
-        "knowledge_question": "How much do you know about saying no when someone offers you alcohol?",
-        "knowledge_labels": {
-            "min": "Little",
-            "max": "A lot"
-        },
-        "confidence_question": "How confident are you that you can say no when someone offers you alcohol?",
-        "confidence_labels": {
-            "min": "Unsure",
-            "max": "Confident"
-        },
-        "confidence_selfhelp": "What do you need to do to feel more confident?"
-    }
+    "2": {
+      "caption": "المبدأ 2",
+      "content": "اقترح بديلاً. عندما تقول 'لا، شكرًا'، اقترح القيام بشيء آخر، مثل شرب العصير أو القهوة أو القيام بشيء مختلف تمامًا، مثل الخروج في نزهة."
+    },
+    "3": {
+      "caption": "المبدأ 3",
+      "content": "أخبر الشخص الآخر أن يتوقف عن الضغط عليك. رد بحيث تستعيد السيطرة. إذا استمروا في الضغط، على سبيل المثال: 'أنت ممل جدًا'، يمكنك الرد بشيء مثل 'ما أجده مملًا هو أنك تحاول جعلي أفعل شيئًا لا أريد القيام به.'"
+    },
+    "4": {
+      "caption": "المبدأ 4",
+      "content": "غيّر الموضوع. بعد قول 'لا، شكرًا' يمكنك بدء الحديث عن شيء آخر، على سبيل المثال 'لا، شكرًا، لا أشرب. كيف حالك منذ آخر مرة تحدثنا فيها؟'"
+    },
+    "5": {
+      "caption": "المبدأ 5",
+      "content": "تجنب الأعذار أو الأجوبة غير الواضحة. إذا قلت 'لا شكرًا، ليس الآن...' قد يفسر الآخرون ذلك كإجابة غير حاسمة. من الأفضل أن تقول ببساطة 'لا شكرًا، لم أعد أشرب.'"
+    },
+    "response_labels": [
+      "بالتأكيد لن تنجح",
+      "غير محدد",
+      "غير محدد",
+      "غير محدد",
+      "بالتأكيد ستنجح"
+    ],
+    "practice_tip": "تدرب على استخدام المبادئ الخمسة بحيث تكون مستعدًا لمواقف مستقبلية قد ترغب فيها بقول لا لتحقيق هدفك."
+  },
+  "strategies_evaluation": {
+    "knowledge_question": "ما مدى معرفتك بقول لا عندما يعرض عليك أحدهم الكحول؟",
+    "knowledge_labels": {
+      "min": "قليل",
+      "max": "كثير"
+    },
+    "confidence_question": "ما مدى ثقتك بأنك تستطيع قول لا عندما يعرض عليك أحدهم الكحول؟",
+    "confidence_labels": {
+      "min": "غير واثق",
+      "max": "واثق"
+    },
+    "confidence_selfhelp": "ماذا تحتاج أن تفعل لتشعر بمزيد من الثقة؟"
+  }
 }

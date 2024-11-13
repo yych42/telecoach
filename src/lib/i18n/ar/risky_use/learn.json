@@ -1,51 +1,51 @@
 {
-    "lower_risk": {
-        "title": "Lower Risk",
-        "1": "Drinking ½ standard glass, equivalent to a light beer, a couple of times a week is so little that it is likely not harmful. Someone who drinks up to 10 standard glasses is considered to have a low risk. The risk increases with increased consumption."
+  "lower_risk": {
+    "title": "خطر منخفض",
+    "1": "شرب نصف كأس قياسي، أي ما يعادل بيرة خفيفة، عدة مرات في الأسبوع هو كمية قليلة من غير المحتمل أن تكون ضارة. من يشرب حتى 10 كؤوس قياسية يُعتبر منخفض الخطورة. يزداد الخطر مع زيادة الاستهلاك."
+  },
+  "misuse": {
+    "title": "إساءة استخدام الكحول",
+    "1": "من يشرب أكثر من 10 كؤوس قياسية أسبوعيًا يُعتبر في حالة \"إساءة استخدام الكحول\". عند هذا المستوى من الاستهلاك، هناك مخاطر على الصحة مثل التعب، والاكتئاب، ومشاكل المعدة، واضطرابات النوم، وارتفاع ضغط الدم، والانفعالية، واضطراب في إيقاع القلب، والقلق.",
+    "2": "يمكن أن يؤدي ذلك أيضًا إلى إساءة استخدام الكحول بشكل خطير مع عواقب سلبية ملحوظة (تُعرف غالبًا بـ\"الاعتماد على الكحول\"). وقد يؤدي هذا أيضًا إلى زيادة المشاكل الاجتماعية، خاصةً لدى الرجال، والتي قد تشمل زيادة العنف."
+  },
+  "harmful_use": {
+    "title": "زيادة كبيرة في الخطر",
+    "1": "المرأة التي تشرب أكثر من 14 كأسًا قياسيًا في الأسبوع، أو أكثر من 20 كأسًا للرجال، تُعتبر في حالة \"استخدام الكحول الضار\". هنا، هناك خطر كبير للتسبب في أضرار جسيمة، بعضها قد يكون من الصعب إصلاحه.",
+    "2": "تشمل هذه الأضرار ارتفاع ضغط الدم، مشاكل الظهر، مشاكل العضلات الأخرى، الالتهابات، مشاكل الصحة العقلية، تلف الكبد، العجز الجنسي، العقم، أو المشاكل الاجتماعية.",
+    "3": "يمكن أن تحدث أيضًا اضطرابات معرفية (عقلية) في هذه الفئة. كما أن هناك خطرًا كبيرًا لتطوير إساءة استخدام الكحول بشكل خطير مع عواقب سلبية ملحوظة."
+  },
+  "binge_drinking": {
+    "title": "تحديد كمية الشرب",
+    "1": "تختلف الحدود حسب الجنس بناءً على الأبحاث. بالنسبة للنساء، يتم تعريف الشرب المفرط بتناول 4 كؤوس قياسية أو أكثر في مناسبة واحدة أو مرة أو أكثر شهريًا. أثناء الحمل، يُوصى بعدم تناول الكحول نهائيًا!"
+  },
+  "risk_value_expectancy_survey": {
+    "1": {
+      "title": "ما مدى معرفتك بالمخاطر؟",
+      "labels": {
+        "min": "قليل",
+        "max": "كثير"
+      }
     },
-    "misuse": {
-        "title": "Alcohol Misuse",
-        "1": "Someone who drinks more than 10 standard glasses per week is considered to have \"alcohol misuse.\" With this level of consumption, there are risks of health problems such as fatigue, depression, stomach issues, sleep disturbances, high blood pressure, irritability, irregular heart rhythm, and anxiety.",
-        "2": "It can also lead to serious alcohol misuse with noticeable negative consequences (often referred to as \"alcohol dependence\"). This can also lead to an increase in social problems, especially in men, which may include increased violence."
+    "2": {
+      "title": "إلى أي مدى تعتقد أن تناولك للكحول مفرط؟",
+      "labels": {
+        "min": "قليل",
+        "max": "كثير"
+      }
     },
-    "harmful_use": {
-        "title": "Significantly increased risk",
-        "1": "A woman who drinks more than 14 standard glasses per week, or more than 20 standard glasses for men, is considered to have \"harmful alcohol use.\" Here, there is a high risk of causing severe damage, some of which may be difficult to repair.",
-        "2": "These damages can include high blood pressure, back problems, other muscle issues, infections, mental health problems, liver damage, impotence, infertility, or social problems.",
-        "3": "Cognitive (mental) disturbances can also occur in this category. There is also a significant risk of developing serious alcohol misuse with noticeable negative consequences."
+    "3": {
+      "title": "ما مدى أهمية تقليل استهلاكك للكحول بالنسبة لك؟",
+      "labels": {
+        "min": "غير مهم",
+        "max": "مهم"
+      }
     },
-    "binge_drinking": {
-        "title": "Limit drinking",
-        "1": "The limits are gender-specific based on the research conducted. For women, binge drinking is defined as consuming 4 standard glasses or more on a single occasion or 1 or more times per month. During pregnancy, no alcohol consumption is recommended!"
-    },
-    "risk_value_expectancy_survey": {
-        "1": {
-            "title": "How much did you know about the risks?",
-            "labels": {
-                "min": "A little",
-                "max": "A lot"
-            }
-        },
-        "2": {
-            "title": "To what extent do you think your alcohol intake is excessive?",
-            "labels": {
-                "min": "A little",
-                "max": "A lot"
-            }
-        },
-        "3": {
-            "title": "How important is it to you to reduce your alcohol consumption?",
-            "labels": {
-                "min": "Unimportant",
-                "max": "Important"
-            }
-        },
-        "4": {
-            "title": "How confident are you that you can reduce your alcohol consumption if you decide to?",
-            "labels": {
-                "min": "Unsure",
-                "max": "Confident"
-            }
-        }
+    "4": {
+      "title": "ما مدى ثقتك بأنك تستطيع تقليل استهلاك الكحول إذا قررت ذلك؟",
+      "labels": {
+        "min": "غير واثق",
+        "max": "واثق"
+      }
     }
+  }
 }

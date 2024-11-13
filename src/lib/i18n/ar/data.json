@@ -1,39 +1,39 @@
 {
-    "homescreen_prompt": "Manage My Data",
-    "manage": {
-        "title": "Manage My Data",
-        "description": "You can delete your data from the cloud or just from your browser. Choose the option that best suits your needs.",
-        "options": {
-            "cloud": {
-                "title": "Cloud",
-                "description": "Deleting your usage data from the cloud. Currently only usage data can be removed from this interface.",
-                "button": "Delete Usage Data from Cloud",
-                "dialog": {
-                    "title": "Delete Usage Data",
-                    "message": "Are you sure you want to delete your usage data from the cloud? This action can be undone by toggling usage data back on.",
-                    "delete": "Delete",
-                    "cancel": "Cancel"
-                }
-            },
-            "local": {
-                "title": "Local",
-                "description": "Deleting your data locally removes it from your device. This can help free up storage space and ensure that your information is not accessible to others who may use the device.",
-                "button": "Delete locally",
-                "dialog": {
-                    "title": "Delete Local Data",
-                    "message": "Are you sure you want to delete your data? They will be permanently removed from your browser forever. This action cannot be undone.",
-                    "delete": "Delete",
-                    "cancel": "Cancel"
-                }
-            }
+  "homescreen_prompt": "إدارة بياناتي",
+  "manage": {
+    "title": "إدارة بياناتي",
+    "description": "يمكنك حذف بياناتك من السحابة أو فقط من متصفحك. اختر الخيار الذي يناسب احتياجاتك.",
+    "options": {
+      "cloud": {
+        "title": "السحابة",
+        "description": "حذف بيانات الاستخدام من السحابة. حالياً يمكن إزالة بيانات الاستخدام فقط من هذه الواجهة.",
+        "button": "حذف بيانات الاستخدام من السحابة",
+        "dialog": {
+          "title": "حذف بيانات الاستخدام",
+          "message": "هل أنت متأكد من أنك تريد حذف بيانات الاستخدام من السحابة؟ يمكن التراجع عن هذا الإجراء بإعادة تفعيل مشاركة بيانات الاستخدام.",
+          "delete": "حذف",
+          "cancel": "إلغاء"
         }
-    },
-    "statistics": {
-        "title": "Local DB Inspector",
-        "description": "Use this handy tool to check the content of the data saved locally within your browser.",
-        "total_table": "Total Tables",
-        "non_empty": "Non-Empty",
-        "selected_table": "Selected Table",
-        "cycle": "Cycle"
+      },
+      "local": {
+        "title": "المحلي",
+        "description": "حذف بياناتك محلياً يزيلها من جهازك. يمكن أن يساعد هذا في تحرير مساحة التخزين وضمان عدم وصول الآخرين الذين قد يستخدمون الجهاز إلى معلوماتك.",
+        "button": "حذف محلياً",
+        "dialog": {
+          "title": "حذف البيانات المحلية",
+          "message": "هل أنت متأكد من أنك تريد حذف بياناتك؟ سيتم إزالتها نهائياً من المتصفح ولن يمكن التراجع عن هذا الإجراء.",
+          "delete": "حذف",
+          "cancel": "إلغاء"
+        }
+      }
     }
+  },
+  "statistics": {
+    "title": "مفتش قاعدة البيانات المحلية",
+    "description": "استخدم هذه الأداة المفيدة للتحقق من محتوى البيانات المحفوظة محلياً في متصفحك.",
+    "total_table": "مجموع الجداول",
+    "non_empty": "غير الفارغة",
+    "selected_table": "الجدول المحدد",
+    "cycle": "دورة"
+  }
 }

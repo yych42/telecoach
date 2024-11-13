@@ -1,9 +1,9 @@
 {
-    "button": {
-        "next": "Next",
-        "back": "Back",
-        "restart": "Restart",
-        "save_and_go_home": "Save and go home",
-        "go_home": "Go home"
-    }
+  "button": {
+    "next": "التالي",
+    "back": "رجوع",
+    "restart": "إعادة البدء",
+    "save_and_go_home": "حفظ والعودة إلى الصفحة الرئيسية",
+    "go_home": "العودة إلى الصفحة الرئيسية"
+  }
 }

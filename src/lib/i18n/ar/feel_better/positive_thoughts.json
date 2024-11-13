@@ -1,32 +1,32 @@
 {
-    "title": "Positive Thoughts",
-    "content": {
-        "1": "Do you often think negative thoughts about yourself? If so, you might feel tense and see negative things around you. You can collect thoughts about what has actually been good during the day. It can be quite simple everyday things.",
-        "2": "Even a simple example like \"today I ate a delicious sandwich\" can work if it makes you a little happier or more relaxed.",
-        "3": "Here is a list of more positive thoughts. Choose what suits you best. You can change your answer whenever you want."
-    },
-    "checklist": [
-        "I saw a beautiful tree today.",
-        "I am constantly developing.",
-        "I heard a bird chirping today!",
-        "On the radio, they played a song that I really like.",
-        "My friend called today and wanted to talk to me.",
-        "I watched a very interesting TV program today.",
-        "I like my home.",
-        "It's warm and comfortable indoors even though it's cold outside.",
-        "I have a good jacket to keep me warm if I go out.",
-        "I can borrow good books from the library.",
-        "In the newspaper, I can read about people who are worse off than I am.",
-        "How wonderful it is that I can see!",
-        "How wonderful it is that I can smell!",
-        "How wonderful it is that I can hear!",
-        "How wonderful it is that I can taste different flavors!"
-    ],
-    "assessment": {
-        "question": "I have one or more positive thoughts I can use.",
-        "labels": {
-            "min": "Unsure",
-            "max": "Sure"
-        }
+  "title": "الأفكار الإيجابية",
+  "content": {
+    "1": "هل تفكر غالبًا في أفكار سلبية عن نفسك؟ إذا كان الأمر كذلك، قد تشعر بالتوتر وترى الأشياء السلبية من حولك. يمكنك جمع الأفكار حول ما كان جيدًا بالفعل خلال اليوم. يمكن أن تكون أمور بسيطة في الحياة اليومية.",
+    "2": "حتى مثال بسيط مثل \"اليوم أكلت شطيرة لذيذة\" يمكن أن يكون مفيدًا إذا جعلك تشعر بسعادة أو استرخاء بسيط.",
+    "3": "إليك قائمة من الأفكار الإيجابية. اختر ما يناسبك. يمكنك تغيير إجابتك في أي وقت تريده."
+  },
+  "checklist": [
+    "رأيت شجرة جميلة اليوم.",
+    "أنا في تطور مستمر.",
+    "سمعت عصفورًا يغرد اليوم!",
+    "سمعت أغنية على الراديو أحبها حقًا.",
+    "اتصل بي صديقي اليوم وأراد التحدث معي.",
+    "شاهدت برنامجًا تلفزيونيًا مثيرًا للاهتمام اليوم.",
+    "أحب منزلي.",
+    "الجو دافئ ومريح في الداخل رغم البرودة في الخارج.",
+    "لدي سترة جيدة لتبقيني دافئًا إذا خرجت.",
+    "يمكنني استعارة كتب جيدة من المكتبة.",
+    "في الجريدة، أستطيع قراءة عن أشخاص حالتهم أسوأ من حالتي.",
+    "كم هو رائع أنني أستطيع الرؤية!",
+    "كم هو رائع أنني أستطيع الشم!",
+    "كم هو رائع أنني أستطيع السمع!",
+    "كم هو رائع أنني أستطيع تذوق النكهات المختلفة!"
+  ],
+  "assessment": {
+    "question": "لدي فكرة أو أكثر من الأفكار الإيجابية التي يمكنني استخدامها.",
+    "labels": {
+      "min": "غير متأكد",
+      "max": "متأكد"
     }
+  }
 }

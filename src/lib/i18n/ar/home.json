@@ -1,59 +1,59 @@
 {
-    "A": {
-        "risky_use": {
-            "title": "Intake and hazardous drinking",
-            "modules": {
-                "1": {
-                    "title": "Register intake"
-                },
-                "2": {
-                    "title": "Hazardous drinking"
-                }
-            }
+  "A": {
+    "risky_use": {
+      "title": "تناول الكحول والشرب الخطير",
+      "modules": {
+        "1": {
+          "title": "تسجيل تناول الكحول"
         },
-        "say_no": {
-            "title": "Say No to Alcohol",
-            "modules": {
-                "1": {
-                    "title": "Risk situations"
-                },
-                "2": {
-                    "title": "Five principles"
-                },
-                "3": {
-                    "title": "Confident body language"
-                }
-            }
-        },
-        "feel_better": {
-            "title": "Feel Better Without Alcohol",
-            "modules": {
-                "1": {
-                    "title": "Relaxing excercise"
-                },
-                "2": {
-                    "title": "Positive thoughts"
-                },
-                "3": {
-                    "title": "Coping with the urge to drink"
-                }
-            }
+        "2": {
+          "title": "الشرب الخطير"
         }
+      }
     },
-    "B": {
-        "when_dangerous": {
-            "title": "When does alcohol become dangerous?"
+    "say_no": {
+      "title": "قل لا للكحول",
+      "modules": {
+        "1": {
+          "title": "مواقف الخطر"
         },
-        "risky_use": {
-            "title": "Do I have an alcohol use problem?",
-            "modules": {
-                "1": {
-                    "title": "Early signs of hazardous drinking"
-                },
-                "2": {
-                    "title": "Signs of serious use"
-                }
-            }
+        "2": {
+          "title": "المبادئ الخمسة"
+        },
+        "3": {
+          "title": "لغة الجسد الواثقة"
         }
+      }
+    },
+    "feel_better": {
+      "title": "الشعور الأفضل بدون كحول",
+      "modules": {
+        "1": {
+          "title": "تمرين الاسترخاء"
+        },
+        "2": {
+          "title": "الأفكار الإيجابية"
+        },
+        "3": {
+          "title": "التعامل مع الرغبة في الشرب"
+        }
+      }
     }
+  },
+  "B": {
+    "when_dangerous": {
+      "title": "متى يصبح الكحول خطيراً؟"
+    },
+    "risky_use": {
+      "title": "هل أعاني من مشكلة في استخدام الكحول؟",
+      "modules": {
+        "1": {
+          "title": "علامات الشرب الخطير المبكرة"
+        },
+        "2": {
+          "title": "علامات الاستخدام الجاد"
+        }
+      }
+    }
+  }
 }

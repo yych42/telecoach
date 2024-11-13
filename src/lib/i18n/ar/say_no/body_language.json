@@ -1,25 +1,25 @@
 {
-    "title": "Confident Body Language",
-    "content": {
-        "1": "Think about what gives an insecure impression. Think of a person you find looks insecure. What does that person's body language look like? When one feels insecure, one often tends to shrink a little and avoid looking people in the eyes. This signals insecurity.",
-        "2": "How can you give a confident impression? Practice straightening your back, look yourself in the eyes in a mirror and say, for example, 'No, thanks. I don't drink alcohol.'",
-        "3": "Test it in reality. When you speak with a person in a store or with a friend, practice standing tall and looking in the eyes when you talk to the person. Then notice how it feels! Signaling confidence can boost your self-confidence!"
+  "title": "لغة الجسد الواثقة",
+  "content": {
+    "1": "فكر فيما يعطي انطباعًا بعدم الأمان. تخيل شخصًا تراه غير واثق. كيف تبدو لغة جسد هذا الشخص؟ عندما يشعر المرء بعدم الأمان، غالبًا ما يميل إلى الانكماش قليلاً وتجنب النظر في أعين الآخرين. هذا يشير إلى عدم الثقة.",
+    "2": "كيف يمكنك أن تعطي انطباعًا واثقًا؟ تدرب على استقامة ظهرك، وانظر إلى نفسك في المرآة وقل مثلاً: 'لا، شكرًا. لا أشرب الكحول.'",
+    "3": "جرّب ذلك في الواقع. عندما تتحدث مع شخص في متجر أو مع صديق، تدرب على الوقوف بشكل مستقيم والنظر في عيني الشخص عند التحدث معه. ثم لاحظ كيف تشعر! الإشارة إلى الثقة يمكن أن تعزز ثقتك بنفسك!"
+  },
+  "assessment": {
+    "1": {
+      "question": "ما مدى معرفتك بكيفية تأثير لغة جسدك على قدرتك على قول لا للكحول؟",
+      "labels": {
+        "min": "قليل",
+        "max": "كثير"
+      }
     },
-    "assessment": {
-        "1": {
-            "question": "How much do you know about how your body language affects your ability to say no to alcohol?",
-            "labels": {
-                "min": "Little",
-                "max": "A lot"
-            }
-        },
-        "2": {
-            "question": "How confident are you that you can refuse when someone offers you alcohol?",
-            "labels": {
-                "min": "Insecure",
-                "max": "Confident"
-            }
-        },
-        "3": "If you are less confident (≤3), what do you need to do to feel more confident?"
-    }
+    "2": {
+      "question": "ما مدى ثقتك في أنك تستطيع الرفض عندما يعرض عليك أحدهم الكحول؟",
+      "labels": {
+        "min": "غير واثق",
+        "max": "واثق"
+      }
+    },
+    "3": "إذا كنت أقل ثقة (≤3)، ماذا تحتاج أن تفعل لتشعر بمزيد من الثقة؟"
+  }
 }

@@ -1,30 +1,30 @@
 {
-    "title": "Managing Alcohol Cravings",
-    "content": {
-        "1": "It's very common to feel a strong craving for alcohol when you want to stop drinking. There's nothing wrong with it, and the craving itself is not harmful, but it can be troublesome.",
-        "2": {
-            "title": "Observe",
-            "sentences": "You can learn to pause and observe the craving instead of being in it."
-        },
-        "3": {
-            "title": "Waves",
-            "sentences": "The craving can be likened to waves in the sea. It increases for a while and then decreases, and it might come back or disappear. You might give in to the craving before the wave starts to decrease. Cravings rarely last more than 10 minutes."
-        },
-        "4": {
-            "title": "Surfing Exercise",
-            "sentences": "Feel free to sit down to practice. Then you can do this anywhere. Press the arrow in the box to play the exercise."
-        }
+  "title": "إدارة الرغبة في الكحول",
+  "content": {
+    "1": "من الشائع جدًا أن تشعر برغبة قوية في الكحول عندما ترغب في التوقف عن الشرب. لا بأس في ذلك، والرغبة في حد ذاتها ليست ضارة، لكنها قد تكون مزعجة.",
+    "2": {
+      "title": "المراقبة",
+      "sentences": "يمكنك تعلم التوقف ومراقبة الرغبة بدلاً من أن تكون داخلها."
     },
-    "audio": {
-        "title": "Surfing Exercise",
-        "path": "/audio/urge-surfing-en.mp3",
-        "description": "About 2 minutes"
+    "3": {
+      "title": "الأمواج",
+      "sentences": "يمكن تشبيه الرغبة بالأمواج في البحر. تزداد لفترة ثم تنخفض، وقد تعود أو تختفي. قد تستسلم للرغبة قبل أن تبدأ الموجة في الانخفاض. نادرًا ما تستمر الرغبة أكثر من 10 دقائق."
     },
-    "assessment": {
-        "question": "I know what I can do if I feel a craving for alcohol",
-        "labels": {
-            "min": "Uncertain",
-            "max": "Certain"
-        }
+    "4": {
+      "title": "تمرين ركوب الأمواج",
+      "sentences": "اجلس لتتدرب على التمرين. بعد ذلك، يمكنك القيام بهذا التمرين في أي مكان. اضغط على السهم في الصندوق لتشغيل التمرين."
     }
+  },
+  "audio": {
+    "title": "تمرين ركوب الأمواج",
+    "path": "/audio/urge-surfing-en.mp3",
+    "description": "حوالي دقيقتين"
+  },
+  "assessment": {
+    "question": "أعرف ما يمكنني فعله إذا شعرت برغبة في الكحول",
+    "labels": {
+      "min": "غير متأكد",
+      "max": "متأكد"
+    }
+  }
 }
