@@ -3,5 +3,6 @@
  * @param languageCode The language code to be set.
  */
 export function setLanguageCode(languageCode: string) {
-    document.cookie = `lang=${languageCode}; path=/`
+  document.cookie = `lang=${languageCode}; path=/`;
+  location.reload();
 }
