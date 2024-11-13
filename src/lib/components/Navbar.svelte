@@ -50,7 +50,14 @@
             Svenska
           </button>
         </li>
-        <li><button class="opacity-50">العربية</button></li>
+        <li>
+          <button
+            on:click={() => {
+              loadTranslations("ar")?.catch(console.error);
+              setLanguageCode("ar");
+            }}>العربية</button
+          >
+        </li>
         <li>
           <button
             on:click={() => {
